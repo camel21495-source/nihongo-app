@@ -200,22 +200,57 @@
       <section id="panel-quiz" class="panel">
         <div class="panel-head">
           <h1>随堂测验与错题本</h1>
-          <div class="seg-switch" id="quizModeSwitch">
-            <button data-mode="srs" class="active" type="button">SRS 正式复习</button>
-            <button data-mode="free" type="button">自由刷题（不改间隔）</button>
+          <div class="seg-switch" id="quizSubTabSwitch" role="tablist">
+            <button id="quizSubTabPractice" data-qtab="practice" class="active" type="button">📝 随堂刷题</button>
+            <button id="quizSubTabWrong" data-qtab="wrong" type="button">📕 我的错题本 (<span id="wrongCountBadge">0</span>)</button>
           </div>
         </div>
 
-        <div id="quizCard" class="card"></div>
+        <div id="quizPracticeView">
+          <div class="card compact-card">
+            <div class="between">
+              <div class="seg-switch" id="quizModeSwitch">
+                <button data-mode="srs" class="active" type="button">SRS 正式复习</button>
+                <button data-mode="free" type="button">自由刷题（不改间隔）</button>
+              </div>
+              <button id="btnOpenWrongBook" class="btn ghost" type="button">查看错题本</button>
+            </div>
+          </div>
 
-        <div class="card">
+          <div id="wrongDrillBanner" class="banner drill-banner hidden">
+            <span id="wrongDrillLabel">错题专项重练中</span>
+            <button id="btnExitWrongDrill" class="btn ghost" type="button">返回全题库</button>
+          </div>
+
+          <div id="quizCard" class="card"></div>
+        </div>
+
+        <div id="wrongBookView" class="hidden">
+          <div class="card compact-card">
+            <div class="between">
+              <div class="row" id="wrongFilterRow">
+                <span class="muted">状态：</span>
+                <button class="chip-btn active" data-wf="unresolved" type="button">未掌握</button>
+                <button class="chip-btn" data-wf="resolved" type="button">已掌握</button>
+                <button class="chip-btn" data-wf="all" type="button">全部</button>
+              </div>
+              <div class="row">
+                <button id="btnDrillWrong" class="btn primary" type="button">🎯 只刷未掌握错题</button>
+                <button id="btnExportWrongAnki" class="btn ghost" type="button">导出错题 Anki</button>
+              </div>
+            </div>
+          </div>
+          <div id="wrongBookList" class="stack"></div>
+        </div>
+
+        <div class="card section-gap">
           <div class="between">
             <div>
               <strong>错题本 &amp; Anki 互通</strong>
-              <div id="wrongBookSummary" class="muted">当前错题 0 项</div>
+              <div id="wrongBookSummary" class="muted">当前错题本记录 0 项</div>
             </div>
             <div class="row">
-              <button id="btnExportAnki" class="btn primary" type="button">导出 Anki (.txt)</button>
+              <button id="btnExportAnki" class="btn primary" type="button">导出全库 Anki (.txt)</button>
             </div>
           </div>
         </div>

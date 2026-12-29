@@ -61,9 +61,20 @@ def collect_queue_ids(path: Path) -> set[str]:
 
 def extract_item_texts(it: dict[str, Any]) -> list[str]:
     texts: list[str] = []
-    for k in ("meaning_zh", "etymology_note", "summary_zh", "core_image_zh"):
+    for k in ("meaning_zh", "etymology_note", "summary_zh", "core_image_zh", "pattern_zh", "connection_zh"):
         if it.get(k):
             texts.append(str(it[k]))
+    for s in it.get("senses") or []:
+        if isinstance(s, dict):
+            for k in ("gloss_zh", "register", "occasion_zh"):
+                if s.get(k):
+                    texts.append(str(s[k]))
+            sex = s.get("example")
+            if isinstance(sex, dict):
+                if sex.get("ja"):
+                    texts.append(str(sex["ja"]))
+                if sex.get("zh"):
+                    texts.append(str(sex["zh"]))
     for ex in it.get("examples") or []:
         if isinstance(ex, dict):
             if ex.get("ja"):

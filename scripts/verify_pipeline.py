@@ -423,6 +423,53 @@ class HardValidator:
         if ex_ja and ex_ja[-1] not in "。？！?!」』":
             errors.append("PUNCTUATION_END_MISSING: 日语例句须以句号/问号/感叹号/引号结尾")
 
+        # 8. 扩展字段校验：词汇分义例句 senses[] 与语法中文化 pattern_zh
+        if rec.get("item_type") == "vocab" and rec.get("senses") is not None:
+            senses = rec.get("senses")
+            if not isinstance(senses, list) or len(senses) == 0:
+                errors.append("SENSES_INVALID: senses 须为非空数组")
+            else:
+                for idx, s in enumerate(senses):
+                    if not isinstance(s, dict):
+                        errors.append(f"SENSE_NOT_OBJECT:{idx}")
+                        continue
+                    for sk in ("gloss_zh", "register", "occasion_zh"):
+                        if not str(s.get(sk) or "").strip():
+                            errors.append(f"SENSE_FIELD_EMPTY:{idx}:{sk}")
+                    sex = s.get("example") or {}
+                    sja = str(sex.get("ja") or "").strip()
+                    szh = str(sex.get("zh") or "").strip()
+                    if not szh:
+                        errors.append(f"SENSE_EXAMPLE_ZH_EMPTY:{idx}")
+                    if not (6 <= len(sja) <= 95):
+                        errors.append(f"SENSE_EXAMPLE_LEN:{idx}:{len(sja)}")
+                    if sja and sja[-1] not in "。？！?!」』":
+                        errors.append(f"SENSE_PUNCTUATION_END:{idx}")
+                    if KANGXI_RE.search(sja):
+                        errors.append(f"SENSE_KANGXI_RADICAL:{idx}")
+                    for cliché in AI_CLICHE_PATTERNS:
+                        if cliché in sja:
+                            errors.append(f"SENSE_AI_CLICHE:{idx}:{cliché}")
+                    s_bad_cn = self.detect_simplified_cn(sja, allow_chars)
+                    if s_bad_cn:
+                        errors.append(f"SENSE_SIMPLIFIED_CN:{idx}:{''.join(s_bad_cn)}")
+                    if sja:
+                        alt_note = str(s.get("kanji_note") or "").strip()
+                        ok_s, s_err = self.check_target_in_example({**rec, "example_ja": sja})
+                        if not ok_s and alt_note:
+                            ok_s, _ = self.check_target_in_example({**rec, "headword": alt_note, "example_ja": sja})
+                        if not ok_s:
+                            errors.append(f"SENSE_TARGET_CHECK:{idx}:{s_err}")
+
+        if rec.get("item_type") == "grammar" and rec.get("pattern_zh") is not None:
+            pzh = str(rec.get("pattern_zh") or "").strip()
+            if not pzh:
+                errors.append("GRAMMAR_PATTERN_ZH_EMPTY")
+            else:
+                en_hit = re.search(r"\b(adjective|noun|clause|verb|counter|number)\b", pzh, re.IGNORECASE)
+                if en_hit:
+                    errors.append(f"GRAMMAR_PATTERN_ZH_HAS_ENGLISH:{en_hit.group(0)}")
+
         return errors
 
 

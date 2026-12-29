@@ -93,6 +93,21 @@ def sync_www() -> int:
                 f"expected={entry['sha256']} actual={actual_sha}"
             )
 
+    # 3c. 可选离线 VOICEVOX 音频包（data/processed/audio/* -> www/data/processed/audio/*）
+    audio_src_dir = proc_dir / "audio"
+    if audio_src_dir.exists():
+        audio_dst_dir = WWW_DIR / "data" / "processed" / "audio"
+        for p in sorted(audio_src_dir.iterdir()):
+            if p.is_file() and (p.suffix.lower() == ".mp3" or p.name == "audio_manifest.json"):
+                copy_file(p, audio_dst_dir / p.name)
+                count += 1
+        am_path = audio_dst_dir / "audio_manifest.json"
+        if am_path.exists():
+            am = json.loads(am_path.read_text(encoding="utf-8"))
+            for k, fname in (am.get("clips") or {}).items():
+                if not (audio_dst_dir / fname).exists():
+                    raise AssertionError(f"audio_manifest 引用缺失音频文件: {k} -> {fname}")
+
     # 4. 运行时配置文件与人工闸门定稿文件
     explicit = [
         ("config/links.json", "config/links.json"),

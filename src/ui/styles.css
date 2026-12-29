@@ -374,6 +374,79 @@ rt { font-size: 0.56em; color: var(--muted); font-weight: 500; }
   margin-top: 8px;
 }
 
+/* 多义词分义与适用场合 */
+.sense-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+.sense-item {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: var(--surface-alt);
+}
+.sense-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+.sense-num {
+  font-weight: 800;
+  color: var(--primary);
+  font-size: 14px;
+}
+.sense-gloss {
+  font-weight: 700;
+  color: var(--ink);
+  font-size: 14px;
+}
+.sense-occasion {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 2px 0 6px;
+  line-height: 1.55;
+}
+.sense-item .example-box {
+  background: var(--surface);
+  margin-top: 6px;
+}
+.speak-pair {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+.btn.btn-sm {
+  padding: 4px 8px;
+  font-size: 11px;
+  border-radius: 8px;
+}
+
+/* 错题本卡片与专项重练横幅 */
+.drill-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.wrong-card {
+  border-left: 4px solid var(--accent);
+}
+.wrong-card.is-resolved {
+  border-left-color: var(--ok);
+  opacity: 0.9;
+}
+.wrong-meta {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 4px 0 8px;
+}
+
 .strata-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

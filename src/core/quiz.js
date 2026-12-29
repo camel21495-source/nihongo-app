@@ -167,15 +167,26 @@ export function exportAnkiTsv(vocabItems, grammarItems = []) {
   for (const w of vocabItems || []) {
     if (w.deprecated) continue;
     const front = `${sanitize(w.headword)}${w.pitch_accent ? ` [${sanitize(w.pitch_accent)}]` : ""}`;
-    const ex = w.examples && w.examples[0] ? `<br><small>${sanitize(w.examples[0].ja)}<br>${sanitize(w.examples[0].zh)}</small>` : "";
-    const back = `${sanitize(w.reading)} — ${sanitize(w.meaning_zh)}${ex}`;
+    let detailHtml = "";
+    if (Array.isArray(w.senses) && w.senses.length > 0) {
+      detailHtml = w.senses
+        .map((s, idx) => {
+          const ex = s.example ? `<br>${sanitize(s.example.ja)}<br>${sanitize(s.example.zh)}` : "";
+          const occ = s.occasion_zh ? `（${sanitize(s.occasion_zh)}）` : "";
+          return `<br><small>${idx + 1}. [${sanitize(s.register || "通用")}] ${sanitize(s.gloss_zh)}${occ}${ex}</small>`;
+        })
+        .join("");
+    } else if (w.examples && w.examples[0]) {
+      detailHtml = `<br><small>${sanitize(w.examples[0].ja)}<br>${sanitize(w.examples[0].zh)}</small>`;
+    }
+    const back = `${sanitize(w.reading)} — ${sanitize(w.meaning_zh)}${detailHtml}`;
     const tags = ["nihongo-app", w.jlpt_level, w.word_layer || "vocab"].join(" ");
     lines.push([front, back, sanitize(w.id), tags].join("\t"));
   }
 
   for (const g of grammarItems || []) {
     if (g.deprecated) continue;
-    const front = sanitize(g.pattern);
+    const front = sanitize(g.pattern_zh || g.pattern);
     const fs = g.four_stage || {};
     const back = `${sanitize(g.meaning_zh)}<br><small>源头：${sanitize(fs.origin)}<br>虚化：${sanitize(fs.shift)}</small>`;
     const tags = ["nihongo-app", "grammar", g.jlpt_level].join(" ");

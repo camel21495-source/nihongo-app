@@ -34,6 +34,7 @@ const appState = {
   links: {},
   approvedVoice: null,
   approvedUi: null,
+  audioManifest: null,
   runtimePaths: null,
   vocabAll: [],
   vocabByTier: { n5_n3: [], n2: [], n1: [] },
@@ -47,6 +48,9 @@ const appState = {
   grammarLvl: "ALL",
   grammarScene: "ALL",
   quizMode: "srs",
+  quizSubTab: "practice",
+  wrongFilter: "unresolved",
+  quizPoolMode: "all",
   quizItems: [],
   quizIndex: 0,
   quizAnswered: false,
@@ -234,6 +238,88 @@ function layerLabel(layer) {
   return map[layer] || "和语";
 }
 
+function etymTierLabel(tier) {
+  const map = { consensus: "学界共识", compound_analysis: "构词拆解", unknown: "待考" };
+  return map[tier] || "构词线索";
+}
+
+function quizKindLabel(kind) {
+  const map = { grammar: "语法", meaning: "词义", reading: "读音" };
+  return map[kind] || "测验";
+}
+
+function localizeGrammarPattern(text) {
+  return String(text || "")
+    .replace(/\bNumber\s*\/\s*counter\b/gi, "数量词")
+    .replace(/\bnumber\s*\+\s*counter\b/gi, "数量词")
+    .replace(/\bsometimes follows other particles\s*:/gi, "有时接在其他助词后：")
+    .replace(/\badjective\b/gi, "形容词")
+    .replace(/\bnoun\b/gi, "名词")
+    .replace(/\bclause\b/gi, "小句")
+    .replace(/\bverb\b/gi, "动词")
+    .replace(/\bcounter\b/gi, "量词")
+    .replace(/\bnumber\b/gi, "数字")
+    .replace(/\bor\b/gi, "或")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+}
+
+const SENSE_NUMS = ["①", "②", "③", "④", "⑤", "⑥", "⑦", "⑧"];
+
+function renderSpeakPair(itemId, text, clipKey, showNames = false) {
+  const t = esc(text);
+  const id = esc(itemId);
+  const c = esc(clipKey);
+  if (showNames) {
+    return `<span class="speak-pair">
+      <button class="btn primary btn-speak" data-rate="1.0" data-text="${t}" data-id="${id}" data-clip="${c}" type="button">🔊 1.0x めたん</button>
+      <button class="btn ghost btn-speak" data-rate="0.75" data-text="${t}" data-id="${id}" data-clip="${c}" type="button">🐢 0.75x そら</button>
+    </span>`;
+  }
+  return `<span class="speak-pair">
+    <button class="btn ghost btn-sm btn-speak" data-rate="1.0" data-text="${t}" data-id="${id}" data-clip="${c}" title="主音色 1.0x（四国めたん）" type="button">🔊 1.0x</button>
+    <button class="btn ghost btn-sm btn-speak" data-rate="0.75" data-text="${t}" data-id="${id}" data-clip="${c}" title="慢速清晰 0.75x（九州そら）" type="button">🐢 0.75x</button>
+  </span>`;
+}
+
+function renderSensesHtml(w) {
+  if (Array.isArray(w.senses) && w.senses.length > 0) {
+    return `<div class="sense-list">
+      ${w.senses
+        .map((s, idx) => {
+          const num = SENSE_NUMS[idx] || `${idx + 1}.`;
+          const ex = s.example;
+          return `<div class="sense-item">
+            <div class="sense-head">
+              <span class="sense-num">${num}</span>
+              <span class="sense-gloss">${esc(s.gloss_zh)}</span>
+              ${s.register ? `<span class="chip">${esc(s.register)}</span>` : ""}
+              ${s.kanji_note ? `<span class="chip warn">此义常写作：${esc(s.kanji_note)}</span>` : ""}
+            </div>
+            ${s.occasion_zh ? `<div class="sense-occasion"><strong>适用场合：</strong>${esc(s.occasion_zh)}</div>` : ""}
+            ${ex ? `<div class="example-box">
+              <div class="between">
+                <span style="font-weight:600;">${esc(ex.ja)}</span>
+                ${renderSpeakPair(w.id, ex.ja, `sense:${idx}`, false)}
+              </div>
+              <div class="muted">${esc(ex.zh)}</div>
+            </div>` : ""}
+          </div>`;
+        })
+        .join("")}
+    </div>`;
+  }
+  const ex = w.examples?.[0];
+  return `<p style="margin:0 0 6px;"><strong>释义：</strong>${esc(w.meaning_zh)}</p>
+    ${ex ? `<div class="example-box">
+      <div class="between">
+        <span style="font-weight:600;">${esc(ex.ja)}</span>
+        ${renderSpeakPair(w.id, ex.ja, "sense:0", false)}
+      </div>
+      <div class="muted">${esc(ex.zh)}</div>
+    </div>` : ""}`;
+}
+
 function renderFurigana(item) {
   if (Array.isArray(item.furigana) && item.furigana.length > 0) {
     return item.furigana
@@ -310,7 +396,6 @@ function renderLookup() {
   } else {
     container.innerHTML = matched
       .map((w) => {
-        const ex = w.examples?.[0];
         const kvgCount = w.kanjivg_meta?.length || 0;
         return `<article class="card">
           <div class="between">
@@ -319,8 +404,7 @@ function renderLookup() {
               ${renderPitchSvg(w.pitch_accent)}
             </div>
             <div class="row">
-              <button class="btn primary btn-speak" data-rate="1.0" data-text="${esc(w.reading)}" data-id="${esc(w.id)}" type="button">🔊 1.0x めたん</button>
-              <button class="btn ghost btn-speak" data-rate="0.75" data-text="${esc(w.reading)}" data-id="${esc(w.id)}" type="button">🐢 0.75x そら</button>
+              ${renderSpeakPair(w.id, w.reading, "word", true)}
             </div>
           </div>
           <div class="row" style="margin:4px 0 8px;">
@@ -331,15 +415,8 @@ function renderLookup() {
             ${kvgCount ? `<button class="chip-btn btn-kvg" data-id="${esc(w.id)}" type="button">✍ 笔顺(${kvgCount}字)</button>` : ""}
             <button class="chip-btn btn-correct" data-id="${esc(w.id)}" data-text="${esc(w.headword + " / " + w.meaning_zh)}" type="button">纠错</button>
           </div>
-          <p style="margin:0 0 6px;"><strong>释义：</strong>${esc(w.meaning_zh)}</p>
-          ${w.etymology_note ? `<p class="muted" style="margin:0 0 6px;"><strong>语源线索（${esc(w.etymology_tier)}）：</strong>${esc(w.etymology_note)}</p>` : ""}
-          ${ex ? `<div class="example-box">
-            <div class="between">
-              <span style="font-weight:600;">${esc(ex.ja)}</span>
-              <button class="btn ghost btn-speak" data-rate="1.0" data-text="${esc(ex.ja)}" data-id="${esc(w.id)}" type="button">🔊</button>
-            </div>
-            <div class="muted">${esc(ex.zh)}</div>
-          </div>` : ""}
+          ${renderSensesHtml(w)}
+          ${w.etymology_note ? `<p class="muted" style="margin:8px 0 0;"><strong>语源线索（${etymTierLabel(w.etymology_tier)}）：</strong>${esc(w.etymology_note)}</p>` : ""}
         </article>`;
       })
       .join("");
@@ -375,7 +452,7 @@ function renderStrataAndSchemas(q) {
       (v) => `<div class="card">
         <div class="between">
           <strong>动词 / 助词核心意象：「${esc(v.headword)}」</strong>
-          <span class="chip primary">Image Schema</span>
+          <span class="chip primary">核心意象</span>
         </div>
         <p style="margin:6px 0;">${esc(v.core_image_zh)}</p>
         <div class="ribbon-stages">
@@ -453,12 +530,11 @@ async function renderStudy() {
     <div class="headword">${appState.studyDir === "cloze_example" ? esc(prompt.front) : renderFurigana(w)}</div>
     ${appState.studyDir === "cloze_example" ? `<div class="muted" style="margin-bottom:6px;">提示：${esc(prompt.hint)}</div>` : ""}
     <div class="row" style="margin:6px 0 10px;">
-      <button class="btn primary btn-speak" data-rate="1.0" data-text="${esc(w.reading)}" data-id="${esc(w.id)}" type="button">🔊 1.0x 四国めたん</button>
-      <button class="btn ghost btn-speak" data-rate="0.75" data-text="${esc(w.reading)}" data-id="${esc(w.id)}" type="button">🐢 0.75x 九州そら</button>
+      <button class="btn primary btn-speak" data-rate="1.0" data-text="${esc(w.reading)}" data-id="${esc(w.id)}" data-clip="word" type="button">🔊 1.0x 四国めたん</button>
+      <button class="btn ghost btn-speak" data-rate="0.75" data-text="${esc(w.reading)}" data-id="${esc(w.id)}" data-clip="word" type="button">🐢 0.75x 九州そら</button>
     </div>
     ${appState.cardFlipped ? `<div style="border-top:1px solid var(--line);padding-top:12px;width:100%;text-align:left;">
-      <p style="margin:0 0 6px;"><strong>释义：</strong>${esc(w.meaning_zh)}</p>
-      ${w.examples?.[0] ? `<div class="example-box"><div>${esc(w.examples[0].ja)}</div><div class="muted">${esc(w.examples[0].zh)}</div></div>` : ""}
+      ${renderSensesHtml(w)}
     </div>` : `<p class="muted">点击「翻卡查看释义」检查记忆</p>`}
   `;
 
@@ -492,17 +568,20 @@ function renderGrammar() {
       const fs = g.four_stage || {};
       const ex = g.examples?.[0];
       const q = g.quiz;
+      const pzh = g.pattern_zh || localizeGrammarPattern(g.pattern);
+      const czh = g.connection_zh || localizeGrammarPattern(g.connection);
       return `<article class="card">
         <div class="between">
           <div>
-            <div style="font-family:var(--head-font);font-size:19px;font-weight:800;">${esc(g.pattern)}</div>
+            <div style="font-family:var(--head-font);font-size:19px;font-weight:800;">${esc(pzh)}</div>
             <div class="muted"><strong>核心含义：</strong>${esc(g.meaning_zh)}</div>
+            ${czh ? `<div class="muted" style="font-size:12px;"><strong>接续：</strong>${esc(czh)}</div>` : ""}
           </div>
           <div class="row">
             <span class="chip primary">${esc(g.jlpt_level)}</span>
             ${(g.scene_tags || []).map((s) => `<span class="chip accent">${esc(s)}</span>`).join("")}
             ${renderQaChip(g.qa_status)}
-            <button class="chip-btn btn-correct" data-id="${esc(g.id)}" data-text="${esc(g.pattern)}" type="button">纠错</button>
+            <button class="chip-btn btn-correct" data-id="${esc(g.id)}" data-text="${esc(pzh)}" type="button">纠错</button>
           </div>
         </div>
         <div class="ribbon-stages">
@@ -514,7 +593,7 @@ function renderGrammar() {
         ${ex ? `<div class="example-box">
           <div class="between">
             <span style="font-weight:600;">${esc(ex.ja)}</span>
-            <button class="btn ghost btn-speak" data-rate="1.0" data-text="${esc(ex.ja)}" data-id="${esc(g.id)}" type="button">🔊</button>
+            ${renderSpeakPair(g.id, ex.ja, "grammar:0", false)}
           </div>
           <div class="muted">${esc(ex.zh)}</div>
         </div>` : ""}
@@ -533,18 +612,152 @@ function renderGrammar() {
 // ---------------------------------------------------------------------------
 // 4. 刷题与错题本
 // ---------------------------------------------------------------------------
-function rebuildQuizBank() {
-  appState.quizItems = [
+function buildFullQuizBank() {
+  return [
     ...buildGrammarQuiz(appState.grammar),
     ...buildVocabQuiz(appState.vocabAll, "meaning"),
   ];
+}
+
+function rebuildQuizBank() {
+  appState.quizPoolMode = "all";
+  appState.quizItems = buildFullQuizBank();
   appState.quizIndex = 0;
   appState.quizAnswered = false;
+  const banner = $("wrongDrillBanner");
+  if (banner) banner.classList.add("hidden");
+}
+
+function setQuizSubTab(subTab) {
+  appState.quizSubTab = subTab === "wrong" ? "wrong" : "practice";
+  $("quizSubTabPractice").classList.toggle("active", appState.quizSubTab === "practice");
+  $("quizSubTabWrong").classList.toggle("active", appState.quizSubTab === "wrong");
+  $("quizPracticeView").classList.toggle("hidden", appState.quizSubTab !== "practice");
+  $("wrongBookView").classList.toggle("hidden", appState.quizSubTab !== "wrong");
+  if (appState.quizSubTab === "wrong") {
+    renderWrongBook();
+  }
+}
+
+function resolveWrongItem(itemId) {
+  const v = appState.vocabAll.find((x) => x.id === itemId);
+  if (v) return { type: "vocab", item: v };
+  const g = appState.grammar.find((x) => x.id === itemId);
+  if (g) return { type: "grammar", item: g };
+  return null;
+}
+
+async function updateWrongBookCounters() {
+  const wb = await appState.storage.getWrongBook();
+  const entries = Object.values(wb);
+  const unresolved = entries.filter((x) => !x.resolved).length;
+  $("wrongCountBadge").textContent = String(unresolved);
+  $("wrongBookSummary").textContent = `当前错题本共 ${entries.length} 项（未掌握 ${unresolved} / 已掌握 ${entries.length - unresolved}）`;
+  return wb;
+}
+
+async function startWrongBookDrill() {
+  const wb = await appState.storage.getWrongBook();
+  const targetIds = new Set(Object.values(wb).filter((x) => !x.resolved).map((x) => x.item_id));
+  if (!targetIds.size) {
+    showBanner("太棒啦，当前没有未掌握的错题需要专项重练。");
+    return;
+  }
+  const drillItems = buildFullQuizBank().filter((q) => targetIds.has(q.ref_id));
+  if (!drillItems.length) {
+    showBanner("未在当前题库中找到匹配的错题。", true);
+    return;
+  }
+  appState.quizPoolMode = "wrong_drill";
+  appState.quizItems = drillItems;
+  appState.quizIndex = 0;
+  appState.quizAnswered = false;
+  $("wrongDrillLabel").textContent = `错题专项重练中（共 ${drillItems.length} 题，答对后可一键标为已掌握）`;
+  $("wrongDrillBanner").classList.remove("hidden");
+  setQuizSubTab("practice");
+  await renderQuiz();
+}
+
+async function renderWrongBook() {
+  const wb = await updateWrongBookCounters();
+  const box = $("wrongBookList");
+  const allRows = Object.values(wb).sort((a, b) => String(b.last_wrong_at || "").localeCompare(String(a.last_wrong_at || "")));
+  const filtered = allRows.filter((row) => {
+    if (appState.wrongFilter === "unresolved") return !row.resolved;
+    if (appState.wrongFilter === "resolved") return Boolean(row.resolved);
+    return true;
+  });
+
+  if (!filtered.length) {
+    const emptyHint =
+      appState.wrongFilter === "unresolved"
+        ? "暂无未掌握的错题，继续保持！"
+        : appState.wrongFilter === "resolved"
+          ? "还没有标记为已掌握的错题。"
+          : "错题本还是空的。在「随堂刷题」中答错的词条或语法会自动收录到这里。";
+    box.innerHTML = `<div class="card muted">${emptyHint}</div>`;
+    return;
+  }
+
+  box.innerHTML = filtered
+    .map((row) => {
+      const resolvedObj = resolveWrongItem(row.item_id);
+      const isResolved = Boolean(row.resolved);
+      const when = row.last_wrong_at ? String(row.last_wrong_at).replace("T", " ").slice(0, 16) : "-";
+      if (!resolvedObj) {
+        return `<article class="card wrong-card ${isResolved ? "is-resolved" : ""}">
+          <div class="between">
+            <strong>${esc(row.item_id)}</strong>
+            <button class="btn btn-sm ghost btn-toggle-wrong" data-id="${esc(row.item_id)}" data-resolved="${isResolved ? "0" : "1"}" type="button">${isResolved ? "↩ 移回未掌握" : "✅ 标记已掌握"}</button>
+          </div>
+          <div class="wrong-meta">错 ${row.wrong_count || 1} 次 · 最近出错：${esc(when)}</div>
+        </article>`;
+      }
+      if (resolvedObj.type === "vocab") {
+        const w = resolvedObj.item;
+        const s0 = w.senses?.[0];
+        return `<article class="card wrong-card ${isResolved ? "is-resolved" : ""}">
+          <div class="between">
+            <div>
+              <span style="font-family:var(--head-font);font-size:20px;font-weight:800;">${renderFurigana(w)}</span>
+              <span class="chip primary" style="margin-left:6px;">${esc(w.jlpt_level)} · 词汇</span>
+              <span class="chip ${isResolved ? "ok" : "accent"}" style="margin-left:4px;">${isResolved ? "已掌握" : `错 ${row.wrong_count || 1} 次`}</span>
+            </div>
+            ${renderSpeakPair(w.id, w.reading, "word", false)}
+          </div>
+          <div style="margin:6px 0 4px;"><strong>核心释义：</strong>${esc(w.meaning_zh)}</div>
+          ${s0?.occasion_zh ? `<div class="sense-occasion"><strong>适用场合：</strong>${esc(s0.occasion_zh)}</div>` : ""}
+          <div class="wrong-meta">最近出错：${esc(when)} ｜ ID: ${esc(w.id)}</div>
+          <div class="row">
+            <button class="btn btn-sm ghost btn-jump-detail" data-type="vocab" data-query="${esc(w.headword)}" type="button">📖 查详情</button>
+            <button class="btn btn-sm ${isResolved ? "ghost" : "primary"} btn-toggle-wrong" data-id="${esc(w.id)}" data-resolved="${isResolved ? "0" : "1"}" type="button">${isResolved ? "↩ 移回未掌握" : "✅ 标记已掌握"}</button>
+          </div>
+        </article>`;
+      }
+      const g = resolvedObj.item;
+      const pzh = g.pattern_zh || localizeGrammarPattern(g.pattern);
+      return `<article class="card wrong-card ${isResolved ? "is-resolved" : ""}">
+        <div class="between">
+          <div>
+            <span style="font-family:var(--head-font);font-size:18px;font-weight:800;">${esc(pzh)}</span>
+            <span class="chip primary" style="margin-left:6px;">${esc(g.jlpt_level)} · 语法</span>
+            <span class="chip ${isResolved ? "ok" : "accent"}" style="margin-left:4px;">${isResolved ? "已掌握" : `错 ${row.wrong_count || 1} 次`}</span>
+          </div>
+          ${g.examples?.[0] ? renderSpeakPair(g.id, g.examples[0].ja, "grammar:0", false) : ""}
+        </div>
+        <div style="margin:6px 0 4px;"><strong>核心含义：</strong>${esc(g.meaning_zh)}</div>
+        <div class="wrong-meta">最近出错：${esc(when)} ｜ ID: ${esc(g.id)}</div>
+        <div class="row">
+          <button class="btn btn-sm ghost btn-jump-detail" data-type="grammar" data-lvl="${esc(g.jlpt_level)}" type="button">🌱 看语法卡</button>
+          <button class="btn btn-sm ${isResolved ? "ghost" : "primary"} btn-toggle-wrong" data-id="${esc(g.id)}" data-resolved="${isResolved ? "0" : "1"}" type="button">${isResolved ? "↩ 移回未掌握" : "✅ 标记已掌握"}</button>
+        </div>
+      </article>`;
+    })
+    .join("");
 }
 
 async function renderQuiz() {
-  const wb = await appState.storage.getWrongBook();
-  $("wrongBookSummary").textContent = `当前错题本记录 ${Object.keys(wb).length} 项`;
+  await updateWrongBookCounters();
   const box = $("quizCard");
   if (!appState.quizItems.length) {
     box.innerHTML = `<p class="muted">暂无可用题库。</p>`;
@@ -554,7 +767,7 @@ async function renderQuiz() {
   const isSrs = appState.quizMode === "srs";
   box.innerHTML = `
     <div class="between">
-      <span class="chip primary">${esc(q.jlpt_level)} · ${esc(q.kind)} · 第 ${appState.quizIndex + 1} / ${appState.quizItems.length} 题</span>
+      <span class="chip primary">${esc(q.jlpt_level)} · ${quizKindLabel(q.kind)} · 第 ${appState.quizIndex + 1} / ${appState.quizItems.length} 题</span>
       <span class="chip ${isSrs ? "ok" : "warn"}">${isSrs ? "答后回喂 FSRS 间隔" : "自由刷题：绝不改间隔"}</span>
     </div>
     <p style="font-size:16px;font-weight:700;margin:12px 0 8px;">${esc(q.prompt)}</p>
@@ -563,9 +776,13 @@ async function renderQuiz() {
     </div>
     <div id="quizFb" class="banner hidden" style="margin-top:12px;"></div>
     <div class="row" style="margin-top:10px;justify-content:flex-end;">
+      <button id="btnMarkResolvedFromQuiz" class="btn primary hidden" data-id="${esc(q.ref_id)}" type="button">✅ 标记此错题已掌握</button>
       <button id="btnNextQuiz" class="btn ghost" type="button">下一题</button>
     </div>
   `;
+  if (appState.quizSubTab === "wrong") {
+    await renderWrongBook();
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -594,6 +811,7 @@ function renderAbout() {
   $("runtimeStatusGrid").innerHTML = [
     { k: "运行模式", v: modeLabel },
     { k: "已校对条目", v: stats.verified_total ?? appState.vocabAll.length + appState.grammar.length },
+    { k: "离线配音条数", v: appState.audioManifest?.clip_count ?? 0 },
     { k: "待仲裁分歧", v: stats.dispute_remaining ?? 0 },
     { k: "熔断隔离", v: stats.quarantined ?? 0 },
     { k: "分包数量", v: appState.manifest?.packs?.length ?? 0 },
@@ -609,17 +827,28 @@ function renderAbout() {
 // ---------------------------------------------------------------------------
 async function loadAllData() {
   try {
-    const [manifest, links, voice, ui] = await Promise.all([
+    const [manifest, links, voice, ui, audioManifest] = await Promise.all([
       fetch("./data/processed/manifest.json").then((r) => r.json()),
       fetch("./config/links.json").then((r) => r.json()).catch(() => ({})),
       fetch("./config/approved_voice.json").then((r) => r.json()).catch(() => null),
       fetch("./config/approved_ui.json").then((r) => r.json()).catch(() => null),
+      fetch("./data/processed/audio/audio_manifest.json").then((r) => (r.ok ? r.json() : null)).catch(() => null),
     ]);
     appState.manifest = manifest;
     appState.links = links;
     appState.approvedVoice = voice;
     appState.approvedUi = ui;
-    if (voice) appState.audio.setApprovedVoiceConfig(voice);
+    appState.audioManifest = audioManifest;
+    // 绑定真实 VOICEVOX 双音色离线音频包（1.0x 四国めたん / 0.75x 九州そら）；未命中时自动回退系统原生 TTS
+    appState.audio = createAudioScheduler({
+      approvedVoiceConfig: voice,
+      resolveOfflineUrl: (itemId, rate, _selectedVoice, clipKey = "word") => {
+        const rateStr = rate === 0.75 ? "0.75" : "1.0";
+        const key = `${itemId}:${clipKey}:${rateStr}`;
+        const fname = appState.audioManifest?.clips?.[key];
+        return fname ? `./data/processed/audio/${fname}` : null;
+      },
+    });
 
     const savedTheme = localStorage.getItem(THEME_STORAGE_KEY);
     applyTheme(savedTheme || ui?.default_theme || "style_a");
@@ -663,6 +892,7 @@ async function loadAllData() {
     $("runtimeBadgeDesk").innerHTML = `
       <b>${appState.runtimePaths?.is_portable ? "Windows 便携版 (./data/)" : appState.storage.backend === "tauri-sqlite" ? "SQLite 物理分离" : "离线 Web 模式"}</b><br>
       词库 ${appState.vocabAll.length} 词 · 语法 ${appState.grammar.length} 条<br>
+      离线配音：${appState.audioManifest?.clip_count ?? 0} 条 MP3<br>
       主音：四国めたん 1.0x<br>
       慢速：九州そら 0.75x
     `;
@@ -839,7 +1069,38 @@ function bindEvents() {
     renderGrammar();
   });
 
-  // 做题模式切换
+  // 做题模式与错题本子页切换
+  $("quizSubTabSwitch").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-qtab]");
+    if (!b) return;
+    setQuizSubTab(b.dataset.qtab);
+  });
+  $("btnOpenWrongBook").addEventListener("click", () => setQuizSubTab("wrong"));
+  $("btnExitWrongDrill").addEventListener("click", async () => {
+    rebuildQuizBank();
+    await renderQuiz();
+  });
+  $("wrongFilterRow").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-wf]");
+    if (!b) return;
+    appState.wrongFilter = b.dataset.wf;
+    $("wrongFilterRow").querySelectorAll("button").forEach((x) => x.classList.toggle("active", x === b));
+    renderWrongBook();
+  });
+  $("btnDrillWrong").addEventListener("click", startWrongBookDrill);
+  $("btnExportWrongAnki").addEventListener("click", async () => {
+    const wb = await appState.storage.getWrongBook();
+    const ids = new Set(Object.values(wb).filter((x) => !x.resolved).map((x) => x.item_id));
+    if (!ids.size) {
+      showBanner("当前没有未掌握的错题可导出。");
+      return;
+    }
+    const wItems = appState.vocabAll.filter((x) => ids.has(x.id));
+    const gItems = appState.grammar.filter((x) => ids.has(x.id));
+    const tsv = exportAnkiTsv(wItems, gItems);
+    const res = await exportFileSafe(`nihongo_app_wrongbook_anki_${new Date().toISOString().slice(0, 10)}.txt`, tsv, "text/tab-separated-values;charset=utf-8");
+    if (!res.canceled) showBanner(res.path ? `已导出错题 Anki 文件至：${res.path}` : "已导出错题本 Anki 导入文件。");
+  });
   $("quizModeSwitch").addEventListener("click", async (e) => {
     const b = e.target.closest("button[data-mode]");
     if (!b) return;
@@ -902,8 +1163,47 @@ function bindEvents() {
 
     const sp = e.target.closest(".btn-speak");
     if (sp) {
-      const res = await appState.audio.speak(sp.dataset.text || "", Number(sp.dataset.rate || 1.0), sp.dataset.id || null);
+      const res = await appState.audio.speak(
+        sp.dataset.text || "",
+        Number(sp.dataset.rate || 1.0),
+        sp.dataset.id || null,
+        sp.dataset.clip || "word"
+      );
       if (!res.ok) showBanner(`语音提示：${res.reason}`, true);
+      return;
+    }
+
+    const tw = e.target.closest(".btn-toggle-wrong");
+    if (tw) {
+      const id = tw.dataset.id;
+      const resolvedVal = Number(tw.dataset.resolved || 0);
+      const wb = await appState.storage.getWrongBook();
+      const prev = wb[id];
+      if (prev) {
+        await appState.storage.upsertWrongBook({
+          ...prev,
+          resolved: resolvedVal,
+          updated_at: new Date().toISOString(),
+        });
+        await persistBrowserProgress();
+        await renderWrongBook();
+        showBanner(resolvedVal ? `已将 ${id} 标记为已掌握。` : `已将 ${id} 移回未掌握错题本。`);
+      }
+      return;
+    }
+
+    const jd = e.target.closest(".btn-jump-detail");
+    if (jd) {
+      if (jd.dataset.type === "vocab") {
+        $("searchInput").value = jd.dataset.query || "";
+        switchTab("lookup");
+        renderLookup();
+      } else {
+        appState.grammarLvl = ["N5", "N4", "N3"].includes(jd.dataset.lvl) ? "0_n3" : jd.dataset.lvl || "ALL";
+        $("grammarLevelFilter").querySelectorAll("button").forEach((x) => x.classList.toggle("active", x.dataset.lvl === appState.grammarLvl));
+        switchTab("grammar");
+        renderGrammar();
+      }
       return;
     }
 
@@ -961,8 +1261,28 @@ function bindEvents() {
       fb.classList.remove("hidden", "warn");
       if (!result.isCorrect) fb.classList.add("warn");
       fb.textContent = `${result.isCorrect ? "回答正确！" : "回答有误。"} ${result.explanation}（${result.srsUpdated ? "已回喂 FSRS 间隔" : "自由模式：未改动 FSRS"}）`;
+      const wb = await updateWrongBookCounters();
+      const markBtn = $("btnMarkResolvedFromQuiz");
+      if (markBtn && result.isCorrect && wb[q.ref_id] && !wb[q.ref_id].resolved) {
+        markBtn.classList.remove("hidden");
+      }
+      return;
+    }
+
+    if (e.target.id === "btnMarkResolvedFromQuiz") {
+      const id = e.target.dataset.id;
       const wb = await appState.storage.getWrongBook();
-      $("wrongBookSummary").textContent = `当前错题本记录 ${Object.keys(wb).length} 项`;
+      if (wb[id]) {
+        await appState.storage.upsertWrongBook({
+          ...wb[id],
+          resolved: 1,
+          updated_at: new Date().toISOString(),
+        });
+        await persistBrowserProgress();
+        await updateWrongBookCounters();
+        e.target.classList.add("hidden");
+        showBanner(`已将 ${id} 标记为已掌握！`);
+      }
       return;
     }
 

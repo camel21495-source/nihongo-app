@@ -14,6 +14,7 @@ from __future__ import annotations
 import datetime as dt
 import hashlib
 import json
+import re
 import sqlite3
 import sys
 from pathlib import Path
@@ -30,8 +31,33 @@ PROCESSED_DIR = ROOT_DIR / "data" / "processed"
 INDEX_DB_PATH = ROOT_DIR / "data" / "raw" / "large_cache" / "open_bases_index.sqlite"
 
 SCHEMA_VERSION = 1
-DEFAULT_PACK_VERSION = "1.0.0"
+DEFAULT_PACK_VERSION = "1.1.0"
 LEVEL_RANK = {"N5": 0, "N4": 1, "N3": 2, "N2": 3, "N1": 4}
+
+
+def localize_grammar_pattern(text: str) -> str:
+    """将开源语法提纲中的英文占位词确定性转为自然中文表达（兜底函数）。"""
+    s = str(text or "").strip()
+    if not s:
+        return ""
+    repls = [
+        (r"\bNumber\s*/\s*counter\b", "数量词"),
+        (r"\bnumber\s*\+\s*counter\b", "数量词"),
+        (r"\bsometimes follows other particles\s*:", "有时接在其他助词后："),
+        (r"\badjective\b", "形容词"),
+        (r"\bNoun\b", "名词"),
+        (r"\bnoun\b", "名词"),
+        (r"\bClause\b", "小句"),
+        (r"\bclause\b", "小句"),
+        (r"\bVerb\b", "动词"),
+        (r"\bverb\b", "动词"),
+        (r"\bcounter\b", "量词"),
+        (r"\bnumber\b", "数字"),
+        (r"\bor\b", "或"),
+    ]
+    for pat, rep in repls:
+        s = re.sub(pat, rep, s, flags=re.IGNORECASE)
+    return re.sub(r"\s{2,}", " ", s).strip()
 
 
 def read_jsonl(path: Path) -> list[dict[str, Any]]:
@@ -86,6 +112,16 @@ def enrich_vocab(rec: dict[str, Any], conn: sqlite3.Connection) -> dict[str, Any
         kvg = conn.execute("SELECT kvg_id, stroke_count FROM kanjivg WHERE literal = ?", (ch,)).fetchone()
         if kvg:
             strokes.append({"kanji": ch, "kvg_id": kvg[0], "stroke_count": kvg[1]})
+    senses = rec.get("senses") or []
+    if senses:
+        examples = [s["example"] for s in senses if isinstance(s, dict) and s.get("example")]
+    else:
+        examples = [
+            {
+                "ja": rec["example_ja"],
+                "zh": rec["example_zh"],
+            }
+        ]
     return {
         "id": rec["id"],
         "source_fact_id": rec["source_fact_id"],
@@ -97,12 +133,8 @@ def enrich_vocab(rec: dict[str, Any], conn: sqlite3.Connection) -> dict[str, Any
         "pitch_accent": rec.get("pitch_accent", ""),
         "word_layer": rec.get("word_layer", "wago"),
         "meaning_zh": rec["meaning_zh"],
-        "examples": [
-            {
-                "ja": rec["example_ja"],
-                "zh": rec["example_zh"],
-            }
-        ],
+        "senses": senses,
+        "examples": examples,
         "kanjivg_meta": strokes,
         "etymology_tier": rec.get("etymology_tier", "unknown"),
         "etymology_note": rec.get("etymology_note", ""),
@@ -118,7 +150,9 @@ def strip_grammar(rec: dict[str, Any]) -> dict[str, Any]:
         "id": rec["id"],
         "source_fact_id": rec["source_fact_id"],
         "pattern": rec["pattern"],
+        "pattern_zh": rec.get("pattern_zh") or localize_grammar_pattern(rec["pattern"]),
         "connection": rec.get("connection", ""),
+        "connection_zh": rec.get("connection_zh") or localize_grammar_pattern(rec.get("connection", "")),
         "jlpt_level": rec["jlpt_level"],
         "scene_tags": rec.get("scene_tags", []),
         "meaning_zh": rec["meaning_zh"],

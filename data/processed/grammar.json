@@ -1,15 +1,17 @@
 {
   "pack_name": "grammar",
-  "pack_version": "1.0.0",
+  "pack_version": "1.1.0",
   "schema_version": 1,
-  "updated_at": "2026-12-29T08:34:09.880031+00:00",
+  "updated_at": "2026-12-29T10:51:28.767540+00:00",
   "license_notice": "原创讲解/例句/题库 CC BY-NC-SA 4.0；第三方开源底库保留原协议（见 docs/SOURCES.md）；绝不包含商业版权词典。",
   "items": [
     {
       "id": "g_0001",
       "source_fact_id": "g_0001",
       "pattern": "A のほうが B より + adjective",
+      "pattern_zh": "A のほうが B より + 形容词",
       "connection": "A のほうが B より + adjective",
+      "connection_zh": "名词（或动词辞书形等）A + のほうが + 名词（或动词辞书形等）B + より + 一类/二类形容词（也可语序互换为「B より A のほうが」）",
       "jlpt_level": "N5",
       "scene_tags": [
         "日常"
@@ -50,7 +52,9 @@
       "id": "g_0002",
       "source_fact_id": "g_0002",
       "pattern": "Noun (or number + counter) + だけ",
+      "pattern_zh": "名词（或数量词＋量词）+ だけ",
       "connection": "Noun + だけ; Number/counter + だけ",
+      "connection_zh": "名词 + だけ；数量词（数字＋量词）+ だけ（可取代「が」「を」，也可与「に」「で」「と」等格助词并用）",
       "jlpt_level": "N5",
       "scene_tags": [
         "日常",
@@ -92,7 +96,9 @@
       "id": "g_0078",
       "source_fact_id": "g_0078",
       "pattern": "Clause + が / けど / けれども",
+      "pattern_zh": "小句 + が / けど / けれども",
       "connection": "Clause + が / けど / けれども + clause",
+      "connection_zh": "前项小句（普通形或礼貌形「です・ます」）+ が / けど / けれども + 后项小句（口语中也常在「～んですけど。」处收尾）",
       "jlpt_level": "N4",
       "scene_tags": [
         "日常",
@@ -134,7 +140,9 @@
       "id": "g_0168",
       "source_fact_id": "g_0168",
       "pattern": "Noun + こそ",
+      "pattern_zh": "名词 + こそ",
       "connection": "Noun + こそ; sometimes follows other particles: からこそ , のこそ",
+      "connection_zh": "名词 + こそ（取代「が」「を」）；也可接在部分助词之后，如「からこそ」「ばこそ」「でこそ」「にこそ」",
       "jlpt_level": "N3",
       "scene_tags": [
         "职场",
@@ -176,7 +184,9 @@
       "id": "g_0323",
       "source_fact_id": "g_0323",
       "pattern": "Noun + はともかく(として)",
+      "pattern_zh": "名词 + はともかく（として）",
       "connection": "Noun + はともかく / はともかくとして",
+      "connection_zh": "名词 + はともかく / はともかくとして（也可接「动词普通形＋の／こと／かどうか」等名词化成分）",
       "jlpt_level": "N2",
       "scene_tags": [
         "职场",
@@ -218,7 +228,9 @@
       "id": "g_0464",
       "source_fact_id": "g_0464",
       "pattern": "Noun + ならでは(の)",
+      "pattern_zh": "名词 + ならでは（の）",
       "connection": "Noun + ならではの + noun ; noun + ならでは",
+      "connection_zh": "名词 + ならではの + 名词（作定语修饰）；名词 + ならでは（だ）（作句末谓语或体言收束）",
       "jlpt_level": "N1",
       "scene_tags": [
         "学术书面",

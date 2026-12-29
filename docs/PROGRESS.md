@@ -1,7 +1,7 @@
 # nihongo-app 全局状态机与交接单（PROGRESS.md）
 
 > **最后更新**：2026-12-29
-> **当前状态**：`STEP_15_LOCAL_PREP_DONE`（CI 前 5 项加固修复、正式版 `www/index.html` 手机 `390×844` 全 5 页截图实测、扩展核心单测 **34/34** 与本地固定 Android Release Keystore 均已完成！`ip_audit.py` `blocked: false`、`ci_gate_check.py` 与 `E:\日语学习app demo` 49 文件零改动核验全绿。下一步：推送 GitHub + 填入 4 个 Actions Secrets + 触发三包构建与 **Step 15 多端真机验收**）
+> **当前状态**：`READY_FOR_BETA_TEST`（Windows CRLF SHA256 问题已根治，CI Run `52498609481` 全绿产出新版三包；**Windows 便携版实测 `./data/nihongo_app.sqlite` 6 大分包 36 条零报错入库**，**MuMu 模拟器 Android 15 实测 6 大分包 36 条入库 + 返回键拦截正常**！待主人体验确认后即可打正式 Tag `v0.1.0-beta.1` 发布 GitHub Release）
 > **正式工作区**：`e:\nihonggo apuri`（原测试目录 `E:\日语学习app demo` 与外部 `open-ebook-kb/scripts/fetch_books.py` 均保持只读零改动）
 
 ---
@@ -15,7 +15,7 @@
 | `WAITING_HUMAN_VOICE` | **已解锁（已定稿）** | Step 9 已生成 `voice_audition.html` | 已拍板写入 `approved_voice.json`（主音色 `四国めたん` 1.0x + 慢速 `九州そら` 0.75x + 高频 1000 词可选离线包优先/系统 TTS 退路） |
 | `WAITING_HUMAN_UI` | **已解锁（已定稿）** | Step 10 已生成 `ui_review.html` | 已拍板写入 `approved_ui.json`（4 套可切换主题、默认 `A 和纸墨韵`、左侧色带四段语法卡、`14px` 圆角、`2.25` Ruby 行高、**零专有字体文件入库**） |
 | `RELEASE_AUDIT_BLOCKED` | 未触发 | Step 13 `ip_audit.py` 或 Step 14 云端卡口未通过 | 修复/隔离问题条目并重跑复核生成新 `audit_receipt.json` |
-| `READY_FOR_BETA_TEST` | 未触发 | 全流程构建与本地验收通过 | 用户执行真机/朋友内测并确认最终 Release 公开 |
+| `READY_FOR_BETA_TEST` | **已触发（待真机验收）** | 全流程构建与本地验收通过 | 三包已构建完成（Run `52492722699`），待主人完成 Windows / Nothing Phone 真机测试后决定是否打正式 Release Tag |
 
 ---
 
@@ -38,7 +38,7 @@
 | 阶段 5 | Step 12 | 捐赠入口（读 `config/links.json`）与低摩擦众包勘误 | **已完成** | 读取 `config/links.json`（未填自动隐藏，无假链接），角落咖啡入口不锁任何核心功能；卡片纠错按钮自动预填 `item_id` 与 `dict_version` |
 | 阶段 6 | Step 13 | 发布前全量扫雷 `scripts/ip_audit.py` 与脱敏凭证 | **已完成（`blocked=false`）** | 全量扫描 **36/36** 条记录：`lineage_complete=True`、`local_ref_clean=True`（`files_scanned=0, hit_count=0`）、`structure_clean=True`、`license_and_fonts_ok=True`（零专有字体文件）；脱敏凭证已更新至 `data/audit_receipt.json` |
 | 阶段 6 | Step 14 | GitHub Actions 云端卡口与三包自动构建 | **工作流已加固（待推送触发 CI）** | `scripts/ci_gate_check.py`（本地模拟扫 195 个文件通过）+ `.github/workflows/build-release.yml`：Windows 显式优先 `nihongo-app.exe`；Android 升级 `compileSdk 36` / `build-tools 35.0.0` / `NDK 27.2.12479018`、双重 `tauri icon`、显式 `zipalign` + `apksigner` 签名与验签（**注：Rust 代码与三包产物待 GitHub Actions 实际编译验收**） |
-| 阶段 6 | Step 15 | 固定 Keystore、Windows / Nothing Phone / MuMu 验收与朋友内测 | **本地签名就绪，待推送触发 CI** | 已用 JDK 17 `keytool` 生成固定 PKCS12 证书（仅存 gitignored `local_ref/signing/nihongo-app-release.jks`，alias=`nihongo_app_release`，SHA-256 指纹：`90:86:E5:A7:9D:D6:56:FD:C1:26:E3:62:F9:C7:98:8A:A8:7D:3D:87:1C:2C:15:DF:56:74:C1:C7:3F:36:93:D3`；严禁提交任何密钥/密码） |
+| 阶段 6 | Step 15 | 固定 Keystore、Windows / Nothing Phone / MuMu 验收与朋友内测 | **双端本地/模拟器实测通过** | 公开仓 https://github.com/camel21495-source/nihongo-app （CRLF SHA256 修复提交 `191459f0d079`：`.gitattributes` 锁 LF + `sync_www.py` SHA256 硬卡口 + Windows 构建前 `core.autocrlf false`）；CI Run https://github.com/camel21495-source/nihongo-app/actions/runs/52498609481 全绿（Win 2m02s / Android 4m00s）：便携版实测 `./data/webview2` 与 `./data/nihongo_app.sqlite` 自动落盘且 **6 分包 / 36 条全入库**；MuMu 15.0 Android 实测 **SQLite 物理分离 6 分包 / 36 条 + 返回键退回上一页**全过（注：Android 15 浅色主题下顶部状态栏时间文字偏淡，可作后续小优化） |
 
 ---
 
@@ -50,6 +50,6 @@
 - `E:\日语学习app demo` 保持只读零改动。
 
 ### 3.2 下一步行动清单（推送三包 CI & 持续扩量内容）
-1. **推送 GitHub 触发三包构建与 Step 15 真机验收**：本机 PATH 暂缺 `git`，主人可安装 Git 或使用 GitHub Desktop 将本仓库推送至新建 GitHub 仓库（`.gitignore` 已隔离 `local_ref/` 与证书）。在 **Settings → Secrets and variables → Actions** 按本地 `local_ref/signing/github_secrets.local.log` 填入 4 个固定签名 Secret（`ANDROID_KEYSTORE_BASE64`、`ANDROID_KEYSTORE_PASSWORD`、`ANDROID_KEY_ALIAS`、`ANDROID_KEY_PASSWORD`），并**立即将 `local_ref/signing/` 离线备份**。随后推送 Tag `v0.1.0-beta.1`（或在 Actions 手动 `workflow_dispatch` 选择 `release`），即可自动产出 Windows 安装版 `.exe`、便携版 `.zip` 与 `apksigner` 验签通过的 Android Release `.apk`，下载后在 Windows 与 Nothing Phone（或 MuMu）实测。
+1. **双端复验与正式发布（Step 15 收尾）**：修复版 Windows 安装版与便携版已下载至本地 `dist/beta_test/windows_fixed/`（便携版已验证 6 分包 / 36 条写入 `./data/nihongo_app.sqlite`），Android APK 已在 MuMu 15.0 安装并运行通过（保留在桌面方便主人体验）。待主人上 Nothing Phone 真机再过一遍（并确认是否顺手优化 Android 15 浅色主题状态栏图标颜色）后，即可打 Tag `v0.1.0-beta.1` 自动发布正式 GitHub Release（含 `SHA256SUMS.txt`）。请务必离线备份本地 `local_ref/signing/`！
 2. **上线前可填项**：如需开启爱发电 / Ko-fi / GitHub Issue 纠错跳转，只需在 `config/links.json` 填入真实 URL 并重跑 `sync_www.py`。
 3. **内容持续扩量（可随时并行）**：当前为全链路 36 条精选已校对种子（含语源四柱全样本）；随时可按已验证的黄金双轨（Qwen 跑 N5–N4 基础词 + 盲回译；子代理精写 595 语法卡、N3–N1 词汇、Top 150–200 汉字地层卡、Top 50 动词意象卡与 B 检纯日语校对）分批扩量全库。
