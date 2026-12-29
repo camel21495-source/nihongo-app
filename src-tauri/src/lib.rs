@@ -32,8 +32,7 @@ fn detect_portable_dir() -> Option<std::path::PathBuf> {
 }
 
 /// 获取运行时数据目录路径（便携版定向到 ./data/，安装版/移动端使用系统标准应用数据目录）。
-#[tauri::command]
-pub fn get_runtime_paths(app: tauri::AppHandle) -> Result<RuntimePaths, String> {
+fn resolve_runtime_paths(app: &tauri::AppHandle) -> Result<RuntimePaths, String> {
     #[cfg(not(mobile))]
     let (is_portable, base_dir) = if let Some(portable_dir) = detect_portable_dir() {
         (true, portable_dir)
@@ -68,6 +67,11 @@ pub fn get_runtime_paths(app: tauri::AppHandle) -> Result<RuntimePaths, String> 
         packs_dir: packs_dir.to_string_lossy().to_string(),
         ext_dict_dir: ext_dict_dir.to_string_lossy().to_string(),
     })
+}
+
+#[tauri::command]
+fn get_runtime_paths(app: tauri::AppHandle) -> Result<RuntimePaths, String> {
+    resolve_runtime_paths(&app)
 }
 
 /// 仅允许通过系统默认浏览器打开 http/https 外链，防止 App 主窗口跳走（同时守住 --no-sandbox 安全前提）。

@@ -6,7 +6,7 @@ use std::path::Path;
 use std::sync::Mutex;
 use tauri::State;
 
-use crate::get_runtime_paths;
+use crate::resolve_runtime_paths;
 
 pub const SCHEMA_VERSION: i64 = 1;
 
@@ -301,7 +301,7 @@ fn with_conn<T>(state: &State<'_, DbState>, f: impl FnOnce(&mut Connection) -> R
 
 #[tauri::command]
 pub fn db_init(app: tauri::AppHandle, state: State<'_, DbState>) -> Result<DbInitInfo, String> {
-    let paths = get_runtime_paths(app)?;
+    let paths = resolve_runtime_paths(&app)?;
     let conn = Connection::open(Path::new(&paths.db_path))
         .map_err(|e| format!("打开 SQLite 数据库失败: {e}"))?;
     let device_id = init_schema(&conn)?;
