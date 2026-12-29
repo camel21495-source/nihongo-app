@@ -1,0 +1,159 @@
+{
+  "pack_name": "n2",
+  "pack_version": "1.0.0",
+  "schema_version": 1,
+  "updated_at": "2026-12-29T08:34:09.880031+00:00",
+  "license_notice": "原创讲解/例句/题库 CC BY-NC-SA 4.0；第三方开源底库保留原协议（见 docs/SOURCES.md）；绝不包含商业版权词典。",
+  "items": [
+    {
+      "id": "w_002948",
+      "source_fact_id": "w_002948",
+      "headword": "曖昧",
+      "reading": "あいまい",
+      "furigana": [
+        {
+          "ruby": "曖",
+          "rt": "あい"
+        },
+        {
+          "ruby": "昧",
+          "rt": "まい"
+        }
+      ],
+      "jlpt_level": "N2",
+      "pos": [
+        "adj-na",
+        "n"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "kango",
+      "meaning_zh": "含糊不清，模糊，暧昧；立场或态度不明确。（常见搭配：曖昧な態度／曖昧な返事／記憶が曖昧だ；多用于描述表达、记忆或关系缺乏清晰界限。）",
+      "examples": [
+        {
+          "ja": "計画の予算について曖昧な返事をしたので、会議が長引いてしまった。",
+          "zh": "因为对计划的预算给出了含糊的答复，会议结果拖长了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "曖",
+          "kvg_id": "kvg:kanji_066d6",
+          "stroke_count": 17
+        },
+        {
+          "kanji": "昧",
+          "kvg_id": "kvg:kanji_06627",
+          "stroke_count": 9
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "据 Wiktionary（Kaikki）记录，该词源自中古汉语「曖昧」（拟音 'ojH mwojH）。",
+      "anchor_ref": "kaikki:ja:曖昧|https://en.wiktionary.org/wiki/%E6%9B%96%E6%98%A7#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_002949",
+      "source_fact_id": "w_002949",
+      "headword": "扇ぐ",
+      "reading": "あおぐ",
+      "furigana": [
+        {
+          "ruby": "扇",
+          "rt": "あお"
+        },
+        {
+          "ruby": "ぐ"
+        }
+      ],
+      "jlpt_level": "N2",
+      "pos": [
+        "v5g",
+        "vt"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "扇，煽（用扇子等拨动空气以送风、吹旺火苗或驱散热气）。（常见搭配：うちわで扇ぐ／風を扇ぐ／炭火を扇ぐ；注意勿与同音的「仰ぐ」“仰望、请教”混淆。）",
+      "examples": [
+        {
+          "ja": "停電でエアコンが止まったので、うちわで顔を扇いで暑さをしのいだ。",
+          "zh": "因为停电空调停了，便用团扇扇着脸来抵御炎热。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "扇",
+          "kvg_id": "kvg:kanji_06247",
+          "stroke_count": 10
+        },
+        {
+          "kanji": "ぐ",
+          "kvg_id": "kvg:kanji_03050",
+          "stroke_count": 3
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "据 Wiktionary（Kaikki）记录，该词继承自上古日语，语音历经 /apuɡu/ → /afuɡu/ → /auɡu/ → /aoɡu/ 演变（apu 至 ao 属不规则音变，可与「煽る」的演变对比）。",
+      "anchor_ref": "kaikki:ja:扇ぐ|https://en.wiktionary.org/wiki/%E6%89%87%E3%81%90#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_002950",
+      "source_fact_id": "w_002950",
+      "headword": "青白い",
+      "reading": "あおじろい",
+      "furigana": [
+        {
+          "ruby": "青",
+          "rt": "あお"
+        },
+        {
+          "ruby": "白",
+          "rt": "じろ"
+        },
+        {
+          "ruby": "い"
+        }
+      ],
+      "jlpt_level": "N2",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "4",
+      "word_layer": "wago",
+      "meaning_zh": "苍白的，惨白的；泛着青白光的。（多用于形容因受惊、生病、寒冷或疲惫而脸色发白，或形容月光、荧光灯等冷色调白光；常见搭配：青白い顔／青白い光。）",
+      "examples": [
+        {
+          "ja": "徹夜明けで青白い顔をした同僚に、温かいお茶を差し出した。",
+          "zh": "我给熬夜后脸色苍白的同事递上了一杯热茶。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "青",
+          "kvg_id": "kvg:kanji_09752",
+          "stroke_count": 8
+        },
+        {
+          "kanji": "白",
+          "kvg_id": "kvg:kanji_0767d",
+          "stroke_count": 5
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "compound_analysis",
+      "etymology_note": "复合词：由「青い（青／蓝）」的词干「青」与「白い（白）」组合而成；后项词首发生连浊（しろい → じろい）。",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    }
+  ]
+}

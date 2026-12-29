@@ -1,0 +1,276 @@
+{
+  "pack_name": "kanji_strata",
+  "pack_version": "1.0.0",
+  "schema_version": 1,
+  "updated_at": "2026-12-29T08:34:09.880031+00:00",
+  "license_notice": "原创讲解/例句/题库 CC BY-NC-SA 4.0；第三方开源底库保留原协议（见 docs/SOURCES.md）；绝不包含商业版权词典。",
+  "items": [
+    {
+      "id": "k_0001",
+      "source_fact_id": "kanjidic2:行",
+      "kanji": "行",
+      "grade": 2,
+      "stroke_count": 6,
+      "locked_on_readings": [
+        "コウ",
+        "ギョウ",
+        "アン"
+      ],
+      "goon": [
+        {
+          "reading": "ギョウ",
+          "examples": [
+            "修行（しゅぎょう）",
+            "行事（ぎょうじ）",
+            "行政（ぎょうせい）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "コウ",
+          "examples": [
+            "行動（こうどう）",
+            "銀行（ぎんこう）",
+            "旅行（りょこう）",
+            "実行（じっこう）"
+          ]
+        }
+      ],
+      "toon": [
+        {
+          "reading": "アン",
+          "examples": [
+            "行灯（あんどん）",
+            "行脚（あんぎゃ）"
+          ]
+        }
+      ],
+      "summary_zh": "“行”具有鲜明的吴・汉・唐三层音读分工：吴音ギョウ多见于佛教、传统行事与早期定型词（如修行、行事、行政；注：“行列”的ギョウ属惯用转用）；汉音コウ是日常与近代词汇的主力，中古浊音清化后多作抽象动作与机构用语（如行動、銀行、旅行、実行）；唐音アン则来自宋元明时期传入的禅宗与生活器具词（如行灯、行脚）。记忆时可按“佛教/传统行事→ギョウ、现代常用→コウ、禅宗/器具→アン”分组。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:行|CC-BY-SA-4.0",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "k_0002",
+      "source_fact_id": "kanjidic2:明",
+      "kanji": "明",
+      "grade": 2,
+      "stroke_count": 8,
+      "locked_on_readings": [
+        "メイ",
+        "ミョウ",
+        "ミン"
+      ],
+      "goon": [
+        {
+          "reading": "ミョウ",
+          "examples": [
+            "明日（みょうにち）",
+            "明星（みょうじょう）",
+            "光明（こうみょう）",
+            "明王（みょうおう）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "メイ",
+          "examples": [
+            "説明（せつめい）",
+            "証明（しょうめい）",
+            "文明（ぶんめい）",
+            "発明（はつめい）"
+          ]
+        }
+      ],
+      "toon": [
+        {
+          "reading": "ミン",
+          "examples": [
+            "明朝（みんちょう）",
+            "明代（みんだい）",
+            "明朝体（みんちょうたい）"
+          ]
+        }
+      ],
+      "summary_zh": "“明”的三层音读对应不同历史传入波次：吴音ミョウ保留了较早的拗音化读法，常见于佛教、天文与传统时间词（如明日、明星、光明、明王）；汉音メイ是最通用的读法，广泛用于近代书面与抽象概念（如説明、証明、文明、発明）；唐音ミン专指中国明朝及其派生文化词（如明朝、明代、明朝体）。注意“明朝”指明代时读みんちょう，指明天早晨时则读吴音みょうちょう。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:明|CC-BY-SA-4.0",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "k_0003",
+      "source_fact_id": "kanjidic2:京",
+      "kanji": "京",
+      "grade": 2,
+      "stroke_count": 8,
+      "locked_on_readings": [
+        "キョウ",
+        "ケイ",
+        "キン"
+      ],
+      "goon": [
+        {
+          "reading": "キョウ",
+          "examples": [
+            "京都（きょうと）",
+            "上京（じょうきょう）",
+            "東京（とうきょう）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "ケイ",
+          "examples": [
+            "京阪（けいはん）",
+            "京浜（けいひん）",
+            "京成（けいせい）",
+            "京葉（けいよう）"
+          ]
+        }
+      ],
+      "toon": [
+        {
+          "reading": "キン",
+          "examples": [
+            "南京（なんきん）",
+            "南京豆（なんきんまめ）",
+            "南京錠（なんきんじょう）"
+          ]
+        }
+      ],
+      "summary_zh": "“京”在日语中清晰保存了三层音读：吴音キョウ最常见，广泛用于日本本土都城及相关日常词（如京都、東京、上京）；汉音ケイ多见于近代交通干线与地域并称（如京阪、京浜、京成、京葉），以及古典书面语“京師（けいし）”；唐音キン主要保留在近代传入的中国地名与外来事物词中（如南京、南京豆、北京（ぺきん））。记词时可按“日本本土都城→キョウ、地域并称→ケイ、中国地名外来词→キン”区分。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:京|CC-BY-SA-4.0",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "k_0004",
+      "source_fact_id": "kanjidic2:生",
+      "kanji": "生",
+      "grade": 1,
+      "stroke_count": 5,
+      "locked_on_readings": [
+        "セイ",
+        "ショウ"
+      ],
+      "goon": [
+        {
+          "reading": "ショウ",
+          "examples": [
+            "一生（いっしょう）",
+            "生涯（しょうがい）",
+            "生来（しょうらい）",
+            "誕生（たんじょう）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "セイ",
+          "examples": [
+            "生活（せいかつ）",
+            "人生（じんせい）",
+            "学生（がくせい）",
+            "生産（せいさん）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“生”在音读层面主要分为吴音ショウ与汉音セイ，无常用唐音。吴音ショウ多见于佛教、命运与生命历程等较早定型的词（如一生、生涯、生来），在“誕生（たんじょう）”“往生（おうじょう）”中因前字拨音或长音影响而连浊作じょう；汉音セイ则是现代构词主力，广泛表示生命活动、身份与产出（如生活、人生、学生、生産）。记忆时可抓住“宗教/宿命/一生→ショウ、现代通用/身份→セイ”这一主线。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:生|CC-BY-SA-4.0",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "k_0005",
+      "source_fact_id": "kanjidic2:正",
+      "kanji": "正",
+      "grade": 1,
+      "stroke_count": 5,
+      "locked_on_readings": [
+        "セイ",
+        "ショウ"
+      ],
+      "goon": [
+        {
+          "reading": "ショウ",
+          "examples": [
+            "正月（しょうがつ）",
+            "正直（しょうじき）",
+            "正午（しょうご）",
+            "正面（しょうめん）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "セイ",
+          "examples": [
+            "正確（せいかく）",
+            "改正（かいせい）",
+            "正常（せいじょう）",
+            "正解（せいかい）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“正”的音读以吴音ショウ和汉音セイ双层并存，无常用唐音。吴音ショウ多沉淀在历法、日常德性、方位与传统生活词中（如正月、正直、正午、正面）；汉音セイ则是现代汉语系词汇的绝对主流，用于规范、判断、修正与制度类抽象词（如正確、改正、正常、正解）。学习时可按“传统历法/日常老词→ショウ、抽象判断/制度规范→セイ”成组记忆。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:正|CC-BY-SA-4.0",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "k_0006",
+      "source_fact_id": "kanjidic2:分",
+      "kanji": "分",
+      "grade": 2,
+      "stroke_count": 4,
+      "locked_on_readings": [
+        "ブン",
+        "フン",
+        "ブ"
+      ],
+      "goon": [
+        {
+          "reading": "ブン",
+          "examples": [
+            "部分（ぶぶん）",
+            "自分（じぶん）",
+            "気分（きぶん）",
+            "分野（ぶんや）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "フン",
+          "examples": [
+            "五分（ごふん）",
+            "分秒（ふんびょう）",
+            "分単位（ふんたんい）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“分”在 KANJIDIC2 锁定音读中含ブン、フン、ブ三项，无常用唐音。吴音ブン浊音特征明显，多表示整体中的份额、状态与类别（如部分、自分、気分、分野）；汉音フン清化读フン，主要用于时间分钟等（如五分、分秒、分単位），在“一分（いっぷん）”“三分（さんぷん）”等数词后还会发生促音/半浊音变；此外，ブ在主要汉和辞典中属“惯用音”（由吴音ブン脱落拨音韵尾演变而来，见于一分いちぶ、五分五分ごぶごぶ、分厚いぶあつい），不硬塞入吴音栏。注意“分別”等词有同形异读现象（ふんべつ/ぶんべつ）。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:分|CC-BY-SA-4.0",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>nihongo-app · 人工闸门 B：多端 UI 试行图审定页</title>
+<style>
+  :root {
+    --bg: #f4f5f7; --card: #ffffff; --ink: #1a202c; --muted: #5b6474; --line: #dfe4ec;
+    --primary: #2563eb; --primary-soft: #eff6ff; --warn: #9a5700; --warn-soft: #fff5e5;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 20px; background: var(--bg); color: var(--ink); font: 14px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .wrap { max-width: 1360px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: 22px; }
+  .sub { color: var(--muted); margin: 0 0 14px; }
+  .notice { background: var(--warn-soft); border: 1px solid #f2cf94; color: var(--warn); padding: 11px 14px; border-radius: 10px; margin-bottom: 16px; }
+  .toolbar {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px;
+    position: sticky; top: 8px; z-index: 20; margin-bottom: 16px; box-shadow: 0 4px 16px rgba(0,0,0,.06);
+  }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .seg button { border: 0; background: #fff; color: var(--ink); padding: 6px 12px; cursor: pointer; font-weight: 600; font-size: 13px; }
+  .seg button.active { background: var(--primary); color: #fff; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 20px; }
+  .grid.single { grid-template-columns: 1fr; }
+  .style-card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,.04);
+  }
+  .style-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .style-head h2 { margin: 0; font-size: 16px; }
+  .tag { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); font-weight: 600; }
+  .desc { font-size: 12px; color: var(--muted); margin: 0 0 10px; }
+  .shot-frame {
+    border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #e9edf3;
+    display: flex; justify-content: center; align-items: flex-start; padding: 8px;
+  }
+  .shot-frame img { width: 100%; height: auto; border-radius: 6px; display: block; box-shadow: 0 2px 12px rgba(0,0,0,.1); }
+  .shot-frame.mobile img { max-width: 310px; }
+  .swatches { display: flex; gap: 6px; margin-top: 10px; align-items: center; flex-wrap: wrap; }
+  .sw { width: 18px; height: 18px; border-radius: 4px; border: 1px solid rgba(0,0,0,.12); display: inline-block; vertical-align: middle; }
+  .btn { border: 1px solid var(--line); background: #fff; color: var(--ink); border-radius: 8px; padding: 6px 11px; font-size: 12px; font-weight: 600; cursor: pointer; text-decoration: none; }
+  .btn.primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .builder { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .b-row { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 10px; align-items: center; }
+  select { padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; font-size: 13px; }
+  pre { background: #141923; color: #e6edf7; padding: 12px; border-radius: 10px; overflow-x: auto; font-size: 12px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>nihongo-app · 人工闸门 B：多端 UI 试行图审定与混搭</h1>
+  <p class="sub">纯离线对比页（零外部 CDN）。共 <b>4 套差异化视觉风格 × 4 个核心页 × 2 视口（桌面 1280×800 / Android 手机安全区 390×844）= 32 张高清截图</b>，并附可点击体验的实时交互原型。</p>
+
+  <div class="notice">
+    <b>闸门状态：WAITING_HUMAN_UI</b> — 在您敲定（支持整套选定或 1 轮混搭微调）并写入 <code>docs/review/ui_mockups/approved_ui.json</code> 之前，<b>严禁大面积编写 <code>src/ui/</code> 正式页面代码</b>。
+  </div>
+
+  <div class="toolbar">
+    <span>核心页面：</span>
+    <div class="seg" id="pageSeg">
+      <button data-p="1" class="active" type="button">1. 查词详情</button>
+      <button data-p="2" type="button">2. 背词翻卡</button>
+      <button data-p="3" type="button">3. 四段语法卡</button>
+      <button data-p="4" type="button">4. 刷题与错题</button>
+    </div>
+    <span>视口：</span>
+    <div class="seg" id="vpSeg">
+      <button data-v="desktop" class="active" type="button">桌面 1280×800</button>
+      <button data-v="mobile" type="button">Android 手机安全区</button>
+    </div>
+    <span>布局：</span>
+    <div class="seg" id="laySeg">
+      <button data-l="grid" class="active" type="button">四风格并排</button>
+      <button data-l="single" type="button">大图精看</button>
+    </div>
+  </div>
+
+  <div class="grid" id="gallery"></div>
+
+  <div class="builder">
+    <h2 style="margin:0 0 8px;font-size:17px;">定稿 / 混搭生成器（approved_ui.json）</h2>
+    <p style="color:var(--muted);font-size:12px;margin:0 0 12px;">选整套风格，或者自由混搭「底色主题 + 卡片圆角 + 四段语法卡样式 + Ruby 排版 + 暗色切换」。导出放到 <code>docs/review/ui_mockups/approved_ui.json</code>，或直接告诉姬米奈你的搭配即可喵。</p>
+    <div class="b-row">
+      <label>主视觉基底：<select id="selBase"></select></label>
+      <label>卡片圆角：<select id="selRadius">
+        <option value="10px">10px（书卷利落）</option>
+        <option value="14px" selected>14px（现代平衡）</option>
+        <option value="18px">18px（手账柔润）</option>
+      </select></label>
+      <label>四段语法卡排版：<select id="selGrammar">
+        <option value="grid_2x2">2×2 网格卡</option>
+        <option value="stacked_steps">纵向步骤流</option>
+        <option value="ribbon_cards">左侧色带手账条</option>
+      </select></label>
+      <label>Ruby 注音行高：<select id="selRuby">
+        <option value="2.25">2.25（宽松防重叠，推荐）</option>
+        <option value="2.0">2.0（紧凑）</option>
+      </select></label>
+      <label>暗色模式切换：<select id="selDark">
+        <option value="include_dark_toggle">默认浅色 + 内置深夜书房暗色切换（推荐）</option>
+        <option value="light_only">仅浅色</option>
+        <option value="dark_default">默认深夜书房深色</option>
+      </select></label>
+    </div>
+    <div class="b-row">
+      <button id="btnCopy" class="btn primary" type="button">复制 approved_ui.json</button>
+      <button id="btnDownload" class="btn" type="button">下载 approved_ui.json</button>
+      <span id="copyMsg" style="font-size:12px;color:var(--muted);"></span>
+    </div>
+    <pre id="jsonOut"></pre>
+  </div>
+</div>
+
+<script>
+const META = {"schema_version": 1, "generated_at": "2026-12-29T08:54:33.358635+00:00", "styles": [{"id": "style_a", "name": "A · 和纸墨韵（Washi Editorial）", "tag": "沉浸辞书 · 人文纸感", "desc": "暖白宣纸底 + 墨黑正文 + 蓝染主色 + 朱印声调点缀，明朝体大词头配清晰无衬线释义，像翻开一本精装日语辞书。", "tokens": {"bg": "#FBF8F2", "surface": "#FFFFFF", "surface_alt": "#F3EFE6", "ink": "#1F1D1A", "muted": "#665F54", "line": "#E4DCCE", "primary": "#2C4A7C", "primary_soft": "#EAEFF7", "accent": "#B84233", "accent_soft": "#FBECE9", "ok": "#2E6B4E", "ok_soft": "#E9F3EE", "warn": "#9C5A1A", "warn_soft": "#FAF0E2", "radius": "10px", "card_shadow": "0 2px 10px rgba(60, 46, 28, 0.06)", "head_font": "'Yu Mincho', 'Hiragino Mincho ProN', 'Noto Serif JP', 'Songti SC', Georgia, serif", "body_font": "'PingFang SC', 'Hiragino Sans', 'Microsoft YaHei', 'Segoe UI', sans-serif", "grammar_layout": "editorial_timeline", "is_dark": false}}, {"id": "style_b", "name": "B · 晴空极简（Sora Clean）", "tag": "高效清爽 · 现代工具", "desc": "干净浅灰底 + 纯白轻阴影卡片 + 晴空钴蓝主色 + 翡翠绿校对徽章，信息扫描效率最高，桌面与手机都很耐看。", "tokens": {"bg": "#F5F7FA", "surface": "#FFFFFF", "surface_alt": "#EEF2F6", "ink": "#111827", "muted": "#5B6474", "line": "#E2E8F0", "primary": "#2563EB", "primary_soft": "#EFF6FF", "accent": "#0F766E", "accent_soft": "#ECFEFF", "ok": "#0F766E", "ok_soft": "#E6F7F4", "warn": "#B45309", "warn_soft": "#FEF3C7", "radius": "14px", "card_shadow": "0 4px 16px rgba(15, 23, 42, 0.06)", "head_font": "'Hiragino Sans', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif", "body_font": "'PingFang SC', 'Hiragino Sans', 'Microsoft YaHei', 'Segoe UI', sans-serif", "grammar_layout": "grid_2x2", "is_dark": false}}, {"id": "style_c", "name": "C · 深夜书房（Yoru Focus）", "tag": "暗光护眼 · 通勤夜读", "desc": "低蓝光深炭底 + 分层卡片 + 柔白字体 + 琥珀金声调高亮 + 天青主色，夜间背词不刺眼，OLED 屏幕也省电。", "tokens": {"bg": "#11151C", "surface": "#1A202B", "surface_alt": "#222A38", "ink": "#EAEFF5", "muted": "#9AA6B8", "line": "#2E384A", "primary": "#38BDF8", "primary_soft": "#163042", "accent": "#E5A93C", "accent_soft": "#362B16", "ok": "#34D399", "ok_soft": "#123128", "warn": "#F59E0B", "warn_soft": "#362814", "radius": "12px", "card_shadow": "0 6px 20px rgba(0, 0, 0, 0.35)", "head_font": "'Hiragino Sans', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif", "body_font": "'PingFang SC', 'Hiragino Sans', 'Microsoft YaHei', 'Segoe UI', sans-serif", "grammar_layout": "stacked_steps", "is_dark": true}}, {"id": "style_d", "name": "D · 抹茶手账（Matcha Notebook）", "tag": "柔和笔记 · 亲切耐看", "desc": "淡鼠尾草米白 + 和风抹茶绿 + 陶土橙点缀 + 18px 柔润卡片与柔和色带分区，四段文法化卡像亲手整理的学习手账。", "tokens": {"bg": "#F4F7F2", "surface": "#FFFFFF", "surface_alt": "#EBF2E7", "ink": "#202A22", "muted": "#5A6B5C", "line": "#D7E3D2", "primary": "#3B6E4C", "primary_soft": "#E6F0E8", "accent": "#C66B3D", "accent_soft": "#FAEEE6", "ok": "#2E7D4F", "ok_soft": "#E3F4EA", "warn": "#B86624", "warn_soft": "#FCF1E4", "radius": "18px", "card_shadow": "0 3px 12px rgba(45, 74, 52, 0.07)", "head_font": "'Hiragino Maru Gothic ProN', 'Yu Gothic', 'PingFang SC', 'Microsoft YaHei', sans-serif", "body_font": "'PingFang SC', 'Hiragino Sans', 'Microsoft YaHei', 'Segoe UI', sans-serif", "grammar_layout": "ribbon_cards", "is_dark": false}}], "pages": {"1": "查词详情", "2": "背词翻卡", "3": "文法化语法卡", "4": "刷题与错题反馈"}, "screenshot_count": 32};
+let curPage = 1;
+let curVp = "desktop";
+let curLay = "grid";
+
+function renderGallery() {
+  const g = document.getElementById("gallery");
+  g.classList.toggle("single", curLay === "single");
+  g.innerHTML = "";
+  META.styles.forEach((st) => {
+    const imgSrc = `./candidates/screenshots/${st.id}_p${curPage}_${curVp}.png`;
+    const protoUrl = `./candidates/${st.id}.html?page=${curPage}&viewport=${curVp}`;
+    const t = st.tokens;
+    const card = document.createElement("div");
+    card.className = "style-card";
+    card.innerHTML = `
+      <div class="style-head">
+        <h2>${st.name}</h2>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <span class="tag">${st.tag}</span>
+          <a class="btn" href="${protoUrl}" target="_blank" rel="noopener">体验交互原型 ↗</a>
+        </div>
+      </div>
+      <p class="desc">${st.desc}</p>
+      <div class="shot-frame ${curVp}">
+        <img src="${imgSrc}" alt="${st.name} - 第${curPage}页 - ${curVp}" />
+      </div>
+      <div class="swatches">
+        <span style="font-size:11px;color:var(--muted);">主色板：</span>
+        <span><span class="sw" style="background:${t.bg}"></span> 底</span>
+        <span><span class="sw" style="background:${t.surface}"></span> 卡</span>
+        <span><span class="sw" style="background:${t.primary}"></span> 主</span>
+        <span><span class="sw" style="background:${t.accent}"></span> 辅</span>
+        <span><span class="sw" style="background:${t.ok}"></span> 校对</span>
+        <span style="font-size:11px;color:var(--muted);margin-left:auto;">圆角 ${t.radius}</span>
+      </div>
+    `;
+    g.appendChild(card);
+  });
+}
+
+function initBuilder() {
+  const sel = document.getElementById("selBase");
+  META.styles.forEach((st) => {
+    const o = document.createElement("option");
+    o.value = st.id;
+    o.textContent = st.name;
+    sel.appendChild(o);
+  });
+  sel.value = "style_a";
+  updateJson();
+}
+
+function buildApprovedJson() {
+  const baseId = document.getElementById("selBase").value;
+  const st = META.styles.find((x) => x.id === baseId) || META.styles[0];
+  return JSON.stringify({
+    approved_at: new Date().toISOString(),
+    gate: "B_ui_review",
+    base_style_id: st.id,
+    base_style_name: st.name,
+    theme_mode: document.getElementById("selDark").value,
+    tokens: {
+      ...st.tokens,
+      radius: document.getElementById("selRadius").value,
+      grammar_layout: document.getElementById("selGrammar").value,
+      ruby_line_height: Number(document.getElementById("selRuby").value),
+      ruby_rt_font_scale: 0.6
+    },
+    platform_constraints: {
+      android_safe_area_top_px: 44,
+      android_safe_area_bottom_px: 28,
+      android_back_key_order: ["close_drawer_or_modal", "navigate_previous_page", "confirm_exit_on_home"],
+      windows_min_width: 360,
+      windows_min_height: 600,
+      windows_dpi_scaling_supported: true
+    },
+    approved_pages: ["lookup", "study", "grammar", "quiz"]
+  }, null, 2);
+}
+
+function updateJson() {
+  document.getElementById("jsonOut").textContent = buildApprovedJson();
+}
+
+document.querySelectorAll("#pageSeg button").forEach((b) => {
+  b.onclick = () => {
+    curPage = Number(b.dataset.p);
+    document.querySelectorAll("#pageSeg button").forEach((x) => x.classList.toggle("active", x === b));
+    renderGallery();
+  };
+});
+document.querySelectorAll("#vpSeg button").forEach((b) => {
+  b.onclick = () => {
+    curVp = b.dataset.v;
+    document.querySelectorAll("#vpSeg button").forEach((x) => x.classList.toggle("active", x === b));
+    renderGallery();
+  };
+});
+document.querySelectorAll("#laySeg button").forEach((b) => {
+  b.onclick = () => {
+    curLay = b.dataset.l;
+    document.querySelectorAll("#laySeg button").forEach((x) => x.classList.toggle("active", x === b));
+    renderGallery();
+  };
+});
+["selBase", "selRadius", "selGrammar", "selRuby", "selDark"].forEach((id) => {
+  document.getElementById(id).onchange = updateJson;
+});
+document.getElementById("btnCopy").onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(buildApprovedJson());
+    document.getElementById("copyMsg").textContent = "已复制到剪贴板";
+  } catch {
+    document.getElementById("copyMsg").textContent = "请手动全选下方 JSON 复制";
+  }
+};
+document.getElementById("btnDownload").onclick = () => {
+  const blob = new Blob([buildApprovedJson() + "\n"], { type: "application/json;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "approved_ui.json";
+  a.click();
+  URL.revokeObjectURL(a.href);
+};
+
+renderGallery();
+initBuilder();
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+{
+  "approved_at": "2026-12-29T08:59:31Z",
+  "gate": "B_ui_review",
+  "default_theme": "style_a",
+  "switchable_themes": [
+    {
+      "id": "style_a",
+      "name": "A · 和纸墨韵",
+      "is_dark": false
+    },
+    {
+      "id": "style_b",
+      "name": "B · 晴空极简",
+      "is_dark": false
+    },
+    {
+      "id": "style_c",
+      "name": "C · 深夜书房",
+      "is_dark": true
+    },
+    {
+      "id": "style_d",
+      "name": "D · 抹茶手账",
+      "is_dark": false
+    }
+  ],
+  "tokens": {
+    "radius": "14px",
+    "grammar_layout": "ribbon_cards",
+    "ruby_line_height": 2.25,
+    "ruby_rt_font_scale": 0.56
+  },
+  "font_policy": {
+    "policy": "system_fonts_only_zero_redistribution",
+    "note": "严禁将任何专有/商用字体文件 (.ttf/.otf/.woff/.woff2) 打入仓库或发布包。CSS 优先调用开源 Noto CJK（Android 原生预装，SIL OFL 1.1）与各操作系统内置免费系统字体；如未来确需内嵌字体，仅允许 SIL OFL 1.1 开源字体（如 Noto Serif JP / Shippori Mincho / Noto Sans JP）并附完整 OFL.txt。",
+    "head_font_stack": "'Noto Serif CJK JP', 'Noto Serif JP', 'Noto Serif CJK SC', 'Source Han Serif JP', serif",
+    "body_font_stack": "'Noto Sans CJK JP', 'Noto Sans JP', 'Noto Sans CJK SC', system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif",
+    "bundled_font_files": []
+  },
+  "platform_constraints": {
+    "android_safe_area_top_css": "env(safe-area-inset-top)",
+    "android_safe_area_bottom_css": "env(safe-area-inset-bottom)",
+    "android_back_key_order": [
+      "close_drawer_or_modal",
+      "navigate_previous_page",
+      "confirm_exit_on_home"
+    ],
+    "windows_min_width": 360,
+    "windows_min_height": 600,
+    "windows_dpi_scaling_supported": true
+  },
+  "approved_pages": [
+    "lookup",
+    "study",
+    "grammar",
+    "quiz",
+    "sync_about"
+  ]
+}

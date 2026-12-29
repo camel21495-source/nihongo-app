@@ -1,0 +1,37 @@
+# 本地参考书与查重敏感明细（严禁入库）
+local_ref/
+audit_hits.local.log
+*.local.log
+
+# 本地音色试听候选 MP3（仅本地试听，含未入选声库，不随公开源码分发；保留定稿 approved_voice.json）
+docs/review/voice_samples/candidates/
+
+# 密钥、证书与本地环境变量（严禁入库）
+*.keystore
+*.jks
+keystore.properties
+.env
+.env.*
+!.env.example
+
+# 大体积原始下载缓存
+data/raw/large_cache/
+
+# 运行时构建产物与临时目录
+www/
+dist/
+build/
+node_modules/
+src-tauri/target/
+src-tauri/gen/
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+desktop.ini

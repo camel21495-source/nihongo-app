@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="style_a">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>nihongo-app · 开源离线日语学习</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 桌面侧边栏 -->
+    <aside class="sidebar" aria-label="主导航">
+      <div class="brand-row">
+        <span class="brand-title">nihongo-app</span>
+        <button id="btnCoffeeDesk" class="icon-pill" type="button" title="关于与自愿支持（不锁核心功能）" aria-label="自愿支持作者">☕</button>
+      </div>
+
+      <button class="nav-btn active" data-tab="lookup" type="button">📖 查词详情</button>
+      <button class="nav-btn" data-tab="study" type="button">🗂 背词翻卡</button>
+      <button class="nav-btn" data-tab="grammar" type="button">🌱 文法化语法</button>
+      <button class="nav-btn" data-tab="quiz" type="button">✏️ 刷题与错题</button>
+      <button class="nav-btn" data-tab="about" type="button">⚙️ 同步与关于</button>
+
+      <div class="sidebar-theme">
+        <label for="themeSelectDesk">界面主题</label>
+        <select id="themeSelectDesk" class="theme-select">
+          <option value="style_a">A · 和纸墨韵（默认）</option>
+          <option value="style_b">B · 晴空极简</option>
+          <option value="style_c">C · 深夜书房</option>
+          <option value="style_d">D · 抹茶手账</option>
+        </select>
+      </div>
+
+      <div class="sidebar-foot" id="runtimeBadgeDesk">
+        正在加载本地词库…
+      </div>
+    </aside>
+
+    <!-- 主内容区 -->
+    <main class="main-area" id="mainArea">
+      <header class="mobile-header">
+        <span class="brand-title">nihongo-app</span>
+        <div class="row">
+          <select id="themeSelectMob" class="theme-select compact" aria-label="切换主题">
+            <option value="style_a">A 和纸</option>
+            <option value="style_b">B 晴空</option>
+            <option value="style_c">C 深夜</option>
+            <option value="style_d">D 抹茶</option>
+          </select>
+          <button id="btnCoffeeMob" class="icon-pill" type="button" title="关于与自愿支持" aria-label="自愿支持作者">☕</button>
+        </div>
+      </header>
+
+      <div id="globalBanner" class="banner hidden" role="status"></div>
+
+      <!-- 1. 查词详情 -->
+      <section id="panel-lookup" class="panel active">
+        <div class="panel-head">
+          <h1>查词与变形还原</h1>
+          <div class="row">
+            <span id="lookupStatsChip" class="chip primary">开源纯净底库</span>
+            <div class="seg-switch" role="tablist">
+              <button id="dictTabBuiltin" class="active" type="button">内置词典</button>
+              <button id="dictTabYomitan" type="button">外部 Yomitan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="search-card">
+          <input id="searchInput" type="search" placeholder="输入汉字、假名或变形词（如：会って、食べた、美しくない、曖昧）" />
+          <button id="btnClearSearch" class="btn ghost" type="button">清空</button>
+        </div>
+
+        <div id="quickChips" class="row chip-bar">
+          <span class="muted">快捷试试：</span>
+          <button class="chip-btn" data-q="会って" type="button">会って</button>
+          <button class="chip-btn" data-q="開く" type="button">開く</button>
+          <button class="chip-btn" data-q="曖昧" type="button">曖昧</button>
+          <button class="chip-btn" data-q="間柄" type="button">間柄</button>
+        </div>
+
+        <div id="deinflectBanner" class="deinflect-banner hidden"></div>
+
+        <!-- 内置开源词典视图 -->
+        <div id="builtinDictView">
+          <div id="lookupResults" class="stack"></div>
+          <div id="strataSection" class="stack section-gap"></div>
+          <div id="verbSchemaSection" class="stack section-gap"></div>
+        </div>
+
+        <!-- 外部 Yomitan 词典插槽视图 -->
+        <div id="yomitanDictView" class="hidden">
+          <div class="card">
+            <div class="between">
+              <div>
+                <h3>外部词典本地插槽（Yomitan <code>.zip</code>）</h3>
+                <p class="muted">仅在本地解析并写入独立表，与内置开源底库完全隔离；本软件绝不托管或分发任何商业词典。</p>
+              </div>
+              <label class="btn primary file-btn">
+                导入本地 .zip
+                <input id="inputYomitanZip" type="file" accept=".zip,application/zip" hidden />
+              </label>
+            </div>
+            <div id="yomitanStatus" class="muted" style="margin-top:8px;">尚未导入外部词典。</div>
+          </div>
+          <div id="yomitanResults" class="stack"></div>
+        </div>
+      </section>
+
+      <!-- 2. 背词翻卡（FSRS） -->
+      <section id="panel-study" class="panel">
+        <div class="panel-head">
+          <h1>背词翻卡（FSRS 物理分离）</h1>
+          <div class="seg-switch" id="deckTierSwitch">
+            <button data-tier="0_n3" class="active" type="button">0-N3</button>
+            <button data-tier="n2" type="button">N2</button>
+            <button data-tier="n1" type="button">N1</button>
+          </div>
+        </div>
+
+        <div class="card compact-card">
+          <div class="between">
+            <div class="row">
+              <strong>今日 10 分钟轻目标</strong>
+              <span id="dailyGoalChip" class="chip primary">0 / 15</span>
+            </div>
+            <div class="seg-switch" id="cardDirSwitch">
+              <button data-dir="word_to_meaning" class="active" type="button">看词想义</button>
+              <button data-dir="cloze_example" type="button">例句挖空</button>
+            </div>
+          </div>
+          <div class="progress-track"><div id="dailyGoalBar" class="progress-fill"></div></div>
+        </div>
+
+        <div id="flashcardArea" class="flashcard"></div>
+
+        <div class="row center-row">
+          <button id="btnFlipCard" class="btn primary" type="button">翻卡查看释义</button>
+          <button id="btnBookmarkCard" class="btn ghost" type="button">☆ 收藏生词</button>
+          <button id="btnPrevCard" class="btn ghost" type="button">上一张</button>
+          <button id="btnNextCard" class="btn ghost" type="button">下一张</button>
+        </div>
+
+        <div class="grade-grid" id="fsrsGradeRow">
+          <button class="grade-btn g-again" data-rating="1" type="button">重来<span>10 分钟后</span></button>
+          <button class="grade-btn" data-rating="2" type="button">困难<span>稳步巩固</span></button>
+          <button class="grade-btn g-good" data-rating="3" type="button">良好<span>按记忆推进</span></button>
+          <button class="grade-btn g-easy" data-rating="4" type="button">简单<span>拉长间隔</span></button>
+        </div>
+
+        <div class="card">
+          <div class="between" style="margin-bottom:6px;">
+            <strong>个人笔记（仅按 item_id 独立存储，热更新不丢）</strong>
+            <span id="cardMetaLabel" class="muted"></span>
+          </div>
+          <textarea id="studyNoteInput" rows="2" placeholder="记录助记、易混点或个人例句……"></textarea>
+          <div class="row" style="margin-top:8px;justify-content:flex-end;">
+            <button id="btnSaveNote" class="btn primary" type="button">保存笔记</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="between" style="margin-bottom:8px;">
+            <strong>近 90 天学习热力图</strong>
+            <span id="heatmapSummary" class="muted">0 次复习记录</span>
+          </div>
+          <div id="heatmapGrid" class="heatmap-grid" aria-label="学习热力图"></div>
+        </div>
+      </section>
+
+      <!-- 3. 文法化语法卡 -->
+      <section id="panel-grammar" class="panel">
+        <div class="panel-head">
+          <h1>四段式文法化语法卡</h1>
+          <span class="chip ok">左侧色带手账排版</span>
+        </div>
+
+        <div class="card compact-card">
+          <div class="row" style="margin-bottom:6px;" id="grammarLevelFilter">
+            <span class="muted">等级：</span>
+            <button class="chip-btn active" data-lvl="ALL" type="button">全部</button>
+            <button class="chip-btn" data-lvl="0_n3" type="button">0-N3</button>
+            <button class="chip-btn" data-lvl="N2" type="button">N2</button>
+            <button class="chip-btn" data-lvl="N1" type="button">N1</button>
+          </div>
+          <div class="row" id="grammarSceneFilter">
+            <span class="muted">场景：</span>
+            <button class="chip-btn active" data-scene="ALL" type="button">全部</button>
+            <button class="chip-btn" data-scene="日常" type="button">日常</button>
+            <button class="chip-btn" data-scene="职场" type="button">职场</button>
+            <button class="chip-btn" data-scene="租房" type="button">租房</button>
+            <button class="chip-btn" data-scene="学术书面" type="button">学术书面</button>
+          </div>
+        </div>
+
+        <div id="grammarList" class="stack"></div>
+      </section>
+
+      <!-- 4. 刷题与错题 -->
+      <section id="panel-quiz" class="panel">
+        <div class="panel-head">
+          <h1>随堂测验与错题本</h1>
+          <div class="seg-switch" id="quizModeSwitch">
+            <button data-mode="srs" class="active" type="button">SRS 正式复习</button>
+            <button data-mode="free" type="button">自由刷题（不改间隔）</button>
+          </div>
+        </div>
+
+        <div id="quizCard" class="card"></div>
+
+        <div class="card">
+          <div class="between">
+            <div>
+              <strong>错题本 &amp; Anki 互通</strong>
+              <div id="wrongBookSummary" class="muted">当前错题 0 项</div>
+            </div>
+            <div class="row">
+              <button id="btnExportAnki" class="btn primary" type="button">导出 Anki (.txt)</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. 同步、设置与关于 -->
+      <section id="panel-about" class="panel">
+        <div class="panel-head">
+          <h1>同步备份、授权与支持</h1>
+          <span id="packManifestBadge" class="chip primary">manifest v1</span>
+        </div>
+
+        <div class="card">
+          <h3>零服务器多端协同（一期已就绪）</h3>
+          <p class="muted">导出的 <code>.json</code> 快照严格仅含 <code>item_id</code>、FSRS 状态、<code>updated_at</code>、流水 ID 与个人笔记，<b>不含任何词典正文</b>；导入时按时间戳智能合并且复习流水幂等并集。</p>
+          <div class="row" style="margin-top:8px;">
+            <button id="btnExportJson" class="btn primary" type="button">导出进度快照 (.json)</button>
+            <label class="btn ghost file-btn">
+              导入并合并快照 (.json)
+              <input id="inputImportJson" type="file" accept=".json,application/json" hidden />
+            </label>
+            <button id="btnExportMd" class="btn ghost" type="button">导出学习笔记 (.md)</button>
+          </div>
+          <p class="muted" style="margin-top:10px;font-size:12px;">二期规划预留：Google Drive <code>appDataFolder</code> 与坚果云 WebDAV 原生直连。</p>
+          <div id="syncMsg" class="banner hidden" style="margin-top:10px;"></div>
+        </div>
+
+        <div class="card">
+          <h3>运行环境与词库状态</h3>
+          <div id="runtimeStatusGrid" class="stats-grid"></div>
+        </div>
+
+        <div class="card">
+          <h3>自愿支持与纠错反馈（config/links.json 驱动）</h3>
+          <p class="muted">软件本体、全部开源词库与核心功能永久免费开源，<b>绝不将任何词库或核心功能锁在捐赠后</b>。未在 <code>config/links.json</code> 填写的地址自动隐藏。</p>
+          <div id="supportLinksRow" class="row" style="margin-top:8px;"></div>
+        </div>
+
+        <div class="card">
+          <h3>四类授权边界、语音署名与免费字体说明</h3>
+          <ul class="license-list">
+            <li><strong>程序源代码</strong>：<code>AGPL-3.0-only</code>（GNU AGPLv3 完整正文）</li>
+            <li><strong>原创讲解、例句与题库</strong>：<code>CC BY-NC-SA 4.0</code></li>
+            <li><strong>第三方开源底库</strong>：<code>jmdict-simplified</code>、<code>JmdictFurigana</code>、<code>Kanjium</code>、<code>KANJIDIC2</code>、<code>KanjiVG</code>、<code>Tatoeba</code>、<code>kaikki.org</code> 等逐项保留原协议署名</li>
+            <li><strong>用户本地导入外部词典</strong>：软件仅提供通用本地解析接口（Yomitan <code>.zip</code>），零托管</li>
+            <li><strong>语音署名</strong>：主音色（1.0x）<code>VOICEVOX:四国めたん</code> ｜ 慢速清晰（0.75x）<code>VOICEVOX:九州そら</code></li>
+            <li><strong>字体政策</strong>：仅调用开源 <code>Noto CJK</code>（Android 原生，SIL OFL 1.1）与操作系统内置免费字体栈，<b>零专有字体文件打包</b></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- 移动端底部导航（含全面屏安全区） -->
+    <nav class="mobile-nav" aria-label="移动端主导航">
+      <button class="m-nav-btn active" data-tab="lookup" type="button">📖<span>查词</span></button>
+      <button class="m-nav-btn" data-tab="study" type="button">🗂<span>背词</span></button>
+      <button class="m-nav-btn" data-tab="grammar" type="button">🌱<span>语法</span></button>
+      <button class="m-nav-btn" data-tab="quiz" type="button">✏️<span>刷题</span></button>
+      <button class="m-nav-btn" data-tab="about" type="button">⚙️<span>关于</span></button>
+    </nav>
+  </div>
+
+  <!-- 通用抽屉 / 弹窗（Android 返回键优先关闭） -->
+  <div id="drawerBackdrop" class="drawer-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="drawer-sheet">
+      <div class="between" style="margin-bottom:8px;">
+        <strong id="drawerTitle">详情</strong>
+        <button id="btnCloseDrawer" class="btn ghost" type="button">关闭</button>
+      </div>
+      <div id="drawerBody" class="drawer-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

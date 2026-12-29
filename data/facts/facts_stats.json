@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-29T07:44:40.242651+00:00",
+  "allowed_fields": [
+    "id",
+    "headword",
+    "reading",
+    "jlpt_level",
+    "pos",
+    "pattern",
+    "connection",
+    "core_source_word",
+    "etymology_anchor_ref",
+    "usage_tags",
+    "source_ids",
+    "dedup_key"
+  ],
+  "tier_counts": {
+    "0_n3": {
+      "total": 3242,
+      "vocab": 2946,
+      "grammar": 296
+    },
+    "n2": {
+      "total": 1887,
+      "vocab": 1738,
+      "grammar": 149
+    },
+    "n1": {
+      "total": 3221,
+      "vocab": 3071,
+      "grammar": 150
+    }
+  },
+  "vocab": {
+    "raw_csv_rows": 8293,
+    "dedup_dropped": 538,
+    "unique_vocab": 7755,
+    "jmdict_matched_rows": 8293,
+    "jmdict_unmatched_rows": 0,
+    "jmdict_match_rate": 1.0,
+    "pitch_coverage_rate": 0.9776,
+    "furigana_coverage_rate": 0.91,
+    "kaikki_etym_coverage_rate": 0.4587,
+    "pitch_hits": 7581,
+    "furigana_hits": 7057,
+    "kaikki_etym_hits": 3557
+  },
+  "grammar": {
+    "raw_grammar_items": 595,
+    "dedup_dropped": 0,
+    "unique_grammar": 595,
+    "kaikki_etym_hits": 223,
+    "kaikki_etym_coverage_rate": 0.3748
+  }
+}

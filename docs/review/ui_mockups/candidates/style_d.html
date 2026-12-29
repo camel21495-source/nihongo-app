@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>D · 抹茶手账（Matcha Notebook） · nihongo-app UI 原型</title>
+<style>
+  :root {
+    --bg: #F4F7F2;
+    --surface: #FFFFFF;
+    --surface-alt: #EBF2E7;
+    --ink: #202A22;
+    --muted: #5A6B5C;
+    --line: #D7E3D2;
+    --primary: #3B6E4C;
+    --primary-soft: #E6F0E8;
+    --accent: #C66B3D;
+    --accent-soft: #FAEEE6;
+    --ok: #2E7D4F;
+    --ok-soft: #E3F4EA;
+    --warn: #B86624;
+    --warn-soft: #FCF1E4;
+    --radius: 18px;
+    --shadow: 0 3px 12px rgba(45, 74, 52, 0.07);
+    --head-font: 'Hiragino Maru Gothic ProN', 'Yu Gothic', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    --body-font: 'PingFang SC', 'Hiragino Sans', 'Microsoft YaHei', 'Segoe UI', sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 14px/1.6 var(--body-font);
+    overflow-x: hidden;
+  }
+  ruby { ruby-position: over; line-height: 2.25; }
+  rt { font-size: 0.56em; color: var(--muted); font-weight: 500; }
+  .app { display: flex; min-height: 100vh; }
+
+  /* Desktop Sidebar */
+  .sidebar {
+    width: 224px;
+    flex-shrink: 0;
+    background: var(--surface);
+    border-right: 1px solid var(--line);
+    padding: 20px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .brand {
+    font-family: var(--head-font);
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--primary);
+    padding: 4px 10px 12px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .coffee {
+    font-size: 13px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 999px;
+    padding: 3px 8px;
+    text-decoration: none;
+    border: 1px solid transparent;
+    cursor: pointer;
+  }
+  .nav-btn {
+    display: flex; align-items: center; gap: 10px;
+    width: 100%; border: 0; background: transparent; color: var(--muted);
+    padding: 10px 12px; border-radius: calc(var(--radius) * 0.75);
+    cursor: pointer; text-align: left; font-size: 14px; font-weight: 600;
+  }
+  .nav-btn:hover { background: var(--surface-alt); color: var(--ink); }
+  .nav-btn.active { background: var(--primary-soft); color: var(--primary); }
+  .sidebar-foot {
+    margin-top: auto;
+    padding: 10px;
+    border-radius: calc(var(--radius) * 0.75);
+    background: var(--surface-alt);
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  /* Main Area */
+  .main { flex: 1; padding: 22px 28px 36px; max-width: 1040px; min-width: 0; }
+  .topbar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 10px; margin-bottom: 16px;
+  }
+  .title-lg { font-family: var(--head-font); font-size: 20px; font-weight: 800; margin: 0; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 11px; font-weight: 600;
+    padding: 3px 9px; border-radius: 999px;
+    background: var(--surface-alt); color: var(--muted);
+    border: 1px solid var(--line);
+  }
+  .chip.primary { background: var(--primary-soft); color: var(--primary); border-color: transparent; }
+  .chip.accent { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+  .chip.ok { background: var(--ok-soft); color: var(--ok); border-color: transparent; }
+  .chip.warn { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    box-shadow: var(--shadow);
+    margin-bottom: 14px;
+  }
+  .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .between { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+  .search-bar {
+    display: flex; gap: 8px; align-items: center;
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 8px 12px; margin-bottom: 12px;
+    box-shadow: var(--shadow);
+  }
+  .search-bar input {
+    flex: 1; border: 0; outline: 0; background: transparent; color: var(--ink); font-size: 15px;
+  }
+  .tab-switch {
+    display: inline-flex; background: var(--surface-alt); border-radius: 999px; padding: 3px; gap: 2px;
+    border: 1px solid var(--line);
+  }
+  .tab-switch button {
+    border: 0; background: transparent; color: var(--muted);
+    padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .tab-switch button.active { background: var(--surface); color: var(--primary); box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  .btn {
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    padding: 7px 12px; border-radius: calc(var(--radius) * 0.7);
+    font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .btn.primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn.accent { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .btn.ok { background: var(--ok); color: #fff; border-color: var(--ok); }
+  .btn.ghost { background: var(--surface-alt); }
+
+  .headword { font-family: var(--head-font); font-size: 36px; font-weight: 800; line-height: 1.8; }
+  .pitch-svg { height: 28px; vertical-align: middle; margin-left: 6px; }
+  .example-box {
+    background: var(--surface-alt);
+    border-left: 3px solid var(--primary);
+    border-radius: calc(var(--radius) * 0.5);
+    padding: 10px 14px;
+    margin-top: 10px;
+  }
+  .strata-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .strata-box {
+    background: var(--surface-alt);
+    border: 1px solid var(--line);
+    border-radius: calc(var(--radius) * 0.65);
+    padding: 10px 12px;
+  }
+  .strata-box b { color: var(--primary); font-size: 13px; }
+  .strata-box .ex { font-size: 12px; color: var(--ink); margin-top: 4px; }
+
+  /* Flashcard */
+  .progress-track {
+    height: 8px; border-radius: 999px; background: var(--surface-alt); overflow: hidden; margin-top: 6px;
+  }
+  .progress-fill { height: 100%; width: 62%; background: var(--primary); border-radius: 999px; }
+  .flashcard {
+    min-height: 210px;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    text-align: center;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 24px 20px;
+    box-shadow: var(--shadow);
+    margin: 12px 0;
+  }
+  .grade-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 10px; }
+  .grade-btn {
+    border: 1px solid var(--line); border-radius: calc(var(--radius) * 0.7);
+    padding: 10px 6px; text-align: center; cursor: pointer; background: var(--surface); color: var(--ink); font-weight: 700; font-size: 13px;
+  }
+  .grade-btn span { display: block; font-size: 11px; color: var(--muted); font-weight: 500; margin-top: 2px; }
+  .grade-btn.g-again { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+  .grade-btn.g-good { border-color: var(--ok); color: var(--ok); background: var(--ok-soft); }
+  .grade-btn.g-easy { border-color: var(--primary); color: var(--primary); background: var(--primary-soft); }
+
+  /* 4-Stage Grammar */
+  .stages { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 12px; }
+  .stages.layout-stacked_steps { grid-template-columns: 1fr; }
+  .stages.layout-ribbon_cards .stage-item { border-left: 4px solid var(--primary); background: var(--surface-alt); }
+  .stages.layout-ribbon_cards .stage-item:nth-child(2) { border-left-color: var(--accent); }
+  .stages.layout-ribbon_cards .stage-item:nth-child(3) { border-left-color: var(--ok); }
+  .stages.layout-ribbon_cards .stage-item:nth-child(4) { border-left-color: var(--warn); }
+  .stage-item {
+    background: var(--surface-alt);
+    border: 1px solid var(--line);
+    border-radius: calc(var(--radius) * 0.7);
+    padding: 11px 13px;
+    font-size: 13px;
+  }
+  .stage-num {
+    display: block; font-size: 11px; font-weight: 800;
+    color: var(--primary); margin-bottom: 4px;
+  }
+
+  /* Quiz */
+  .opts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 10px; }
+  .opt {
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    padding: 11px 12px; border-radius: calc(var(--radius) * 0.7); text-align: left; font-size: 13px; cursor: pointer;
+  }
+  .opt.correct { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); font-weight: 700; }
+  .opt.wrong { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+
+  /* Note textarea */
+  textarea {
+    width: 100%; padding: 9px 11px; border: 1px solid var(--line);
+    border-radius: calc(var(--radius) * 0.65); background: var(--surface-alt); color: var(--ink);
+    font: 13px/1.5 var(--body-font); resize: none;
+  }
+
+  /* Mobile Safe-Area & Bottom Nav */
+  .android-top-safe, .android-bottom-nav, .android-gesture-safe, .back-demo { display: none; }
+  body.mobile {
+    background: var(--bg);
+    width: 390px;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+  body.mobile .sidebar { display: none; }
+  body.mobile .app { flex-direction: column; width: 390px; max-width: 100%; min-height: 844px; overflow-x: hidden; }
+  body.mobile .card, body.mobile .stage-item, body.mobile .example-box { overflow-wrap: anywhere; }
+  body.mobile .topbar { gap: 6px; margin-bottom: 10px; }
+  body.mobile .title-lg { font-size: 17px; }
+  body.mobile .android-top-safe {
+    display: flex; align-items: flex-end; justify-content: space-between;
+    height: 44px; padding: 0 18px 6px;
+    background: var(--surface); border-bottom: 1px solid var(--line);
+    font-size: 11px; font-weight: 700; color: var(--muted);
+    position: relative;
+  }
+  .punch-hole {
+    width: 16px; height: 16px; border-radius: 50%; background: #0d1015;
+    position: absolute; left: 50%; top: 10px; transform: translateX(-50%);
+  }
+  body.mobile .main { padding: 12px 14px 14px; flex: 1; }
+  body.mobile .headword { font-size: 30px; }
+  body.mobile .strata-grid { grid-template-columns: 1fr; }
+  body.mobile .stages { grid-template-columns: 1fr; }
+  body.mobile .opts { grid-template-columns: 1fr; }
+  body.mobile .grade-row { grid-template-columns: repeat(2, 1fr); }
+  body.mobile .card { padding: 13px 14px; margin-bottom: 10px; }
+  body.mobile .back-demo {
+    display: flex; align-items: center; justify-content: space-between;
+    margin: 0 14px 8px; padding: 6px 10px;
+    border-radius: 8px; background: var(--surface-alt); border: 1px dashed var(--line);
+    font-size: 11px; color: var(--muted);
+  }
+  body.mobile .android-bottom-nav {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    background: var(--surface); border-top: 1px solid var(--line);
+    padding: 6px 6px 4px;
+  }
+  body.mobile .android-bottom-nav button {
+    border: 0; background: transparent; color: var(--muted);
+    font-size: 11px; font-weight: 600; padding: 5px 2px; border-radius: 8px; cursor: pointer;
+  }
+  body.mobile .android-bottom-nav button.active {
+    color: var(--primary); background: var(--primary-soft);
+  }
+  body.mobile .android-gesture-safe {
+    display: flex; align-items: center; justify-content: center;
+    height: 28px; background: var(--surface);
+  }
+  .gesture-pill {
+    width: 118px; height: 4px; border-radius: 999px; background: var(--muted); opacity: 0.45;
+  }
+
+  /* Drawer demo for Android back key */
+  .drawer-backdrop {
+    display: none; position: fixed; inset: 0; background: rgba(0,0,0,.45);
+    align-items: flex-end; justify-content: center; z-index: 50;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer-sheet {
+    background: var(--surface); color: var(--ink);
+    width: 100%; max-width: 480px; border-radius: 18px 18px 0 0;
+    padding: 18px 20px 28px; border: 1px solid var(--line);
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="android-top-safe">
+    <span>16:50</span>
+    <span class="punch-hole" title="Android 挖孔安全区 44px"></span>
+    <span>安全区 44px · 5G</span>
+  </div>
+
+  <aside class="sidebar">
+    <div class="brand">
+      <span>nihongo-app</span>
+      <button class="coffee" id="btnSupportDesk" type="button" title="自愿支持（不锁功能）">☕</button>
+    </div>
+    <button class="nav-btn" data-page="1" type="button">📖 查词详情</button>
+    <button class="nav-btn" data-page="2" type="button">🗂 背词翻卡</button>
+    <button class="nav-btn" data-page="3" type="button">🌱 文法化语法卡</button>
+    <button class="nav-btn" data-page="4" type="button">✏️ 刷题与错题</button>
+    <div class="sidebar-foot">
+      <b>D · 抹茶手账（Matcha Notebook）</b><br>
+      Windows 最小宽高：<code>360×600</code><br>
+      DPI 缩放适配：100%~175%<br>
+      主音色：四国めたん 1.0x<br>
+      慢速：九州そら 0.75x
+    </div>
+  </aside>
+
+  <main class="main" id="pageRoot"></main>
+
+  <div class="back-demo">
+    <span>返回键层级：弹窗/抽屉 → 上一页 → 首页防误退</span>
+    <button class="btn ghost" id="btnSimBack" type="button" style="padding:3px 8px;font-size:11px;">模拟返回键</button>
+  </div>
+
+  <nav class="android-bottom-nav" aria-label="移动端主导航">
+    <button data-page="1" type="button">📖<br>查词</button>
+    <button data-page="2" type="button">🗂<br>背词</button>
+    <button data-page="3" type="button">🌱<br>语法</button>
+    <button data-page="4" type="button">✏️<br>刷题</button>
+  </nav>
+  <div class="android-gesture-safe" title="Android 手势条安全区 28px">
+    <span class="gesture-pill"></span>
+  </div>
+</div>
+
+<div class="drawer-backdrop" id="drawer">
+  <div class="drawer-sheet">
+    <div class="between">
+      <b style="font-size:15px;" id="drawerTitle">KanjiVG 笔顺 / 动词意象预览</b>
+      <button class="btn ghost" id="btnCloseDrawer" type="button">关闭（或按返回键）</button>
+    </div>
+    <p id="drawerBody" style="font-size:13px;color:var(--muted);margin:10px 0 0;"></p>
+  </div>
+</div>
+
+<script>
+const SAMPLES = {"vocab": {"id": "w_000001", "source_fact_id": "w_000001", "headword": "会う", "reading": "あう", "furigana": [{"ruby": "会", "rt": "あ"}, {"ruby": "う"}], "jlpt_level": "N5", "pos": ["v5u", "vi"], "pitch_accent": "1", "word_layer": "wago", "meaning_zh": "遇见；会面", "examples": [{"ja": "週末、カフェで高校の友達に会う予定です。", "zh": "周末我打算在咖啡馆见高中朋友。"}], "kanjivg_meta": [{"kanji": "会", "kvg_id": "kvg:kanji_04f1a", "stroke_count": 6}, {"kanji": "う", "kvg_id": "kvg:kanji_03046", "stroke_count": 2}], "etymology_tier": "unknown", "etymology_note": "", "anchor_ref": "", "pipeline_status": "rewritten", "qa_status": "verified", "deprecated": false}, "vocab_n1": {"id": "w_004689", "source_fact_id": "w_004689", "headword": "間柄", "reading": "あいだがら", "furigana": [{"ruby": "間", "rt": "あいだ"}, {"ruby": "柄", "rt": "がら"}], "jlpt_level": "N1", "pos": ["n"], "pitch_accent": "0", "word_layer": "wago", "meaning_zh": "（人与人之间的）关系，交情，来往。（多用于形容熟人、朋友、亲属或同事间的亲疏关系，语感较庄重或客气；常见搭配：親しい間柄／信頼できる間柄／相談する間柄。）", "examples": [{"ja": "彼とは気心の知れた間柄なので、黙っていても互いの考えが伝わる。", "zh": "我和他是彼此知心的关系，即使不说话也能明白对方的想法。"}], "kanjivg_meta": [{"kanji": "間", "kvg_id": "kvg:kanji_09593", "stroke_count": 12}, {"kanji": "柄", "kvg_id": "kvg:kanji_067c4", "stroke_count": 9}], "etymology_tier": "compound_analysis", "etymology_note": "复合词：由「間（あいだ，之间／关系）」与「柄（がら，性质／特征）」组合而成，指人与人之间的关系。", "anchor_ref": "", "pipeline_status": "rewritten", "qa_status": "verified", "deprecated": false}, "grammar_main": {"id": "g_0001", "source_fact_id": "g_0001", "pattern": "A のほうが B より + adjective", "connection": "A のほうが B より + adjective", "jlpt_level": "N5", "scene_tags": ["日常"], "meaning_zh": "A 比 B 更……（二项比较）", "four_stage": {"origin": "词源可追溯至动词「よる」（写作「因る」「依る」「由る」等，意为“以此为起点、由此而来”）的连用形「より」。它最初自带“从某个立足点出发”的动态空间与因果意象，为日后表示时间起点和比较参照点提供了直观的认知基础。", "shift": "在语法化过程中，「より」先由表示动作来源的动词成分虚化为表示时间、空间或动作起点的格助词（至今仍见于书面语「午前九時より開始」）；随后进一步抽象化，把“以 B 为起点去看 A”投射到性质与程度的尺度上，演变为引出比较基准的用法。", "modern_usage": "现代日语表达二项比较时，常用「A のほうが B より + 形容词/形容动词」，也可换序为「B より A のほうが」。A 既可以是名词，也可以是动词辞书形等（如「歩くほうが走るより楽だ」）；客观陈述或对比明确时也常省略「のほう」，只保留「A は B より」结构。", "nuance": "「より」负责标出比较的参照基准，而「のほう」通过选定两项中的一方来强化对比焦点。该句型只用于两者之间的比较；三者以上选最突出的一方要改用「の中で……がいちばん」。此外，书面通知中「より」作起点（等价于「から」）时语气更庄重正式。"}, "confusable_ids": [], "examples": [{"ja": "夏は、地下鉄のほうがバスより涼しいです。", "zh": "夏天，地铁比公交车更凉快。"}], "quiz": {"question": "「昨日より今日のほうが暖かい」において、「より」が示している役割はどれか。", "options": ["比較して選んだ結果の対象", "比較の基準となる対象", "行動が向かう目的地", "原因や理由の根拠"], "answer_index": 1, "explanation": "「より」用于标出比较的基准（B），句中是以“昨天”为参照得出“今天更暖和”的结论；「のほうが」标出的才是比较后被选中的一方（A）。"}, "etymology_tier": "consensus", "etymology_note": "源自上代动词「よる」（因る/依る/由る，“以此为起点、由此产生”）的连用形，虚化为表示起点与比较基准的格助词。", "anchor_ref": "kaikki:ja:より|https://en.wiktionary.org/wiki/%E3%82%88%E3%82%8A#Japanese", "pipeline_status": "rewritten", "qa_status": "verified", "deprecated": false}, "grammar_alt": {"id": "g_0464", "source_fact_id": "g_0464", "pattern": "Noun + ならでは(の)", "connection": "Noun + ならではの + noun ; noun + ならでは", "jlpt_level": "N1", "scene_tags": ["学术书面", "日常"], "meaning_zh": "只有……才有的、……独有的（多含积极赞赏）", "four_stage": {"origin": "「ならでは」源自古典日语断定助动词「なり」的未然形接否定接续成分所构成的「ならで」（意为“若不是……、除了……之外”）再加提示助词「は」。从字面逻辑看，它原本是一个条件否定短语：“要不是它的话（就做不到）”。", "shift": "在长期的书面沿用中，原本需要后续否定谓语呼应的「ならで（は）……ない」句式逐步凝固，省略或弱化了后半句的显性否定，语义上由“非此不可的条件排斥”凝练为直接赞叹某事物独特魅力与专属特质的表达，并衍生出修饰名词的「ならではの＋N」。", "modern_usage": "现代日语主要接在表示人物、地区、职业、季节或品牌等名词之后：修饰名词时用「Nならではの＋N」（如「京都ならではの景色」）；作句末谓语时用「Nならではだ」（或省略「だ」以体言收束）。该句型通常带有正面的高度评价与赞美色彩。", "nuance": "「ならでは」强调不可替代的专属优点，几乎只用于积极、正面的语境，若用来形容缺点或负面后果会显得违和。与之易混的「だけに」侧重“正因为具备该身份或条件，出现这一结果合乎情理”（正负面皆可）；「にすぎない」则带限定或轻视意味，语气截然相反。"}, "confusable_ids": [], "examples": [{"ja": "この繊細な味わいは、長年修業した職人ならではのものです。", "zh": "这种细腻的风味，是长年修行的手艺人才独有的。"}], "quiz": {"question": "「ならでは」の用法として、最も自然で適切な文はどれか。", "options": ["寝不足ならではのミスをしてしまった。", "雨ならでは、今日は家で過ごすことにした。", "地元ならではの食材を使った料理が人気だ。", "安いならではの、すぐ壊れてしまうのは仕方ない。"], "answer_index": 2, "explanation": "「ならでは」专用于表达“只有该对象才独有的优点或特色”，含积极评价。「地元ならではの食材」（只有当地才有的食材）用法最地道；选项一和四用于负面结果，选项二接在事件后表原因，均属误用。"}, "etymology_tier": "consensus", "etymology_note": "源自古典日语断定助动词「なり」的否定连用形「ならで」（如果不是……的话）与提示助词「は」的结合，后凝固定型为表达唯一性的语法形式。", "anchor_ref": "kaikki:ja:ならでは|https://en.wiktionary.org/wiki/%E3%81%AA%E3%82%89%E3%81%A7%E3%81%AF#Japanese", "pipeline_status": "rewritten", "qa_status": "verified", "deprecated": false}, "kanji": {"id": "k_0001", "source_fact_id": "kanjidic2:行", "kanji": "行", "grade": 2, "stroke_count": 6, "locked_on_readings": ["コウ", "ギョウ", "アン"], "goon": [{"reading": "ギョウ", "examples": ["修行（しゅぎょう）", "行事（ぎょうじ）", "行政（ぎょうせい）"]}], "kanon": [{"reading": "コウ", "examples": ["行動（こうどう）", "銀行（ぎんこう）", "旅行（りょこう）", "実行（じっこう）"]}], "toon": [{"reading": "アン", "examples": ["行灯（あんどん）", "行脚（あんぎゃ）"]}], "summary_zh": "“行”具有鲜明的吴・汉・唐三层音读分工：吴音ギョウ多见于佛教、传统行事与早期定型词（如修行、行事、行政；注：“行列”的ギョウ属惯用转用）；汉音コウ是日常与近代词汇的主力，中古浊音清化后多作抽象动作与机构用语（如行動、銀行、旅行、実行）；唐音アン则来自宋元明时期传入的禅宗与生活器具词（如行灯、行脚）。记忆时可按“佛教/传统行事→ギョウ、现代常用→コウ、禅宗/器具→アン”分组。", "etymology_tier": "consensus", "anchor_ref": "kanjidic2:行|CC-BY-SA-4.0", "pipeline_status": "rewritten", "qa_status": "verified", "deprecated": false}, "verb": {"id": "v_0001", "source_fact_id": "kaikki:ja:かける", "headword": "かける", "reading": "かける", "core_image_zh": "让一物或作用力跨过间隙，搭靠、附着并施加到另一对象或支点上的动作图式。", "extensions": [{"stage": "物理动作", "sense_zh": "悬挂、搭靠、覆盖于某物之上", "example_ja": "壁にコートを掛ける。", "example_zh": "把外套挂在墙上。"}, {"stage": "空间延伸", "sense_zh": "跨越空间架设、接通或导向对方", "example_ja": "川に新しい橋を架ける。", "example_zh": "在河上架起一座新桥。"}, {"stage": "抽象隐喻", "sense_zh": "施加心理作用或投入时间、精力、情绪", "example_ja": "友達に心配をかけてしまった。", "example_zh": "让朋友担心了。"}, {"stage": "语法虚化", "sense_zh": "接在动词连用形后，表示动作刚做到一半或即将发生", "example_ja": "読みかけた本を机に置いた。", "example_zh": "把看到一半的书放在了桌上。"}], "etymology_tier": "consensus", "anchor_ref": "kaikki:ja:掛ける|https://en.wiktionary.org/wiki/%E6%8E%9B%E3%81%91%E3%82%8B#Japanese", "pipeline_status": "rewritten", "qa_status": "verified", "deprecated": false}};
+const STYLE = {"id": "style_d", "name": "D · 抹茶手账（Matcha Notebook）", "tag": "柔和笔记 · 亲切耐看", "desc": "淡鼠尾草米白 + 和风抹茶绿 + 陶土橙点缀 + 18px 柔润卡片与柔和色带分区，四段文法化卡像亲手整理的学习手账。", "tokens": {"bg": "#F4F7F2", "surface": "#FFFFFF", "surface_alt": "#EBF2E7", "ink": "#202A22", "muted": "#5A6B5C", "line": "#D7E3D2", "primary": "#3B6E4C", "primary_soft": "#E6F0E8", "accent": "#C66B3D", "accent_soft": "#FAEEE6", "ok": "#2E7D4F", "ok_soft": "#E3F4EA", "warn": "#B86624", "warn_soft": "#FCF1E4", "radius": "18px", "card_shadow": "0 3px 12px rgba(45, 74, 52, 0.07)", "head_font": "'Hiragino Maru Gothic ProN', 'Yu Gothic', 'PingFang SC', 'Microsoft YaHei', sans-serif", "body_font": "'PingFang SC', 'Hiragino Sans', 'Microsoft YaHei', 'Segoe UI', sans-serif", "grammar_layout": "ribbon_cards", "is_dark": false}};
+const qs = new URLSearchParams(location.search);
+let currentPage = Number(qs.get("page") || 1);
+let dictTab = "builtin";
+let flipped = true;
+let quizMode = "srs";
+const isMobile = qs.get("viewport") === "mobile";
+if (isMobile) document.body.classList.add("mobile");
+
+function openDrawer(title, body) {
+  document.getElementById("drawerTitle").textContent = title;
+  document.getElementById("drawerBody").textContent = body;
+  document.getElementById("drawer").classList.add("open");
+}
+function closeDrawer() {
+  document.getElementById("drawer").classList.remove("open");
+}
+document.getElementById("btnCloseDrawer").onclick = closeDrawer;
+document.getElementById("btnSupportDesk").onclick = () =>
+  openDrawer("自愿支持作者（核心功能永久免费）", "爱发电 / Ko-fi 链接读取自 config/links.json；未填写前前端自动隐藏。绝不锁任何词库或功能。");
+document.getElementById("btnSimBack").onclick = () => {
+  const d = document.getElementById("drawer");
+  if (d.classList.contains("open")) { closeDrawer(); return; }
+  if (currentPage > 1) { setPage(currentPage - 1); return; }
+  openDrawer("首页防误退提示", "已回到首页，再按一次返回键才退出应用（符合 Android 返回键层级规范）。");
+};
+
+function setPage(p) {
+  currentPage = p;
+  document.querySelectorAll("[data-page]").forEach((el) => {
+    el.classList.toggle("active", Number(el.dataset.page) === p);
+  });
+  render();
+}
+document.querySelectorAll("[data-page]").forEach((el) => {
+  el.onclick = () => setPage(Number(el.dataset.page));
+});
+
+function renderLookup() {
+  const w = SAMPLES.vocab;
+  const k = SAMPLES.kanji;
+  const v = SAMPLES.verb;
+  const ex = w.examples[0];
+  return `
+    <div class="topbar">
+      <h1 class="title-lg">查词详情与音读地层</h1>
+      <div class="row">
+        <span class="chip ok">已校对 · verified</span>
+        <span class="chip primary">N5 · 词频前 300</span>
+      </div>
+    </div>
+
+    <div class="search-bar">
+      <span>🔍</span>
+      <input value="会って → 会う" readonly />
+      <span class="chip ok">变形还原命中</span>
+    </div>
+
+    <div class="between" style="margin-bottom:10px;">
+      <div class="tab-switch">
+        <button class="${dictTab==='builtin'?'active':''}" id="tBuiltin" type="button">内置开源词典</button>
+        <button class="${dictTab==='yomitan'?'active':''}" id="tYomitan" type="button">外部词典（Yomitan .zip）</button>
+      </div>
+      <button class="btn ghost" id="btnErrReport" type="button">纠错（预填 ID）</button>
+    </div>
+
+    ${dictTab === 'yomitan' ? `
+      <div class="card">
+        <b>外部词典本地插槽（零托管 · 与内置底库物理隔离）</b>
+        <p style="color:var(--muted);font-size:13px;margin:8px 0;">用户可自行导入本地 Yomitan <code>.zip</code> 词典包，查词页按 Tab 独立展示，仓库与发布包绝不包含任何商业词典正文。</p>
+        <button class="btn primary" type="button">选择本地 .zip 词典包</button>
+      </div>
+    ` : `
+      <div class="card">
+        <div class="between">
+          <div>
+            <span class="headword"><ruby>会<rt>あ</rt></ruby>う</span>
+            <svg class="pitch-svg" viewBox="0 0 64 28" aria-label="声调折线 [1]">
+              <polyline points="8,7 36,7 56,22" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="8" cy="7" r="3.5" fill="var(--accent)"/>
+              <circle cx="36" cy="7" r="3.5" fill="var(--accent)"/>
+              <circle cx="56" cy="22" r="3.5" fill="var(--accent)"/>
+            </svg>
+          </div>
+          <div class="row">
+            <button class="btn primary" type="button">🔊 1.0x めたん</button>
+            <button class="btn ghost" type="button">🐢 0.75x そら</button>
+          </div>
+        </div>
+        <div class="row" style="margin-top:4px;">
+          <span class="chip accent">声调 [${w.pitch_accent}]</span>
+          <span class="chip">和语</span>
+          <span class="chip">v5u · vi</span>
+          <button class="chip primary" style="cursor:pointer;" id="btnStroke" type="button">✍ KanjiVG 笔顺</button>
+        </div>
+        <p style="margin:10px 0 6px;font-size:15px;"><b>释义：</b>${w.meaning_zh}</p>
+        <div class="example-box">
+          <div style="font-size:15px;font-weight:600;"><ruby>週<rt>しゅう</rt></ruby><ruby>末<rt>まつ</rt></ruby>、カフェで<ruby>高<rt>こう</rt></ruby><ruby>校<rt>こう</rt></ruby>の<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>に<ruby>会<rt>あ</rt></ruby>う<ruby>予<rt>よ</rt></ruby><ruby>定<rt>てい</rt></ruby>です。</div>
+          <div style="color:var(--muted);font-size:12px;margin-top:2px;">${ex.zh}</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="between">
+          <b>汉字音读地层卡：「${k.kanji}」（吴 / 汉 / 唐音）</b>
+          <span class="chip primary">Top 150-200 多音汉字</span>
+        </div>
+        <div class="strata-grid">
+          <div class="strata-box"><b>吴音 · ${k.goon[0].reading}</b><div class="ex">${k.goon[0].examples.slice(0,2).join(" / ")}</div></div>
+          <div class="strata-box"><b>汉音 · ${k.kanon[0].reading}</b><div class="ex">${k.kanon[0].examples.slice(0,2).join(" / ")}</div></div>
+          <div class="strata-box"><b>唐音 · ${k.toon[0].reading}</b><div class="ex">${k.toon[0].examples.slice(0,2).join(" / ")}</div></div>
+        </div>
+        <div class="row" style="margin-top:10px;">
+          <button class="btn ghost" id="btnVerbSchema" type="button">💡 关联动词核心意象：「${v.headword}」</button>
+        </div>
+      </div>
+    `}
+  `;
+}
+
+function renderStudy() {
+  const w = SAMPLES.vocab_n1;
+  return `
+    <div class="topbar">
+      <h1 class="title-lg">背词翻卡（FSRS 物理分离）</h1>
+      <div class="tab-switch">
+        <button class="active" type="button">0-N3</button>
+        <button type="button">N2</button>
+        <button type="button">N1</button>
+      </div>
+    </div>
+
+    <div class="card" style="padding:12px 16px;">
+      <div class="between">
+        <span style="font-size:13px;font-weight:700;">今日 10 分钟轻目标</span>
+        <span class="chip primary">已完成 9 / 15 项</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill"></div></div>
+    </div>
+
+    <div class="flashcard">
+      <div class="row" style="margin-bottom:6px;">
+        <span class="chip">${w.jlpt_level}</span>
+        <span class="chip accent">声调 [${w.pitch_accent || "0"}]</span>
+        <span class="chip ok">已校对</span>
+      </div>
+      <div class="headword"><ruby>${w.headword}<rt>${w.reading}</rt></ruby></div>
+      <div class="row" style="margin:6px 0 10px;">
+        <button class="btn primary" type="button">🔊 1.0x 四国めたん</button>
+        <button class="btn ghost" type="button">🐢 0.75x 九州そら</button>
+        <button class="btn ghost" id="btnFlip" type="button">${flipped ? "收起释义" : "翻卡查看"}</button>
+      </div>
+      ${flipped ? `
+        <div style="border-top:1px solid var(--line);padding-top:12px;width:100%;text-align:left;">
+          <p style="margin:0 0 6px;font-size:15px;"><b>释义：</b>${w.meaning_zh}</p>
+          <div class="example-box">
+            <div style="font-size:14px;font-weight:600;"><ruby>彼<rt>かれ</rt></ruby>とは<ruby>気心<rt>きごころ</rt></ruby>の<ruby>知<rt>し</rt></ruby>れた<ruby>間柄<rt>あいだがら</rt></ruby>なので、<ruby>黙<rt>だま</rt></ruby>っていても<ruby>互<rt>たが</rt></ruby>いの<ruby>考<rt>かんが</rt></ruby>えが<ruby>伝<rt>つた</rt></ruby>わる。</div>
+            <div style="font-size:12px;color:var(--muted);">${w.examples[0].zh}</div>
+          </div>
+        </div>
+      ` : `<p style="color:var(--muted);">点击「翻卡查看」显示释义与例句</p>`}
+    </div>
+
+    <div class="grade-row">
+      <button class="grade-btn g-again" type="button">重来<span>10 分钟后</span></button>
+      <button class="grade-btn" type="button">困难<span>1 天</span></button>
+      <button class="grade-btn g-good" type="button">良好<span>3 天</span></button>
+      <button class="grade-btn g-easy" type="button">简单<span>7 天</span></button>
+    </div>
+
+    <div class="card" style="margin-top:12px;">
+      <div class="between" style="margin-bottom:6px;">
+        <b style="font-size:13px;">个人笔记（物理分离：仅存 item_id + updated_at）</b>
+        <span class="chip">热更新不丢</span>
+      </div>
+      <textarea rows="2" readonly>常搭配「気心の知れた間柄」「親しい間柄」，别写「長い間柄」。</textarea>
+    </div>
+  `;
+}
+
+function renderGrammar() {
+  const g = SAMPLES.grammar_main;
+  const fs = g.four_stage;
+  const layoutClass = "layout-" + STYLE.tokens.grammar_layout;
+  return `
+    <div class="topbar">
+      <h1 class="title-lg">四段式文法化语法卡</h1>
+      <span class="chip ok">已校对 · consensus</span>
+    </div>
+
+    <div class="row" style="margin-bottom:10px;">
+      <span class="chip primary">N5 ✓</span>
+      <span class="chip">N2</span>
+      <span class="chip">N1</span>
+      <span style="color:var(--line);">|</span>
+      <span class="chip accent">日常 ✓</span>
+      <span class="chip">留学打工</span>
+      <span class="chip">租房</span>
+      <span class="chip">动漫</span>
+    </div>
+
+    <div class="card">
+      <div class="between">
+        <div>
+          <div style="font-family:var(--head-font);font-size:20px;font-weight:800;">${g.pattern}</div>
+          <div style="font-size:13px;color:var(--muted);margin-top:2px;"><b>核心含义：</b>${g.meaning_zh}</div>
+        </div>
+        <button class="btn ghost" type="button">纠错</button>
+      </div>
+
+      <div class="stages ${layoutClass}">
+        <div class="stage-item"><div class="stage-num">① 原始实词意象</div>${fs.origin.slice(0, 82)}…</div>
+        <div class="stage-item"><div class="stage-num">② 语义虚化路径</div>${fs.shift.slice(0, 82)}…</div>
+        <div class="stage-item"><div class="stage-num">③ 现代语感与考点</div>${fs.modern_usage.slice(0, 82)}…</div>
+        <div class="stage-item"><div class="stage-num">④ 易混语法对比</div>${fs.nuance.slice(0, 82)}…</div>
+      </div>
+
+      <div class="example-box">
+        <div style="font-size:14px;font-weight:600;"><ruby>夏<rt>なつ</rt></ruby>は、<ruby>地下鉄<rt>ちかてつ</rt></ruby>のほうがバスより<ruby>涼<rt>すず</rt></ruby>しいです。</div>
+        <div style="font-size:12px;color:var(--muted);">${g.examples[0].zh}</div>
+      </div>
+
+      <div class="between" style="margin-top:10px;">
+        <div class="row">
+          <span class="chip">易混互链：〜の中でいちばん</span>
+          <span class="chip">〜から</span>
+        </div>
+        <button class="btn primary" type="button">+ 入队复习</button>
+      </div>
+    </div>
+  `;
+}
+
+function renderQuiz() {
+  const g = SAMPLES.grammar_alt;
+  const q = g.quiz;
+  return `
+    <div class="topbar">
+      <h1 class="title-lg">随堂测验与错题反馈</h1>
+      <div class="tab-switch">
+        <button class="${quizMode==='srs'?'active':''}" id="mSrs" type="button">SRS 正式复习</button>
+        <button class="${quizMode==='free'?'active':''}" id="mFree" type="button">自由刷题（不改间隔）</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="between">
+        <span class="chip primary">N1 语法四选一 · 第 3 / 10 题</span>
+        <span class="chip ${quizMode==='srs'?'ok':'warn'}">${quizMode==='srs'?'答后回喂 FSRS':'仅判分不改间隔'}</span>
+      </div>
+      <p style="font-size:15px;font-weight:700;margin:12px 0 6px;">${q.question}</p>
+      <div class="opts">
+        ${q.options.map((opt, i) => `
+          <button class="opt ${i === q.answer_index ? 'correct' : (i === 0 ? 'wrong' : '')}" type="button">
+            ${String.fromCharCode(65 + i)}. ${opt}
+          </button>
+        `).join("")}
+      </div>
+      <div class="example-box" style="border-left-color:var(--ok);margin-top:12px;">
+        <b style="color:var(--ok);font-size:13px;">解析（正确项 C）：</b>
+        <div style="font-size:13px;margin-top:3px;">${q.explanation}</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="between">
+        <div>
+          <b style="font-size:14px;">错题本 & 生态互通</b>
+          <div style="font-size:12px;color:var(--muted);">已记录错题 4 项 ｜ 支持导出 Anki UTF-8 制表符文件与 .json/.md 快照</div>
+        </div>
+        <div class="row">
+          <button class="btn ghost" type="button">导出 Anki</button>
+          <button class="btn primary" type="button">导出进度 .json</button>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function render() {
+  const root = document.getElementById("pageRoot");
+  if (currentPage === 1) root.innerHTML = renderLookup();
+  else if (currentPage === 2) root.innerHTML = renderStudy();
+  else if (currentPage === 3) root.innerHTML = renderGrammar();
+  else root.innerHTML = renderQuiz();
+
+  const tb = document.getElementById("tBuiltin");
+  const ty = document.getElementById("tYomitan");
+  if (tb) tb.onclick = () => { dictTab = "builtin"; render(); };
+  if (ty) ty.onclick = () => { dictTab = "yomitan"; render(); };
+  const bf = document.getElementById("btnFlip");
+  if (bf) bf.onclick = () => { flipped = !flipped; render(); };
+  const ms = document.getElementById("mSrs");
+  const mf = document.getElementById("mFree");
+  if (ms) ms.onclick = () => { quizMode = "srs"; render(); };
+  if (mf) mf.onclick = () => { quizMode = "free"; render(); };
+  const bs = document.getElementById("btnStroke");
+  if (bs) bs.onclick = () => openDrawer("KanjiVG 笔顺预览", "「会」字共 6 画（CC BY-SA 3.0）。正式版接入 KanjiVG SVG 逐笔动画播放。");
+  const bv = document.getElementById("btnVerbSchema");
+  if (bv) bv.onclick = () => openDrawer("动词核心意象：「かける」", SAMPLES.verb.core_image_zh);
+  const be = document.getElementById("btnErrReport");
+  if (be) be.onclick = () => openDrawer("低摩擦众包纠错", "点击将按 config/links.json 自动预填 item_id=w_000001 与 dict_version=1.0.0 跳转 GitHub Issue 或备用问卷。");
+}
+
+setPage(currentPage);
+</script>
+</body>
+</html>

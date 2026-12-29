@@ -1,0 +1,26 @@
+[package]
+name = "nihongo-app"
+version = "0.1.0"
+description = "面向在日中国留学群体与自学者的免费开源离线日语学习软件（Tauri 2 外壳）"
+authors = ["nihongo-app Contributors"]
+license = "AGPL-3.0-only"
+edition = "2021"
+
+[lib]
+name = "nihongo_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+tauri-plugin-tts = "0.3"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# 桌面端原生“另存为”文件对话框（移动端改用应用专属目录直写，后续可补充 SAF/Share Sheet）
+[target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
+tauri-plugin-dialog = "2"

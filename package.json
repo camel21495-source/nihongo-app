@@ -1,0 +1,18 @@
+{
+  "name": "nihongo-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "面向在日中国留学群体与自学者的免费开源离线日语学习软件（Tauri 2 双端）",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "sync:www": "python scripts/sync_www.py",
+    "tauri": "tauri",
+    "fetch:jp": "python scripts/fetch_jp_sources.py",
+    "extract:facts": "python scripts/extract_facts.py",
+    "verify:pipeline": "python scripts/verify_pipeline.py",
+    "audit:ip": "python scripts/ip_audit.py"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0"
+  }
+}

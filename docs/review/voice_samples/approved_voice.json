@@ -1,0 +1,33 @@
+{
+  "approved_at": "2026-12-29T08:51:00Z",
+  "gate": "A_voice_audition",
+  "voice_id": "vv_metan",
+  "primary_voice": {
+    "id": "vv_metan",
+    "name": "四国めたん（ノーマル）",
+    "engine": "voicevox_mp3",
+    "speaker_id": 2,
+    "rate": 1.0,
+    "credit_required": "VOICEVOX:四国めたん",
+    "terms_url": "https://zunko.jp/con_ongen_kiyaku.html"
+  },
+  "slow_voice": {
+    "id": "vv_sora",
+    "name": "九州そら（ノーマル）",
+    "engine": "voicevox_mp3",
+    "speaker_id": 16,
+    "rate": 0.75,
+    "credit_required": "VOICEVOX:九州そら",
+    "terms_url": "https://zunko.jp/con_ongen_kiyaku.html"
+  },
+  "fallback_strategy": "offline_pack_then_system",
+  "fallback_note": "优先本地可选离线音频扩展包；未安装或未命中时回退 Windows WebView2 / Android tauri-plugin-tts 系统原生 TTS，Android 缺语音包时弹窗引导安装。",
+  "offline_pack_scope": "top_1000_single",
+  "homograph_override_required": true,
+  "homograph_note": "Step 9 实测 VOICEVOX 在 s05 将「窓が開きました」误读为「ヒラキマシタ」；后续批量合成时必须对同形异读词显式传入假名或修正 accent_phrases。",
+  "required_credits": [
+    "VOICEVOX:四国めたん",
+    "VOICEVOX:九州そら"
+  ],
+  "supported_rates": [0.75, 1.0]
+}

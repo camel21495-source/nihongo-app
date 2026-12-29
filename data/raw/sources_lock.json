@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-29T07:44:19.372585+00:00",
+  "index_db_path": "data/raw/large_cache/open_bases_index.sqlite",
+  "index_db_size_bytes": 129986560,
+  "sources": [
+    {
+      "name": "jmdict-simplified",
+      "version_or_tag": "3.6.2+20261228215504",
+      "url": "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261228215504/jmdict-eng-3.6.2%2B20261228215504.json.zip",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "EDRDG JMdict (via scriptin/jmdict-simplified); 许可证原文见 data/raw/licenses/jmdict-simplified-LICENSE.txt",
+      "local_cache_path": "data/raw/large_cache/jmdict-simplified/jmdict-eng-3.6.2%2B20261228215504.json.zip",
+      "size_bytes": 11605241,
+      "sha256": "774e75019d483ae92bd1eb8b1065c33b862566bb12c7bc336fec05560dd3f4e4",
+      "record_count": 219579,
+      "fetched_at": "2026-12-29T07:44:19.372585+00:00"
+    },
+    {
+      "name": "JmdictFurigana",
+      "version_or_tag": "2.3.1+2026-12-25",
+      "url": "https://github.com/Doublevil/JmdictFurigana/releases/download/2.3.1%2B2026-12-25/JmdictFurigana.json.zip",
+      "license": "MIT",
+      "attribution": "Doublevil / JmdictFurigana (complementing EDRDG JMdict); 许可证原文见 data/raw/licenses/JmdictFurigana-LICENSE.txt",
+      "local_cache_path": "data/raw/large_cache/jmdict-furigana/JmdictFurigana.json.zip",
+      "size_bytes": 5291758,
+      "sha256": "041620c0dcb9169f484b7dc19bf3153f64a66dd86c862af4fd600cd8d6622923",
+      "record_count": 237458,
+      "fetched_at": "2026-12-29T07:44:19.372585+00:00"
+    },
+    {
+      "name": "Kanjium",
+      "version_or_tag": "master:accents.txt",
+      "url": "https://raw.githubusercontent.com/mifunetoshiro/kanjium/master/data/source_files/raw/accents.txt",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "mifunetoshiro / Kanjium Pitch Accent; 说明见 data/raw/licenses/Kanjium-README.md",
+      "local_cache_path": "data/raw/large_cache/kanjium/accents.txt",
+      "size_bytes": 3226405,
+      "sha256": "8bd0dd127dab32ceec94cb03ab1ba6b68858ea73421dfa1731af2f373deb4f20",
+      "record_count": 124134,
+      "fetched_at": "2026-12-29T07:44:19.372585+00:00"
+    },
+    {
+      "name": "KANJIDIC2",
+      "version_or_tag": "3.6.2+20261228215504",
+      "url": "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261228215504/kanjidic2-en-3.6.2%2B20261228215504.json.zip",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "EDRDG KANJIDIC2 (via scriptin/jmdict-simplified); 许可证原文见 data/raw/licenses/jmdict-simplified-LICENSE.txt",
+      "local_cache_path": "data/raw/large_cache/jmdict-simplified/kanjidic2-en-3.6.2%2B20261228215504.json.zip",
+      "size_bytes": 1253439,
+      "sha256": "4bf670c32c3a7575857853f70f6c97de4289c53c5d444d45de3d3a4440b601ec",
+      "record_count": 10384,
+      "fetched_at": "2026-12-29T07:44:19.372585+00:00"
+    },
+    {
+      "name": "KanjiVG",
+      "version_or_tag": "r20260714",
+      "url": "https://github.com/KanjiVG/kanjivg/releases/download/r20260714/kanjivg-20260714.xml.gz",
+      "license": "CC-BY-SA-3.0",
+      "attribution": "Ulrich Apel / KanjiVG; 说明见 data/raw/licenses/KanjiVG-README.md",
+      "local_cache_path": "data/raw/large_cache/kanjivg/kanjivg-20260714.xml.gz",
+      "size_bytes": 3608635,
+      "sha256": "d4a8e5e11533fe6a5d81a158b2c153964322641d2982c90a919461f3c06dca6b",
+      "record_count": 6703,
+      "fetched_at": "2026-12-29T07:44:19.372585+00:00"
+    },
+    {
+      "name": "Tatoeba",
+      "version_or_tag": "rolling-exports",
+      "url": "https://downloads.tatoeba.org/exports/per_language/jpn/jpn_sentences.tsv.bz2",
+      "license": "CC-BY-2.0-FR",
+      "attribution": "Tatoeba Project (jpn_sentences / cmn_sentences / jpn_indices)",
+      "local_cache_path": "data/raw/large_cache/tatoeba/jpn_sentences.tsv.bz2",
+      "size_bytes": 7690011,
+      "sha256": "3c1648eb224f895aeba0b2028d37281c201ad7390f7ad5bf66abd89a51ed8e0f",
+      "extra_files": [
+        {
+          "local_cache_path": "data/raw/large_cache/tatoeba/cmn_sentences.tsv.bz2",
+          "url": "https://downloads.tatoeba.org/exports/per_language/cmn/cmn_sentences.tsv.bz2",
+          "size_bytes": 1263491,
+          "sha256": "dc296c9808dabaf2c5c6ed17d74a9fdf7331fb1a4b171fe555acbe720884a010",
+          "record_count": 89567
+        },
+        {
+          "local_cache_path": "data/raw/large_cache/tatoeba/jpn_indices.tar.bz2",
+          "url": "https://downloads.tatoeba.org/exports/jpn_indices.tar.bz2",
+          "size_bytes": 3006510,
+          "sha256": "732a5cb5358a223d5dc549938290ca9ef5e182d245a31008cb12481ffcadf06e",
+          "record_count": 154028
+        }
+      ],
+      "record_count": 249030,
+      "fetched_at": "2026-12-29T07:44:19.372585+00:00"
+    },
+    {
+      "name": "kaikki.org",
+      "version_or_tag": "rolling-japanese-jsonl",
+      "url": "https://kaikki.org/dictionary/Japanese/kaikki.org-dictionary-Japanese.jsonl.gz",
+      "license": "CC-BY-SA-4.0 / GFDL",
+      "attribution": "Wiktionary contributors (parsed by kaikki.org / wiktextract)",
+      "local_cache_path": "data/raw/large_cache/kaikki/kaikki.org-dictionary-Japanese.jsonl.gz",
+      "size_bytes": 48618944,
+      "sha256": "1e0b1e48498e5af6665bad258c5b713b824ff6cc8f6b7d8d9e33c2ad89838158",
+      "record_count": 193383,
+      "etymology_anchor_count": 42856,
+      "fetched_at": "2026-12-29T07:44:19.372585+00:00"
+    },
+    {
+      "name": "stephenmk/yomitan-jlpt-vocab",
+      "version_or_tag": "main:original_data",
+      "url": "https://github.com/stephenmk/yomitan-jlpt-vocab",
+      "license": "CC-BY-SA-4.0 (底层 JLPT 列表来源 Jonathan Waller CC-BY)",
+      "attribution": "stephenmk/yomitan-jlpt-vocab & Jonathan Waller; 仅提取 jmdict_seq/kana/kanji/jlpt_level，丢弃释义列",
+      "local_cache_path": "data/raw/large_cache/stephenmk_jlpt",
+      "size_bytes": 431864,
+      "sha256": "9bf664d0a1e1c9b3e83dd7b8cc6b5ff1d5cd36bc8d005ce67178a71a9ad85126",
+      "record_count": 8293,
+      "fetched_at": "2026-12-29T07:44:19.372585+00:00"
+    },
+    {
+      "name": "jkindrix/japanese-language-data",
+      "version_or_tag": "main:grammar-curated",
+      "url": "https://github.com/jkindrix/japanese-language-data",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Justin Kindrix / japanese-language-data; 仅提取客观语法骨头，丢弃释义与例句",
+      "local_cache_path": "data/raw/large_cache/jkindrix_grammar",
+      "size_bytes": 1034215,
+      "sha256": "2c998c2668d49dbbd3e16c94999bb6169608b4e0a52a85d513460372195f55d8",
+      "record_count": 595,
+      "fetched_at": "2026-12-29T07:44:19.372585+00:00"
+    }
+  ],
+  "licenses": [
+    {
+      "file": "data/raw/licenses/jmdict-simplified-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/scriptin/jmdict-simplified/master/LICENSE.txt",
+      "sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
+    },
+    {
+      "file": "data/raw/licenses/JmdictFurigana-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/Doublevil/JmdictFurigana/master/LICENSE",
+      "sha256": "c7d0d41a2df5c30b2d9c45dabc224103fa897021ab444fc0f109feb89b64f190"
+    },
+    {
+      "file": "data/raw/licenses/Kanjium-README.md",
+      "url": "https://raw.githubusercontent.com/mifunetoshiro/kanjium/master/README.md",
+      "sha256": "2ca73c9cfbe45f9e49db5ab80d514686a34dbcecde0b95040468c0da8ecde94f"
+    },
+    {
+      "file": "data/raw/licenses/KanjiVG-README.md",
+      "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/README.md",
+      "sha256": "aae5625e1f622110886950779e9c40ffdc6f794b32c0aed7f382e04a682de54a"
+    },
+    {
+      "file": "data/raw/licenses/stephenmk-jlpt-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/LICENSE.txt",
+      "sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
+    },
+    {
+      "file": "data/raw/licenses/stephenmk-jlpt-README.md",
+      "url": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/README.md",
+      "sha256": "4efd40eecf18c01a61ca54d4c1731daa0756a384b0f4ade551b43914a087869a"
+    },
+    {
+      "file": "data/raw/licenses/jkindrix-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/jkindrix/japanese-language-data/main/LICENSE",
+      "sha256": "486964fd7c4cb3f87ee6b1b7bf5b95cc89124bf7c449fa4c672171c610309895"
+    }
+  ]
+}

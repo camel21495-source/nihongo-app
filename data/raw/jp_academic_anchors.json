@@ -1,0 +1,618 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-29T07:45:02.088243+00:00",
+  "policy_note": "仅保存开放学术元数据、书目索引与公版目录线索；青空文庫样本强制标注「近代书面语」，严禁混入现代留学生口语例句。",
+  "skipped_sources": [
+    "gutenberg (默认跳过)",
+    "doab (默认跳过)",
+    "googlebooks (未配置 GOOGLE_BOOKS_API_KEY)",
+    "semanticscholar (未配置 SEMANTIC_SCHOLAR_API_KEY)"
+  ],
+  "academic_topics": {
+    "文法化": {
+      "jstage": {
+        "source": "jstage",
+        "status": "ok",
+        "items": [
+          {
+            "source": "jstage",
+            "id": "10.20579/belf.30.1_51",
+            "title": "文法化",
+            "authors": [],
+            "year": "2017",
+            "venue": "",
+            "url": "https://doi.org/10.20579/belf.30.1_51",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "jstage",
+            "id": "10.7131/chuugokugogaku.2002.307",
+            "title": "第一回中国語文法化問題国際シンポジウム",
+            "authors": [],
+            "year": "2010",
+            "venue": "",
+            "url": "https://doi.org/10.7131/chuugokugogaku.2002.307",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "jstage",
+            "id": "10.20579/belf.51.1_111",
+            "title": "自然言語の歴史的変化と文法化",
+            "authors": [],
+            "year": "2021",
+            "venue": "",
+            "url": "https://doi.org/10.20579/belf.51.1_111",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "jstage",
+            "id": "10.11200/japeronso1991.2006.89",
+            "title": "認知言語学的観点からみた「かもしれない」の意味構造",
+            "authors": [],
+            "year": "2010",
+            "venue": "",
+            "url": "https://doi.org/10.11200/japeronso1991.2006.89",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          }
+        ]
+      },
+      "cinii": {
+        "source": "cinii",
+        "status": "ok",
+        "items": [
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1910583860673503104",
+            "title": "中国語における「空間動詞」の文法化研究 : 日本語と英語との関連で",
+            "authors": [
+              "盧, 涛"
+            ],
+            "year": "1996",
+            "venue": "",
+            "url": "https://cir.nii.ac.jp/crid/1910583860673503104",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1522543655823755520",
+            "title": "助動詞doの文法化",
+            "authors": [
+              "寺澤 盾"
+            ],
+            "year": "2004",
+            "venue": "言語",
+            "url": "https://cir.nii.ac.jp/crid/1522543655823755520",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1010282257157573509",
+            "title": "受動態の文法化と構文的意味機能の拡大",
+            "authors": [],
+            "year": "2013",
+            "venue": "文法化と構文化 (ひつじ研究叢書)",
+            "url": "https://cir.nii.ac.jp/crid/1010282257157573509",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1010865643835197057",
+            "title": "接続詞と文法化 ―「なので」の成立―",
+            "authors": [
+              "青木 博史"
+            ],
+            "year": "2023",
+            "venue": "日本語と近隣言語における文法化",
+            "url": "https://cir.nii.ac.jp/crid/1010865643835197057",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          }
+        ]
+      },
+      "ndl": {
+        "source": "ndl",
+        "status": "error",
+        "items": [],
+        "note": "The read operation timed out"
+      }
+    },
+    "呉音 漢音 唐音": {
+      "jstage": {
+        "source": "jstage",
+        "status": "ok",
+        "items": [
+          {
+            "source": "jstage",
+            "id": "10.20808/jslk.10.0_31",
+            "title": "中古音の臻攝・山攝から日本語の字訓への影響について",
+            "authors": [],
+            "year": "2022",
+            "venue": "",
+            "url": "https://doi.org/10.20808/jslk.10.0_31",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "jstage",
+            "id": "10.11168/jeb1947.1984.L116",
+            "title": "「呉音」と「漢音」",
+            "authors": [],
+            "year": "2010",
+            "venue": "",
+            "url": "https://doi.org/10.11168/jeb1947.1984.L116",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "jstage",
+            "id": "10.11168/jeb1918.1944.87_70",
+            "title": "眞言宗の誦經に傳來せる唐代長安の古音 (上)",
+            "authors": [],
+            "year": "2010",
+            "venue": "",
+            "url": "https://doi.org/10.11168/jeb1918.1944.87_70",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "jstage",
+            "id": "10.20666/nihongonokenkyu.12.3_49",
+            "title": "音韻（史的研究）",
+            "authors": [],
+            "year": "2017",
+            "venue": "",
+            "url": "https://doi.org/10.20666/nihongonokenkyu.12.3_49",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          }
+        ]
+      },
+      "cinii": {
+        "source": "cinii",
+        "status": "ok",
+        "items": [
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1920020909690125440",
+            "title": "唐音の研究",
+            "authors": [
+              "湯沢, 質幸"
+            ],
+            "year": "1991",
+            "venue": "",
+            "url": "https://cir.nii.ac.jp/crid/1920020909690125440",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1390853649693091328",
+            "title": "戯作類における唐音表記",
+            "authors": [
+              "矢野 準"
+            ],
+            "year": "1978",
+            "venue": "語文研究",
+            "url": "https://cir.nii.ac.jp/crid/1390853649693091328",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1390572174716281856",
+            "title": "韓・日両国漢字音の対比研究 : 日本語教育のために",
+            "authors": [
+              "蔡 京希"
+            ],
+            "year": "1989",
+            "venue": "語文研究",
+            "url": "https://cir.nii.ac.jp/crid/1390572174716281856",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1520588512438327808",
+            "title": "日本の漢字音「呉音・漢音・唐音」と「呉(くれ)・唐(から)」の文化象徴的意義に関する考察",
+            "authors": [
+              "趙 大夏"
+            ],
+            "year": "2025",
+            "venue": "日本語文學 = Journal of the Society of Japanese Language and Literature, Japanology",
+            "url": "https://cir.nii.ac.jp/crid/1520588512438327808",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          }
+        ]
+      }
+    },
+    "認知意味論 日本語": {
+      "jstage": {
+        "source": "jstage",
+        "status": "ok",
+        "items": [
+          {
+            "source": "jstage",
+            "id": "10.20713/celes.52.0_15",
+            "title": "英語前置詞の中心義と周辺義における言語使用者の概念化についての一考察",
+            "authors": [],
+            "year": "2024",
+            "venue": "",
+            "url": "https://doi.org/10.20713/celes.52.0_15",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "jstage",
+            "id": "10.69243/jcla.11.0_103",
+            "title": "楠見孝『メタフォリカル・マインド 比喩的思考の心理学』",
+            "authors": [],
+            "year": "2026",
+            "venue": "",
+            "url": "https://doi.org/10.69243/jcla.11.0_103",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "jstage",
+            "id": "10.20713/celes.53.0_1",
+            "title": "英語の前置詞 in は本当に「容器」か？",
+            "authors": [],
+            "year": "2025",
+            "venue": "",
+            "url": "https://doi.org/10.20713/celes.53.0_1",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "jstage",
+            "id": "10.20759/elsjp.83.0_226",
+            "title": "本多啓著, 『アフォーダンスの認知意味論-生態心理学から見た文法現象』, 東京大学出版会, 2005年, xv+331pp.",
+            "authors": [],
+            "year": "2017",
+            "venue": "",
+            "url": "https://doi.org/10.20759/elsjp.83.0_226",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          }
+        ]
+      },
+      "cinii": {
+        "source": "cinii",
+        "status": "ok",
+        "items": [
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1520009408109603840",
+            "title": "日本語の多義語「ヒト」の認知意味論的分析",
+            "authors": [
+              "皆島 博"
+            ],
+            "year": "2015",
+            "venue": "福井大学教育地域科学部紀要 / 福井大学教育地域科学部 編",
+            "url": "https://cir.nii.ac.jp/crid/1520009408109603840",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1390871635045545984",
+            "title": "遠距離恋愛における「距離」はどんな「敵」か？",
+            "authors": [
+              "甲斐 雅之"
+            ],
+            "year": "2015",
+            "venue": "英文学論叢",
+            "url": "https://cir.nii.ac.jp/crid/1390871635045545984",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1573668924924539776",
+            "title": "",
+            "authors": [
+              "岩田"
+            ],
+            "year": "1994",
+            "venue": "認知意味論に基づく日本語動詞の多義構造の計量化",
+            "url": "https://cir.nii.ac.jp/crid/1573668924924539776",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1521136280177093376",
+            "title": "「ウク」と「ウカブ」の意味分析と意味拡張の様相 : 認知意味論の観点から",
+            "authors": [
+              "金 秀珍"
+            ],
+            "year": "2016",
+            "venue": "日本語文學 = Journal of the Society of Japanese Language and Literature, Japanology",
+            "url": "https://cir.nii.ac.jp/crid/1521136280177093376",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          }
+        ]
+      }
+    },
+    "日本語史 語源": {
+      "jstage": {
+        "source": "jstage",
+        "status": "ok",
+        "items": [
+          {
+            "source": "jstage",
+            "id": "10.57354/repl.1.0_30",
+            "title": "ホトトギス・ウグイスの語形と鳴き声の音形",
+            "authors": [],
+            "year": "2023",
+            "venue": "",
+            "url": "https://doi.org/10.57354/repl.1.0_30",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "jstage",
+            "id": "10.20666/nihongonokenkyu.10.1_71",
+            "title": "山口佳紀著, 『古代日本語史論究』, 二〇一一年一〇月三一日発行, 風間書房刊, A5判, 六八八ページ, 一七〇〇〇円+税",
+            "authors": [],
+            "year": "2017",
+            "venue": "",
+            "url": "https://doi.org/10.20666/nihongonokenkyu.10.1_71",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "jstage",
+            "id": "10.20666/nihongonokenkyu.8.1_103",
+            "title": "Bjarke FRELLESVIG著, &quot;A History of the Japanese Language&quot;, 2010年7月発行, Cambridge University Press刊, A5変形判, 464ページ, USD130.00",
+            "authors": [],
+            "year": "2017",
+            "venue": "",
+            "url": "https://doi.org/10.20666/nihongonokenkyu.8.1_103",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "jstage",
+            "id": "10.24467/onseikenkyu.8.2_5",
+            "title": "結合標示と内部構造標示(&lt;特集&gt;日本語音韻史の新展開)",
+            "authors": [],
+            "year": "2017",
+            "venue": "",
+            "url": "https://doi.org/10.24467/onseikenkyu.8.2_5",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          }
+        ]
+      },
+      "cinii": {
+        "source": "cinii",
+        "status": "ok",
+        "items": [
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/2120026414721978880",
+            "title": "日本語語彙の変遷 - 「統治」の展開 -",
+            "authors": [
+              "田渕, 幸親"
+            ],
+            "year": "",
+            "venue": "",
+            "url": "https://cir.nii.ac.jp/crid/2120026414721978880",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1040000781963836032",
+            "title": "近代小説100冊における外来語の研究",
+            "authors": [
+              "飛田 良文"
+            ],
+            "year": "",
+            "venue": "",
+            "url": "https://cir.nii.ac.jp/crid/1040000781963836032",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1040858752023633792",
+            "title": "日本漢語語基の通時的研究と語基史から見た近代新漢語の派生に関する基礎的研究",
+            "authors": [
+              "安部 清哉"
+            ],
+            "year": "",
+            "venue": "",
+            "url": "https://cir.nii.ac.jp/crid/1040858752023633792",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          },
+          {
+            "source": "cinii",
+            "id": "https://cir.nii.ac.jp/crid/1040307900726900352",
+            "title": "全単語解析コーパスに基づく日本語の時空間変異の総合的研究",
+            "authors": [
+              "小木曽 智信",
+              "五十嵐 陽介",
+              "坂井 美日",
+              "北崎 勇帆",
+              "古宮 嘉那子"
+            ],
+            "year": "",
+            "venue": "",
+            "url": "https://cir.nii.ac.jp/crid/1040307900726900352",
+            "license": "免费仅参考（仅保留学术元数据与 anchor_ref，不搬运全文）"
+          }
+        ]
+      }
+    },
+    "Japanese grammaticalization": {
+      "openalex": {
+        "source": "openalex",
+        "status": "error",
+        "note": "HTTP Error 429: Too Many Requests",
+        "items": []
+      },
+      "openlibrary": {
+        "source": "openlibrary",
+        "status": "ok",
+        "items": [
+          {
+            "source": "openlibrary",
+            "id": "OL32729499W",
+            "title": "Nichi-Eigo no bunpōka to kōbunka",
+            "authors": [
+              "Minoji Akimoto",
+              "Hirofumi Aoki",
+              "Mitsuru Maeda"
+            ],
+            "year": "2015",
+            "url": "https://openlibrary.org/works/OL32729499W",
+            "license": "书目/目次线索仅参考"
+          },
+          {
+            "source": "openlibrary",
+            "id": "OL13594402W",
+            "title": "Keishikigo no kenkyū",
+            "authors": [
+              "Sukenari Hino"
+            ],
+            "year": "2001",
+            "url": "https://openlibrary.org/works/OL13594402W",
+            "license": "书目/目次线索仅参考"
+          },
+          {
+            "source": "openlibrary",
+            "id": "OL9954800W",
+            "title": "Keishikigo no kenkyu: Bunpoka no riron to oyo = Grammaticalization of Japanese pseudonouns and auxiliary verbs",
+            "authors": [
+              "Sukenari Hino"
+            ],
+            "year": "2001",
+            "url": "https://openlibrary.org/works/OL9954800W",
+            "license": "书目/目次线索仅参考"
+          },
+          {
+            "source": "openlibrary",
+            "id": "OL42868717W",
+            "title": "The Japanese imperative",
+            "authors": [
+              "Axel Svahn",
+              "Lunds universitet. Språk-och litteraturcentrum"
+            ],
+            "year": "2016",
+            "url": "https://openlibrary.org/works/OL42868717W",
+            "license": "书目/目次线索仅参考"
+          }
+        ]
+      }
+    },
+    "Sino-Japanese goon kanon": {
+      "openalex": {
+        "source": "openalex",
+        "status": "error",
+        "note": "HTTP Error 429: Too Many Requests",
+        "items": []
+      },
+      "openlibrary": {
+        "source": "openlibrary",
+        "status": "ok",
+        "items": []
+      }
+    }
+  },
+  "ja_wikisource_samples": [
+    {
+      "source": "ja_wikisource",
+      "id": "ja:日本語教育の推進に関する法律",
+      "title": "日本語教育の推進に関する法律",
+      "authors": [],
+      "year": "",
+      "url": "https://ja.wikisource.org/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E%E6%95%99%E8%82%B2%E3%81%AE%E6%8E%A8%E9%80%B2%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%B3%95%E5%BE%8B",
+      "license": "public-domain / CC-BY-SA-4.0 (Wikisource)",
+      "register_tag": "近代书面语",
+      "snippet": "日本語 教育の推進に関する法律 目次 第一章 総則（第一条－第九条） 第二章 基本方針等（第十条・第十一条） 第三章 基本的施策 第一節 国内における 日本語 教育の機会の拡充（第十二条－第十七条） 第二節 海外における 日本語 教育の機会の拡充（第十八条・第十九条） 第三節 日本語"
+    },
+    {
+      "source": "ja_wikisource",
+      "id": "ja:アイヌの日本語",
+      "title": "アイヌの日本語",
+      "authors": [],
+      "year": "",
+      "url": "https://ja.wikisource.org/wiki/%E3%82%A2%E3%82%A4%E3%83%8C%E3%81%AE%E6%97%A5%E6%9C%AC%E8%AA%9E",
+      "license": "public-domain / CC-BY-SA-4.0 (Wikisource)",
+      "register_tag": "近代书面语",
+      "snippet": "アイヌの 日本語 作者：神保小虎 明治二十三年 1900年7月 底本: 言語学会 編『言語学雑誌』1(6),寳永館書店,1900-07. 国立国会図書館デジタルコレクション:info:ndljp/pid/1537945/1/2 (要個人向けデジタル化資料送信サービス) アイヌの 日本語 神保小虎 日本語"
+    },
+    {
+      "source": "ja_wikisource",
+      "id": "ja:日本語アクセント辭典",
+      "title": "日本語アクセント辭典",
+      "authors": [],
+      "year": "",
+      "url": "https://ja.wikisource.org/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%88%E8%BE%AD%E5%85%B8",
+      "license": "public-domain / CC-BY-SA-4.0 (Wikisource)",
+      "register_tag": "近代书面语",
+      "snippet": "日本語 アクセント辭典 日本放送協会 1943年 参考：NHK放送文化研究所 年報2008 第52集 『アクセント辞典の誕生』 日本語 アクセント辭典 日本放送󠄁協會編󠄁 日本放送󠄁出版協會版 Clip 大日本アクセント分布圖 國語アクセントの調査については、明治時代の晚期このかた、音󠄁聲學"
+    },
+    {
+      "source": "ja_wikisource",
+      "id": "ja:同音の漢字による書きかえ",
+      "title": "同音の漢字による書きかえ",
+      "authors": [],
+      "year": "",
+      "url": "https://ja.wikisource.org/wiki/%E5%90%8C%E9%9F%B3%E3%81%AE%E6%BC%A2%E5%AD%97%E3%81%AB%E3%82%88%E3%82%8B%E6%9B%B8%E3%81%8D%E3%81%8B%E3%81%88",
+      "license": "public-domain / CC-BY-SA-4.0 (Wikisource)",
+      "register_tag": "近代书面语",
+      "snippet": "同音の 漢字 による書きかえ 姉妹プロジェクト：Wikipediaの記事, データ項目 昭和31年7月5日発表「国語審議会の建議と報告」より 「×」の符号は、原文では文字の上に書かれている。また（法）や（物）などは、原文では書きかえ（矢印の右）の下に書かれている。"
+    },
+    {
+      "source": "ja_wikisource",
+      "id": "ja:初等科國語 六/漢字の音と訓",
+      "title": "初等科國語 六/漢字の音と訓",
+      "authors": [],
+      "year": "",
+      "url": "https://ja.wikisource.org/wiki/%E5%88%9D%E7%AD%89%E7%A7%91%E5%9C%8B%E8%AA%9E_%E5%85%AD/%E6%BC%A2%E5%AD%97%E3%81%AE%E9%9F%B3%E3%81%A8%E8%A8%93",
+      "license": "public-domain / CC-BY-SA-4.0 (Wikisource)",
+      "register_tag": "近代书面语",
+      "snippet": "漢字 とかなで書き表されます。 かなは、だいたいきまつた音で讀みますが、 漢字 にはいろいろな讀み方があります。例へば、「國民學校」の「國」「民」といふ 漢字 は、「こく」「みん」と讀むほかに、「くに」「たみ」とも讀みます。「こく」「みん」といふ讀み方は、 漢字 本來の發音で、これを 漢字"
+    },
+    {
+      "source": "ja_wikisource",
+      "id": "ja:法令における漢字使用等について (平成22年11月30日内閣法制局長官決定)",
+      "title": "法令における漢字使用等について (平成22年11月30日内閣法制局長官決定)",
+      "authors": [],
+      "year": "",
+      "url": "https://ja.wikisource.org/wiki/%E6%B3%95%E4%BB%A4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E6%BC%A2%E5%AD%97%E4%BD%BF%E7%94%A8%E7%AD%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6_%28%E5%B9%B3%E6%88%9022%E5%B9%B411%E6%9C%8830%E6%97%A5%E5%86%85%E9%96%A3%E6%B3%95%E5%88%B6%E5%B1%80%E9%95%B7%E5%AE%98%E6%B1%BA%E5%AE%9A%29",
+      "license": "public-domain / CC-BY-SA-4.0 (Wikisource)",
+      "register_tag": "近代书面语",
+      "snippet": "法令における 漢字 使用等について (平成22年11月30日内閣法制局長官決定) 2010年 平成22年11月30日付け内閣告示第2号をもって「常用 漢字 表」が告示され，同日付け内閣訓令第1号「公用文における 漢字 使用等について」が定められたことに伴い，法令における 漢字 使用等について，次のように定める。 平成…"
+    }
+  ],
+  "aozora_public_domain_samples": [
+    {
+      "source": "aozora",
+      "id": "aozora:002472",
+      "title": "夏目漱石先生の追憶",
+      "authors": [
+        "寺田寅彦"
+      ],
+      "year": "2003",
+      "url": "https://www.aozora.gr.jp/cards/000042/card2472.html",
+      "license": "日本公版（作品著作権フラグ=なし）",
+      "register_tag": "近代书面语",
+      "usage_warning": "仅限历史/文学语境演变参考，严禁混入现代留学生口语例句",
+      "ndc": "NDC 914",
+      "kana_type": "新字新仮名"
+    },
+    {
+      "source": "aozora",
+      "id": "aozora:002314",
+      "title": "イズムの功過",
+      "authors": [
+        "夏目漱石"
+      ],
+      "year": "1999",
+      "url": "https://www.aozora.gr.jp/cards/000148/card2314.html",
+      "license": "日本公版（作品著作権フラグ=なし）",
+      "register_tag": "近代书面语",
+      "usage_warning": "仅限历史/文学语境演变参考，严禁混入现代留学生口语例句",
+      "ndc": "NDC 914",
+      "kana_type": "新字新仮名"
+    },
+    {
+      "source": "aozora",
+      "id": "aozora:001086",
+      "title": "一夜",
+      "authors": [
+        "夏目漱石"
+      ],
+      "year": "2000",
+      "url": "https://www.aozora.gr.jp/cards/000148/card1086.html",
+      "license": "日本公版（作品著作権フラグ=なし）",
+      "register_tag": "近代书面语",
+      "usage_warning": "仅限历史/文学语境演变参考，严禁混入现代留学生口语例句",
+      "ndc": "NDC 913",
+      "kana_type": "新字新仮名"
+    }
+  ]
+}

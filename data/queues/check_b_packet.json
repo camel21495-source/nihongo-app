@@ -1,0 +1,230 @@
+[
+  {
+    "id": "w_000001",
+    "item_type": "vocab",
+    "jlpt_level": "N5",
+    "example_ja": "友達と会うために、公園で待ち合わせた。",
+    "target": "会う（あう）"
+  },
+  {
+    "id": "w_000002",
+    "item_type": "vocab",
+    "jlpt_level": "N5",
+    "example_ja": "青い空が広がっている。",
+    "target": "青（あお）"
+  },
+  {
+    "id": "w_000003",
+    "item_type": "vocab",
+    "jlpt_level": "N5",
+    "example_ja": "青い空は夏の印象を深める。",
+    "target": "青い（あおい）"
+  },
+  {
+    "id": "w_000004",
+    "item_type": "vocab",
+    "jlpt_level": "N5",
+    "example_ja": "赤い花が咲いています。",
+    "target": "赤（あか）"
+  },
+  {
+    "id": "w_000005",
+    "item_type": "vocab",
+    "jlpt_level": "N5",
+    "example_ja": "赤い服を着ている彼女は目立つ。",
+    "target": "赤い（あかい）"
+  },
+  {
+    "id": "w_000006",
+    "item_type": "vocab",
+    "jlpt_level": "N5",
+    "example_ja": "明るい部屋が好きです。",
+    "target": "明るい（あかるい）"
+  },
+  {
+    "id": "w_000007",
+    "item_type": "vocab",
+    "jlpt_level": "N5",
+    "example_ja": "秋の風が心地よい。",
+    "target": "秋（あき）"
+  },
+  {
+    "id": "w_000008",
+    "item_type": "vocab",
+    "jlpt_level": "N5",
+    "example_ja": "窓を開きます。",
+    "target": "開く（あく）"
+  },
+  {
+    "id": "w_000009",
+    "item_type": "vocab",
+    "jlpt_level": "N5",
+    "example_ja": "ドアを開ける。",
+    "target": "開ける（あける）"
+  },
+  {
+    "id": "w_000010",
+    "item_type": "vocab",
+    "jlpt_level": "N5",
+    "example_ja": "手を上げてください。",
+    "target": "上げる（あげる）"
+  },
+  {
+    "id": "g_0001",
+    "item_type": "grammar",
+    "jlpt_level": "N5",
+    "example_ja": "夏は、地下鉄のほうがバスより涼しいです。",
+    "target": "A のほうが B より + adjective",
+    "quiz_ja": {
+      "question": "「昨日より今日のほうが暖かい」において、「より」が示している役割はどれか。",
+      "options": [
+        "比較して選んだ結果の対象",
+        "比較の基準となる対象",
+        "行動が向かう目的地",
+        "原因や理由の根拠"
+      ],
+      "answer_index": 1
+    }
+  },
+  {
+    "id": "g_0002",
+    "item_type": "grammar",
+    "jlpt_level": "N5",
+    "example_ja": "会議の前に、資料を二枚だけコピーしてください。",
+    "target": "Noun (or number + counter) + だけ",
+    "quiz_ja": {
+      "question": "次の文の（　）に入る最も自然な表現はどれか。「野菜（　）食べて、魚は食べませんでした。」",
+      "options": [
+        "しか",
+        "ほど",
+        "だけ",
+        "より"
+      ],
+      "answer_index": 2
+    }
+  },
+  {
+    "id": "g_0078",
+    "item_type": "grammar",
+    "jlpt_level": "N4",
+    "example_ja": "駅から少し遠いけれども、この部屋は日当たりがいいです。",
+    "target": "Clause + が / けど / けれども",
+    "quiz_ja": {
+      "question": "公式なお知らせの文で使う逆接表現として最も適切なものはどれか。「明日は雨（　）、運動会は予定どおり行います。」",
+      "options": [
+        "ですが",
+        "けどさ",
+        "なのに",
+        "だから"
+      ],
+      "answer_index": 0
+    }
+  },
+  {
+    "id": "g_0168",
+    "item_type": "grammar",
+    "jlpt_level": "N3",
+    "example_ja": "失敗した経験こそ、次の成功につながります。",
+    "target": "Noun + こそ",
+    "quiz_ja": {
+      "question": "相手の「ありがとうございました」に対して、同じ気持ちを返して強める自然な返答はどれか。",
+      "options": [
+        "こちらだけ",
+        "こちらほど",
+        "こちらさえ",
+        "こちらこそ"
+      ],
+      "answer_index": 3
+    }
+  },
+  {
+    "id": "g_0323",
+    "item_type": "grammar",
+    "jlpt_level": "N2",
+    "example_ja": "価格はともかくとして、このパソコンは軽くて持ち運びやすいです。",
+    "target": "Noun + はともかく(として)",
+    "quiz_ja": {
+      "question": "「予算（　）、まずは安全に工事を進めることが最優先です。」に入る最も適切な表現はどれか。",
+      "options": [
+        "のおかげで",
+        "はともかく",
+        "ばかりに",
+        "によって"
+      ],
+      "answer_index": 1
+    }
+  },
+  {
+    "id": "g_0464",
+    "item_type": "grammar",
+    "jlpt_level": "N1",
+    "example_ja": "この繊細な味わいは、長年修業した職人ならではのものです。",
+    "target": "Noun + ならでは(の)",
+    "quiz_ja": {
+      "question": "「ならでは」の用法として、最も自然で適切な文はどれか。",
+      "options": [
+        "寝不足ならではのミスをしてしまった。",
+        "雨ならでは、今日は家で過ごすことにした。",
+        "地元ならではの食材を使った料理が人気だ。",
+        "安いならではの、すぐ壊れてしまうのは仕方ない。"
+      ],
+      "answer_index": 2
+    }
+  },
+  {
+    "id": "w_002948",
+    "item_type": "vocab",
+    "jlpt_level": "N2",
+    "example_ja": "計画の予算について曖昧な返事をしたので、会議が長引いてしまった。",
+    "target": "曖昧（あいまい）"
+  },
+  {
+    "id": "w_002949",
+    "item_type": "vocab",
+    "jlpt_level": "N2",
+    "example_ja": "停電でエアコンが止まったので、うちわで顔を扇いで暑さをしのいだ。",
+    "target": "扇ぐ（あおぐ）"
+  },
+  {
+    "id": "w_002950",
+    "item_type": "vocab",
+    "jlpt_level": "N2",
+    "example_ja": "徹夜明けで青白い顔をした同僚に、温かいお茶を差し出した。",
+    "target": "青白い（あおじろい）"
+  },
+  {
+    "id": "w_004685",
+    "item_type": "vocab",
+    "jlpt_level": "N1",
+    "example_ja": "嗚呼、もう少し早く連絡していれば、こんな行き違いは防げたのに。",
+    "target": "嗚呼（ああ）"
+  },
+  {
+    "id": "w_004689",
+    "item_type": "vocab",
+    "jlpt_level": "N1",
+    "example_ja": "彼とは学生時代からの長い間柄なので、困ったときはすぐ相談できる。",
+    "target": "間柄（あいだがら）"
+  },
+  {
+    "id": "w_004691",
+    "item_type": "vocab",
+    "jlpt_level": "N1",
+    "example_ja": "近道もあったが、景色を楽しみたかったので敢えて海沿いの道を選んだ。",
+    "target": "敢えて（あえて）"
+  },
+  {
+    "id": "w_000011",
+    "item_type": "vocab",
+    "jlpt_level": "N5",
+    "example_ja": "涼しい朝に公園を散歩すると、一日が気持ちよく始まる。",
+    "target": "朝（あさ）"
+  },
+  {
+    "id": "w_000012",
+    "item_type": "vocab",
+    "jlpt_level": "N5",
+    "example_ja": "時間がなかったので、今日の朝ごはんはパンと牛乳だけにした。",
+    "target": "朝ごはん（あさごはん）"
+  }
+]

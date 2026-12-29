@@ -1,0 +1,262 @@
+name: Build & Release nihongo-app (Windows & Android)
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      android_build_type:
+        description: "Android 构建类型（正式 Tag 一律强制 release 签名）"
+        required: false
+        default: "debug"
+        type: choice
+        options:
+          - debug
+          - release
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  compliance-gate:
+    name: Compliance & Audit Gate
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库代码
+        uses: actions/checkout@v7.0.1
+
+      - name: 核验脱敏凭证、分包 SHA256 与违禁文件
+        env:
+          PYTHONUTF8: "1"
+        run: |
+          python3 scripts/ci_gate_check.py
+          python3 scripts/sync_www.py
+
+  build-windows:
+    name: Build Windows (Installer .exe & Portable .zip)
+    needs: [compliance-gate]
+    runs-on: windows-latest
+    steps:
+      - name: 检出仓库代码
+        uses: actions/checkout@v7.0.1
+
+      - name: 安装 Node.js 24
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+
+      - name: 安装 Rust Stable 工具链
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: 缓存 Rust 编译产物
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: "./src-tauri -> target"
+
+      - name: 白名单同步精简运行时目录 www/
+        shell: pwsh
+        env:
+          PYTHONUTF8: "1"
+        run: python scripts/sync_www.py
+
+      - name: 安装 Tauri CLI 依赖
+        run: npm install
+
+      - name: 从原创图标生成多端图标
+        run: npx tauri icon assets/app-icon.png
+
+      - name: 构建 Windows 安装版 (.exe)
+        run: npx tauri build --bundles nsis
+
+      - name: 组装 Windows 免安装便携版 (.zip，含 .portable 隔离标记)
+        shell: pwsh
+        env:
+          PYTHONUTF8: "1"
+        run: |
+          $stage = "dist-windows/NihongoApp-Portable"
+          New-Item -ItemType Directory -Force -Path $stage | Out-Null
+          $exe = if (Test-Path "src-tauri/target/release/nihongo-app.exe") {
+            Get-Item "src-tauri/target/release/nihongo-app.exe"
+          } else {
+            Get-ChildItem "src-tauri/target/release/*.exe" | Where-Object { $_.Name -notmatch 'build|test' } | Select-Object -First 1
+          }
+          if (-not $exe) { throw "未找到构建出的 Release .exe" }
+          Copy-Item $exe.FullName "$stage/NihongoApp.exe"
+          Set-Content -Path "$stage/.portable" -Value "portable=true" -Encoding UTF8
+          @"
+          nihongo-app 免安装便携版说明
+          ================================
+          1. 本目录含 .portable 标记文件，所有学习进度 SQLite、热更新词库、用户导入外部词典与 WebView2 用户数据全部保存在同级 .\data\ 目录中，不读写系统 %AppData%。
+          2. 移动或拷走整个文件夹即可随身携带学习进度，且与 Windows 安装版互不串档。
+          3. 若旧版 Windows 提示缺少 WebView2 运行时，请从微软官网安装「Microsoft Edge WebView2 Runtime」。
+          4. 未签名程序首次运行如触发 SmartScreen，请核对 SHA256SUMS.txt 后点击「更多信息 -> 仍要运行」。
+          "@ | Set-Content -Path "$stage/README-portable.txt" -Encoding UTF8
+          $zipPath = "dist-windows/NihongoApp-${env:GITHUB_REF_NAME}-windows-portable.zip"
+          Compress-Archive -Path "$stage/*" -DestinationPath $zipPath -Force
+          python scripts/ci_gate_check.py --check-artifact $zipPath
+
+      - name: 上传 Windows 安装版产物
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: windows-installer
+          path: src-tauri/target/release/bundle/nsis/*setup*.exe
+          if-no-files-found: error
+
+      - name: 上传 Windows 便携版产物
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: windows-portable
+          path: dist-windows/*.zip
+          if-no-files-found: error
+
+  build-android:
+    name: Build Android (.apk)
+    needs: [compliance-gate]
+    runs-on: ubuntu-latest
+    env:
+      ANDROID_COMPILE_SDK: "36"
+      ANDROID_BUILD_TOOLS: "35.0.0"
+      ANDROID_NDK_VERSION: "27.2.12479018"
+    steps:
+      - name: 检出仓库代码
+        uses: actions/checkout@v7.0.1
+
+      - name: 安装 Node.js 24
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+
+      - name: 安装 Java 17 (Temurin)
+        uses: actions/setup-java@v6.3.0
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: 配置预装 Android SDK 与 NDK
+        run: |
+          SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          SDKMANAGER="$(find "$SDK_ROOT/cmdline-tools" -type f -name sdkmanager 2>/dev/null | sort | tail -n 1)"
+          if [ -z "$SDKMANAGER" ]; then echo "未找到 sdkmanager"; exit 1; fi
+          yes | "$SDKMANAGER" --sdk_root="$SDK_ROOT" --licenses > /dev/null || true
+          "$SDKMANAGER" --sdk_root="$SDK_ROOT" "platform-tools" "platforms;android-35" "platforms;android-36" "build-tools;${ANDROID_BUILD_TOOLS}" "ndk;${ANDROID_NDK_VERSION}"
+          echo "ANDROID_HOME=${SDK_ROOT}" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=${SDK_ROOT}" >> "$GITHUB_ENV"
+          echo "NDK_HOME=${SDK_ROOT}/ndk/${ANDROID_NDK_VERSION}" >> "$GITHUB_ENV"
+          echo "ANDROID_NDK_HOME=${SDK_ROOT}/ndk/${ANDROID_NDK_VERSION}" >> "$GITHUB_ENV"
+
+      - name: 安装 Rust Stable 与 Android 目标
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android,armv7-linux-androideabi,i686-linux-android,x86_64-linux-android
+
+      - name: 缓存 Rust 编译产物
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: "./src-tauri -> target"
+
+      - name: 同步精简运行时目录 www/
+        env:
+          PYTHONUTF8: "1"
+        run: python3 scripts/sync_www.py
+
+      - name: 安装 Tauri CLI 依赖并初始化 Android 工程
+        run: |
+          npm install
+          npx tauri icon assets/app-icon.png
+          npx tauri android init --ci
+          npx tauri icon assets/app-icon.png
+
+      - name: 构建 Android APK（正式 Tag 强制 zipalign + apksigner 固定 Keystore 签名）
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          IS_TAG: ${{ startsWith(github.ref, 'refs/tags/') }}
+          REQ_TYPE: ${{ github.event.inputs.android_build_type || 'release' }}
+        run: |
+          set -euo pipefail
+          trap 'rm -f "$RUNNER_TEMP/release.jks" "$RUNNER_TEMP/aligned.apk"' EXIT
+          mkdir -p dist-android
+          TAG_LABEL="${GITHUB_REF_NAME:-dev}"
+          if [ "$IS_TAG" = "true" ] || [ "$REQ_TYPE" = "release" ]; then
+            if [ -z "$ANDROID_KEYSTORE_BASE64" ] || [ -z "$ANDROID_KEYSTORE_PASSWORD" ] || [ -z "$ANDROID_KEY_ALIAS" ] || [ -z "$ANDROID_KEY_PASSWORD" ]; then
+              echo "错误：正式 Release APK 必须配置固定 Android Keystore Secrets（ANDROID_KEYSTORE_BASE64/PASSWORD、ANDROID_KEY_ALIAS、ANDROID_KEY_PASSWORD），禁止用随机 debug.apk 替代正式包！"
+              exit 1
+            fi
+            KEYSTORE_FILE="$RUNNER_TEMP/release.jks"
+            echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE_FILE"
+            npx tauri android build --apk --target aarch64 --ci
+            RAW_APK="$(find src-tauri/gen/android/app/build/outputs/apk -type f -name '*release*.apk' | head -n 1)"
+            if [ -z "$RAW_APK" ]; then echo "未找到 release APK"; exit 1; fi
+            OUT_APK="dist-android/NihongoApp-${TAG_LABEL}-arm64-release.apk"
+            BUILD_TOOLS_DIR="$ANDROID_HOME/build-tools/${ANDROID_BUILD_TOOLS}"
+            "$BUILD_TOOLS_DIR/zipalign" -f -p 4 "$RAW_APK" "$RUNNER_TEMP/aligned.apk"
+            "$BUILD_TOOLS_DIR/apksigner" sign \
+              --ks "$KEYSTORE_FILE" \
+              --ks-key-alias "$ANDROID_KEY_ALIAS" \
+              --ks-pass "env:ANDROID_KEYSTORE_PASSWORD" \
+              --key-pass "env:ANDROID_KEY_PASSWORD" \
+              --out "$OUT_APK" \
+              "$RUNNER_TEMP/aligned.apk"
+            "$BUILD_TOOLS_DIR/apksigner" verify --verbose --print-certs "$OUT_APK"
+          else
+            npx tauri android build --apk --debug --target aarch64 --ci
+            APK_PATH="$(find src-tauri/gen/android/app/build/outputs/apk -type f -name '*debug*.apk' | head -n 1)"
+            if [ -z "$APK_PATH" ]; then echo "未找到 debug APK"; exit 1; fi
+            OUT_APK="dist-android/NihongoApp-${TAG_LABEL}-arm64-debug.apk"
+            cp "$APK_PATH" "$OUT_APK"
+          fi
+          python3 scripts/ci_gate_check.py --check-artifact "$OUT_APK"
+
+      - name: 上传 Android APK 产物
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: android-apk
+          path: dist-android/*.apk
+          if-no-files-found: error
+
+  publish-release:
+    name: Publish GitHub Release
+    needs: [build-windows, build-android]
+    runs-on: ubuntu-latest
+    if: startsWith(github.ref, 'refs/tags/v')
+    permissions:
+      contents: write
+    steps:
+      - name: 下载三包产物并生成 SHA256SUMS.txt
+        uses: actions/download-artifact@v8.0.2
+        with:
+          path: release-assets
+          merge-multiple: true
+
+      - name: 生成校验和
+        run: |
+          cd release-assets
+          sha256sum * > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - name: 发布至 GitHub Release
+        uses: softprops/action-gh-release@v3.1.1
+        with:
+          files: release-assets/*
+          body: |
+            ## nihongo-app (${{ github.ref_name }})
+
+            ### 三包说明
+            - **Windows 安装版（`.exe`）**：标准 NSIS 安装向导。未签名首次运行若触发 SmartScreen，请核对 `SHA256SUMS.txt` 后点击「更多信息 → 仍要运行」。
+            - **Windows 免安装便携版（`.zip`）**：内含 `.portable` 标记，所有进度 SQLite、词库与 WebView2 数据保存在同级 `./data/`，不读写 `%AppData%`。
+            - **Android 安装包（`.apk`）**：固定 Release Keystore 签名构建，支持覆盖升级保留进度。
+
+            ### 四类授权与语音署名
+            - 程序代码：`AGPL-3.0-only`（对应本 Tag 源码）
+            - 原创讲解 / 例句 / 题库：`CC BY-NC-SA 4.0`
+            - 第三方开源底库：保留各自原协议与署名（见 `docs/SOURCES.md`）
+            - 外部词典：仅支持用户本地导入 Yomitan `.zip`，零托管
+            - 语音署名：`VOICEVOX:四国めたん`（1.0x 主音色）、`VOICEVOX:九州そら`（0.75x 慢速音色）
+            - 字体说明：仅调用开源 / 系统原生字体栈，零专有字体文件打包。

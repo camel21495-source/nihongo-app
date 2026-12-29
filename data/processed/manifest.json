@@ -1,0 +1,66 @@
+{
+  "manifest_version": 1,
+  "schema_version": 1,
+  "updated_at": "2026-12-29T08:34:09.880031+00:00",
+  "packs": [
+    {
+      "name": "n5_n3",
+      "file": "n5_n3.json",
+      "version": "1.0.0",
+      "item_count": 12,
+      "size_bytes": 13820,
+      "sha256": "daf7cc3382ea8b58cd7a2a489cc3d95f774d88733576673c6d44108ff5555f29",
+      "min_schema_version": 1
+    },
+    {
+      "name": "n2",
+      "file": "n2.json",
+      "version": "1.0.0",
+      "item_count": 3,
+      "size_bytes": 5138,
+      "sha256": "9e7a261194eaca7dea5883e2f687183019f956658a9a3e6307dce24d6b90bea8",
+      "min_schema_version": 1
+    },
+    {
+      "name": "n1",
+      "file": "n1.json",
+      "version": "1.0.0",
+      "item_count": 3,
+      "size_bytes": 4859,
+      "sha256": "3474ac14abd4b0ba54c28de292a613a8aeed1871de8564044e820e69e988b7ce",
+      "min_schema_version": 1
+    },
+    {
+      "name": "grammar",
+      "file": "grammar.json",
+      "version": "1.0.0",
+      "item_count": 6,
+      "size_bytes": 19066,
+      "sha256": "eb9b80d114eda2ea7c3de3705e3889efbede0ee1f720d1c6a01ad93d191b9832",
+      "min_schema_version": 1
+    },
+    {
+      "name": "kanji_strata",
+      "file": "kanji_strata.json",
+      "version": "1.0.0",
+      "item_count": 6,
+      "size_bytes": 10226,
+      "sha256": "f5b97b42b40e467f29b2ba9b44f82c6ab2f320576464348f48dd7f16babe5b1d",
+      "min_schema_version": 1
+    },
+    {
+      "name": "verb_schemas",
+      "file": "verb_schemas.json",
+      "version": "1.0.0",
+      "item_count": 6,
+      "size_bytes": 9941,
+      "sha256": "2d9566179c53547324416ed9dc020ad541f18354ac264b5065511f93413ca8e7",
+      "min_schema_version": 1
+    }
+  ],
+  "pipeline_stats": {
+    "verified_total": 36,
+    "dispute_remaining": 0,
+    "quarantined": 0
+  }
+}

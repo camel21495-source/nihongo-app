@@ -1,0 +1,568 @@
+{
+  "pack_name": "n5_n3",
+  "pack_version": "1.0.0",
+  "schema_version": 1,
+  "updated_at": "2026-12-29T08:34:09.880031+00:00",
+  "license_notice": "原创讲解/例句/题库 CC BY-NC-SA 4.0；第三方开源底库保留原协议（见 docs/SOURCES.md）；绝不包含商业版权词典。",
+  "items": [
+    {
+      "id": "w_000001",
+      "source_fact_id": "w_000001",
+      "headword": "会う",
+      "reading": "あう",
+      "furigana": [
+        {
+          "ruby": "会",
+          "rt": "あ"
+        },
+        {
+          "ruby": "う"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v5u",
+        "vi"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "遇见；会面",
+      "examples": [
+        {
+          "ja": "週末、カフェで高校の友達に会う予定です。",
+          "zh": "周末我打算在咖啡馆见高中朋友。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "会",
+          "kvg_id": "kvg:kanji_04f1a",
+          "stroke_count": 6
+        },
+        {
+          "kanji": "う",
+          "kvg_id": "kvg:kanji_03046",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000002",
+      "source_fact_id": "w_000002",
+      "headword": "青",
+      "reading": "あお",
+      "furigana": [
+        {
+          "ruby": "青",
+          "rt": "あお"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adj-no",
+        "pref"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "蓝色",
+      "examples": [
+        {
+          "ja": "私は服を選ぶとき、黒より青が好きです。",
+          "zh": "我挑衣服的时候，比起黑色更喜欢蓝色。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "青",
+          "kvg_id": "kvg:kanji_09752",
+          "stroke_count": 8
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000003",
+      "source_fact_id": "w_000003",
+      "headword": "青い",
+      "reading": "あおい",
+      "furigana": [
+        {
+          "ruby": "青",
+          "rt": "あお"
+        },
+        {
+          "ruby": "い"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "蓝色的",
+      "examples": [
+        {
+          "ja": "晴れた日には、窓から青い海が見えます。",
+          "zh": "晴朗的日子里，从窗户可以看到蓝色的海。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "青",
+          "kvg_id": "kvg:kanji_09752",
+          "stroke_count": 8
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000004",
+      "source_fact_id": "w_000004",
+      "headword": "赤",
+      "reading": "あか",
+      "furigana": [
+        {
+          "ruby": "赤",
+          "rt": "あか"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adj-no"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "红色",
+      "examples": [
+        {
+          "ja": "大事なところには、ノートに赤で線を引きます。",
+          "zh": "重要的地方，我会在笔记本上用红色划线。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "赤",
+          "kvg_id": "kvg:kanji_08d64",
+          "stroke_count": 7
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000005",
+      "source_fact_id": "w_000005",
+      "headword": "赤い",
+      "reading": "あかい",
+      "furigana": [
+        {
+          "ruby": "赤",
+          "rt": "あか"
+        },
+        {
+          "ruby": "い"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "红色的",
+      "examples": [
+        {
+          "ja": "赤い服を着ている彼女は目立つ。",
+          "zh": "穿着红色衣服的她很显眼。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "赤",
+          "kvg_id": "kvg:kanji_08d64",
+          "stroke_count": 7
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000006",
+      "source_fact_id": "w_000006",
+      "headword": "明るい",
+      "reading": "あかるい",
+      "furigana": [
+        {
+          "ruby": "明",
+          "rt": "あか"
+        },
+        {
+          "ruby": "るい"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "0,3",
+      "word_layer": "wago",
+      "meaning_zh": "明亮的；明亮",
+      "examples": [
+        {
+          "ja": "明るい部屋が好きです。",
+          "zh": "我喜欢明亮的房间。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "明",
+          "kvg_id": "kvg:kanji_0660e",
+          "stroke_count": 8
+        },
+        {
+          "kanji": "る",
+          "kvg_id": "kvg:kanji_0308b",
+          "stroke_count": 1
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000007",
+      "source_fact_id": "w_000007",
+      "headword": "秋",
+      "reading": "あき",
+      "furigana": [
+        {
+          "ruby": "秋",
+          "rt": "あき"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adv"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "秋天",
+      "examples": [
+        {
+          "ja": "秋の風が心地よい。",
+          "zh": "秋天的风很舒服。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "秋",
+          "kvg_id": "kvg:kanji_079cb",
+          "stroke_count": 9
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000008",
+      "source_fact_id": "w_000008",
+      "headword": "開く",
+      "reading": "あく",
+      "furigana": [
+        {
+          "ruby": "開",
+          "rt": "あ"
+        },
+        {
+          "ruby": "く"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v5k",
+        "vi",
+        "vt"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "（门窗、店铺等）开，开启；开始营业（现代多作自动词）",
+      "examples": [
+        {
+          "ja": "急に強い風が吹いて、部屋の窓が開きました。",
+          "zh": "突然刮起大风，房间的窗户开了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "開",
+          "kvg_id": "kvg:kanji_0958b",
+          "stroke_count": 12
+        },
+        {
+          "kanji": "く",
+          "kvg_id": "kvg:kanji_0304f",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000009",
+      "source_fact_id": "w_000009",
+      "headword": "開ける",
+      "reading": "あける",
+      "furigana": [
+        {
+          "ruby": "開",
+          "rt": "あ"
+        },
+        {
+          "ruby": "ける"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v1",
+        "vt",
+        "vi"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "打开",
+      "examples": [
+        {
+          "ja": "ドアを開ける。",
+          "zh": "打开门。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "開",
+          "kvg_id": "kvg:kanji_0958b",
+          "stroke_count": 12
+        },
+        {
+          "kanji": "け",
+          "kvg_id": "kvg:kanji_03051",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "る",
+          "kvg_id": "kvg:kanji_0308b",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000010",
+      "source_fact_id": "w_000010",
+      "headword": "上げる",
+      "reading": "あげる",
+      "furigana": [
+        {
+          "ruby": "上",
+          "rt": "あ"
+        },
+        {
+          "ruby": "げる"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v1",
+        "vt",
+        "vi",
+        "aux-v",
+        "suf"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "举起；提升",
+      "examples": [
+        {
+          "ja": "手を上げてください。",
+          "zh": "请举手。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "上",
+          "kvg_id": "kvg:kanji_04e0a",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "げ",
+          "kvg_id": "kvg:kanji_03052",
+          "stroke_count": 5
+        },
+        {
+          "kanji": "る",
+          "kvg_id": "kvg:kanji_0308b",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000011",
+      "source_fact_id": "w_000011",
+      "headword": "朝",
+      "reading": "あさ",
+      "furigana": [
+        {
+          "ruby": "朝",
+          "rt": "あさ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adv"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "早晨，早上（天亮到上午这段时间）。（也可作时间副词用，表示“在早上”；常见搭配：朝起きる／朝早く／朝の通勤／明日の朝。）",
+      "examples": [
+        {
+          "ja": "涼しい朝に公園を散歩すると、一日が気持ちよく始まる。",
+          "zh": "在凉爽的早晨去公园散步的话，一整天都会心情舒畅地开始。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "朝",
+          "kvg_id": "kvg:kanji_0671d",
+          "stroke_count": 12
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "据 Wiktionary（Kaikki）记录，该词源自上古日语（溯至原始日语 *asa），早在 759 年成书的《万叶集》中即有文献用例。",
+      "anchor_ref": "kaikki:ja:朝|https://en.wiktionary.org/wiki/%E6%9C%9D#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000012",
+      "source_fact_id": "w_000012",
+      "headword": "朝ごはん",
+      "reading": "あさごはん",
+      "furigana": [
+        {
+          "ruby": "朝",
+          "rt": "あさ"
+        },
+        {
+          "ruby": "ごはん"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "3",
+      "word_layer": "wago",
+      "meaning_zh": "早饭，早餐。（比汉语词「朝食」更贴近日常生活口语；常见搭配：朝ごはんを食べる／朝ごはんを作る／朝ごはんを抜く。）",
+      "examples": [
+        {
+          "ja": "時間がなかったので、今日の朝ごはんはパンと牛乳だけにした。",
+          "zh": "因为没时间，今天的早饭就只吃了面包、喝了牛奶。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "朝",
+          "kvg_id": "kvg:kanji_0671d",
+          "stroke_count": 12
+        },
+        {
+          "kanji": "ご",
+          "kvg_id": "kvg:kanji_03054",
+          "stroke_count": 4
+        },
+        {
+          "kanji": "は",
+          "kvg_id": "kvg:kanji_0306f",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "ん",
+          "kvg_id": "kvg:kanji_03093",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "compound_analysis",
+      "etymology_note": "复合词：由「朝（早晨）」与「ごはん（饭／餐食）」组合而成，表示早饭。",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    }
+  ]
+}

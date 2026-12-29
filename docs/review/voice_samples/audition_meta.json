@@ -1,0 +1,833 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-29T08:41:59.659977+00:00",
+  "voicevox_engine_version": "0.26.2",
+  "mp3_profile": "mono 24kHz 48kbps libmp3lame",
+  "total_syllabus_items_ref": 8350,
+  "voices": [
+    {
+      "id": "vv_metan",
+      "name": "四国めたん（ノーマル）",
+      "speaker_id": 2,
+      "gender": "女声",
+      "style": "清晰沉稳、播音感较强",
+      "engine": "VOICEVOX 离线预生成 MP3（24kHz / 48kbps mono）",
+      "platforms": "Windows + Android 双端完全一致（离线免装语音包）",
+      "license": "可商用/非商用公开再分发（须署名）",
+      "credit": "VOICEVOX:四国めたん",
+      "terms_url": "https://zunko.jp/con_ongen_kiyaku.html",
+      "license_short": "可分发（须署名）",
+      "avg_kb_075": 27.7,
+      "avg_kb_100": 20.9,
+      "est_mb_1000": 20.4,
+      "est_mb_full_single": 170.7,
+      "est_mb_full_dual": 396.3
+    },
+    {
+      "id": "vv_sora",
+      "name": "九州そら（ノーマル）",
+      "speaker_id": 16,
+      "gender": "女声",
+      "style": "温柔知性、语调舒缓耐听",
+      "engine": "VOICEVOX 离线预生成 MP3（24kHz / 48kbps mono）",
+      "platforms": "Windows + Android 双端完全一致（离线免装语音包）",
+      "license": "可商用/非商用公开再分发（须署名）",
+      "credit": "VOICEVOX:九州そら",
+      "terms_url": "https://zunko.jp/con_ongen_kiyaku.html",
+      "license_short": "可分发（须署名）",
+      "avg_kb_075": 41.0,
+      "avg_kb_100": 30.9,
+      "est_mb_1000": 30.1,
+      "est_mb_full_single": 251.7,
+      "est_mb_full_dual": 586.1
+    },
+    {
+      "id": "vv_tsumugi",
+      "name": "春日部つむぎ（ノーマル）",
+      "speaker_id": 8,
+      "gender": "女声",
+      "style": "明亮亲切、日常留学对话感强",
+      "engine": "VOICEVOX 离线预生成 MP3（24kHz / 48kbps mono）",
+      "platforms": "Windows + Android 双端完全一致（离线免装语音包）",
+      "license": "可商用/非商用公开再分发（须署名）",
+      "credit": "VOICEVOX:春日部つむぎ",
+      "terms_url": "https://tsumugi-official.studio.site/rule",
+      "license_short": "可分发（须署名）",
+      "avg_kb_075": 27.8,
+      "avg_kb_100": 21.0,
+      "est_mb_1000": 20.5,
+      "est_mb_full_single": 171.5,
+      "est_mb_full_dual": 398.6
+    },
+    {
+      "id": "vv_kurono",
+      "name": "玄野武宏（ノーマル）",
+      "speaker_id": 11,
+      "gender": "男声",
+      "style": "稳重标准男声、咬字干脆",
+      "engine": "VOICEVOX 离线预生成 MP3（24kHz / 48kbps mono）",
+      "platforms": "Windows + Android 双端完全一致（离线免装语音包）",
+      "license": "可商用/非商用公开再分发（须署名）",
+      "credit": "VOICEVOX:玄野武宏",
+      "terms_url": "https://www.virvoxproject.com/voicevoxの利用規約",
+      "license_short": "可分发（须署名）",
+      "avg_kb_075": 25.7,
+      "avg_kb_100": 19.4,
+      "est_mb_1000": 18.9,
+      "est_mb_full_single": 158.2,
+      "est_mb_full_dual": 367.4
+    },
+    {
+      "id": "system_tts",
+      "name": "双端系统原生 TTS（WebView2 / Android TTS）",
+      "speaker_id": null,
+      "gender": "随系统而定",
+      "style": "Windows 本机含 Microsoft Haruka；Android 取决于手机预装引擎",
+      "engine": "system_tts",
+      "platforms": "零额外体积，但双端音色不统一；部分精简安卓机可能缺日语音色包",
+      "license": "系统自带，零再分发版权风险",
+      "license_short": "零体积 / 免分发",
+      "credit": "系统原生 TTS（无需第三方音色署名）",
+      "terms_url": "",
+      "avg_kb_075": 0,
+      "avg_kb_100": 0,
+      "est_mb_1000": 0,
+      "est_mb_full_single": 0,
+      "est_mb_full_dual": 0
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s01",
+      "category": "高低音/声调对立",
+      "source": "diagnostic",
+      "text": "橋と箸は、発音の高さが違います。",
+      "zh": "桥和筷子的发音高低不同。",
+      "focus": "重点听「橋[2]」与「箸[1]」的高低音区分",
+      "vv_kana": "ハシ'ト/ハ'シワ、ハツオンノ'/タカ'サガ/チガイマ'_ス"
+    },
+    {
+      "id": "s02",
+      "category": "长短音对立",
+      "source": "diagnostic",
+      "text": "おばさんとおばあさんは、音の長さで区別します。",
+      "zh": "阿姨和奶奶通过音的长短来区分。",
+      "focus": "重点听「おばさん」与「おばあさん」的长音拍数",
+      "vv_kana": "オバサント'/オバ'アサンワ、オト'ノ/ナガ'サデ/ク'ベ_ツ/シマ'_ス"
+    },
+    {
+      "id": "s03",
+      "category": "促音",
+      "source": "diagnostic",
+      "text": "郵便局で切手を五枚買いました。",
+      "zh": "在邮局买了五张邮票。",
+      "focus": "重点听「切手（きって）」促音停顿自然度",
+      "vv_kana": "ユウビン'キョクデ/キッテオ'/ゴ'マイ/カイマ'_シタ"
+    },
+    {
+      "id": "s04",
+      "category": "助词特殊连读",
+      "source": "diagnostic",
+      "text": "私は学校へ行って、図書館で本を読みます。",
+      "zh": "我去学校，然后在图书馆看书。",
+      "focus": "重点听「は→わ」「へ→え」「を→お」读音正确性",
+      "vv_kana": "ワタシワ'/ガッコオエ'/イッテ'、トショ'カンデ/ホ'ンオ/ヨミマ'_ス"
+    },
+    {
+      "id": "s05",
+      "category": "敬体 & 同形异读",
+      "source": "verified:w_000008",
+      "text": "急に強い風が吹いて、部屋の窓が開きました。",
+      "zh": "突然刮起大风，房间的窗户开了。",
+      "focus": "重点听「開きました」是否自然读作「あきました」而非「ひらきました」",
+      "vv_kana": "キュウニ'/ツヨ'イ/カゼガ'/フ'イテ、ヘヤ'ノ/マ'ドガ/ヒラキマ'_シタ"
+    },
+    {
+      "id": "s06",
+      "category": "敬体比较句",
+      "source": "verified:g_0001",
+      "text": "夏は、地下鉄のほうがバスより涼しいです。",
+      "zh": "夏天，地铁比公交车更凉快。",
+      "focus": "N5 礼貌体自然度与「涼しいです」收尾语调",
+      "vv_kana": "ナツ'ワ、_チカテツノ'/ホ'オガ/バ'スヨリ/スズシ'イデ_ス"
+    },
+    {
+      "id": "s07",
+      "category": "敬体职场句",
+      "source": "verified:g_0323",
+      "text": "価格はともかくとして、このパソコンは軽くて持ち運びやすいです。",
+      "zh": "价格暂且不论，这台电脑又轻又方便携带。",
+      "focus": "N2 长句停顿、外来语「パソコン」与复合形容词清晰度",
+      "vv_kana": "カカクワ'/ト'モカ_クト/_シテ'、コノ'/パソコンワ'/カルク'テ/モ_チハコビヤス'イデ_ス"
+    },
+    {
+      "id": "s08",
+      "category": "口语 ～てしまう",
+      "source": "verified:v_0001",
+      "text": "友達に心配をかけてしまった。",
+      "zh": "让朋友担心了。",
+      "focus": "简体口语节奏与「てしまった」的遗憾语感",
+      "vv_kana": "トモダチニ'/シンパイオ'/カケ'テ/シマ'ッタ"
+    },
+    {
+      "id": "s09",
+      "category": "口语 ～わけだ",
+      "source": "diagnostic",
+      "text": "毎日三時間も練習していたなら、急に上手になるわけだ。",
+      "zh": "要是每天都练三个小时，难怪突然进步这么快。",
+      "focus": "「三時間も」数词连读与句末「わけだ」恍然大悟语气",
+      "vv_kana": "マ'イニ_チ/サンジ'カンモ/レンシュウ'/_シテ'/イタ'ナラ、キュウニ'/ジョオズ'ニ/ナ'ル/ワ'ケダ"
+    },
+    {
+      "id": "s10",
+      "category": "N1 敬体",
+      "source": "verified:g_0464",
+      "text": "この繊細な味わいは、長年修業した職人ならではのものです。",
+      "zh": "这种细腻的风味，是长年修行的手艺人才独有的。",
+      "focus": "高阶书面词汇清晰度与沉稳叙述感",
+      "vv_kana": "コノ'/センサイナ'/アジワイワ'、ナガネン'/シュギョオ'/_シタ'/ショクニンナ'ラデワノ/モノ'デ_ス"
+    }
+  ],
+  "files": [
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s01",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_metan/s01_075.mp3",
+      "size_bytes": 24572,
+      "sha256": "a28ed7fd31014490ede0d4f82a7b11abd4e691d127f14a9329ac9331c8d32d29"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s01",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_metan/s01_100.mp3",
+      "size_bytes": 18668,
+      "sha256": "c9c7e0312bad39466e598ca6ce8f9953738c11ad121d518a81eb01f7146420bb"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s02",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_metan/s02_075.mp3",
+      "size_bytes": 27596,
+      "sha256": "bea7cfd26fcbe8230b8abaca584dfcca345d9fd7252eca10b8d4565ac7d76bdf"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s02",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_metan/s02_100.mp3",
+      "size_bytes": 20972,
+      "sha256": "bfe86d662c00e03827f6df6617697c36500d48aaca6c7083182382a389720e70"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s03",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_metan/s03_075.mp3",
+      "size_bytes": 20252,
+      "sha256": "642e9b44409547ad7fd753d657c24d214303be5b7367d4f5d2def5c7e360a072"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s03",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_metan/s03_100.mp3",
+      "size_bytes": 15356,
+      "sha256": "1b67d4f9b417f0d246a2df6e0993984b0a52876bcec94123c41a1d76df948bec"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s04",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_metan/s04_075.mp3",
+      "size_bytes": 28316,
+      "sha256": "57b6ce146b4e4eac003561d595aad464ad93e3c539a94d2ce640adfb1919382f"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s04",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_metan/s04_100.mp3",
+      "size_bytes": 21260,
+      "sha256": "afe8db518c10cd051e97a7ef73db1dbc553afd051ae33cde0bff478274b24545"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s05",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_metan/s05_075.mp3",
+      "size_bytes": 29036,
+      "sha256": "de01b9da650185a97f8d1d89ae03dcab42ea81712a4183229ed46a706054e233"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s05",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_metan/s05_100.mp3",
+      "size_bytes": 21980,
+      "sha256": "618bc0040317fa429717b93a6810dcfa98a1a64e5dc536e3938f430b81b56d72"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s06",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_metan/s06_075.mp3",
+      "size_bytes": 26012,
+      "sha256": "c5734f20c962e5082572601d254c2c263d34eba77d7c8a5db57003206b0bd6c9"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s06",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_metan/s06_100.mp3",
+      "size_bytes": 19676,
+      "sha256": "8ebece8b89429853d92b83704899d50d1016b0693de2ddc829d4b2d22a0879ef"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s07",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_metan/s07_075.mp3",
+      "size_bytes": 35804,
+      "sha256": "76fc0642c1daca523a5ffa797b93162e73a10ce0e81a5488c1156f1d7135ebf5"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s07",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_metan/s07_100.mp3",
+      "size_bytes": 27020,
+      "sha256": "c36d75cea7783c58328711a4abc03805ba27c46fb08165db45328b41ac2a8738"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s08",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_metan/s08_075.mp3",
+      "size_bytes": 18380,
+      "sha256": "266d7f50740e766f0aad056a34cd38bcec6ea001d86e80812eada4134b94446e"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s08",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_metan/s08_100.mp3",
+      "size_bytes": 14204,
+      "sha256": "9681e3b8504ca283eaf5d46e63979488132b469f91e8ec077c5c2b2358848ca9"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s09",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_metan/s09_075.mp3",
+      "size_bytes": 35084,
+      "sha256": "bd86090a3a997aaf2992229d62aac38eb26b2257b931e848e1b666ae48ccc322"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s09",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_metan/s09_100.mp3",
+      "size_bytes": 26444,
+      "sha256": "b5094ffb59284589a8827255476b22aa86899eadc937114076f69584c436d5c4"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s10",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_metan/s10_075.mp3",
+      "size_bytes": 38252,
+      "sha256": "245f06b4dc01394939da3171767b90ed76a090eee5eb18a8a90910e9dc54ffa3"
+    },
+    {
+      "voice_id": "vv_metan",
+      "sentence_id": "s10",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_metan/s10_100.mp3",
+      "size_bytes": 28748,
+      "sha256": "6828e9de2a2fcbb9cec741431d2a32b124a21110b66e4d8a321a2a2c1507e73e"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s01",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_sora/s01_075.mp3",
+      "size_bytes": 37676,
+      "sha256": "123f97d7a8795c1a349d5ef53674d93091a009357a851048fe2ca16d55eeec3e"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s01",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_sora/s01_100.mp3",
+      "size_bytes": 28316,
+      "sha256": "922e6f1bfb75665a9e6d2554ed5e29d048b2c0ceb23305ed7305ba743c81c81d"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s02",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_sora/s02_075.mp3",
+      "size_bytes": 41132,
+      "sha256": "b3efa1c79fbd5503641cdc07a4e20446a85ccdbafed01a2622dbff7ee3781939"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s02",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_sora/s02_100.mp3",
+      "size_bytes": 31196,
+      "sha256": "2bc0d6a6b5279ea9bc068e15660c1db17e04bb71cd84793577be03d12203db76"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s03",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_sora/s03_075.mp3",
+      "size_bytes": 26732,
+      "sha256": "bbdceacbb4d9ef66ad74a61d1307b839acb51e7708ce55464334a8db94ff2ab2"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s03",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_sora/s03_100.mp3",
+      "size_bytes": 20252,
+      "sha256": "afd4553236048fbc6d26bfcc29ec5790086a74c51ce3abfcd19e187fdb4d826f"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s04",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_sora/s04_075.mp3",
+      "size_bytes": 43148,
+      "sha256": "86c451090deeeba7f9cf51c15d885543af7ea0260574e35165b45ced247c16fe"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s04",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_sora/s04_100.mp3",
+      "size_bytes": 32492,
+      "sha256": "7a9a0101d969669d3ff8f4f5c811f77b1dc2e46f5206d7c5cf1e378caac4a5b6"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s05",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_sora/s05_075.mp3",
+      "size_bytes": 43148,
+      "sha256": "9707c6b00a9630c2c94e7b1b42d1f80523186af9900db70686163382ccfebe8f"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s05",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_sora/s05_100.mp3",
+      "size_bytes": 32492,
+      "sha256": "653af5bddb89f499773a79eefcf6e10cf84808943b7f29a470d5e69091a56201"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s06",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_sora/s06_075.mp3",
+      "size_bytes": 39836,
+      "sha256": "634cd5e55f691af50bc595048a2b1a6b107a2198c696b9677d7fb645d11c8dc2"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s06",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_sora/s06_100.mp3",
+      "size_bytes": 29900,
+      "sha256": "fa3efdede649acfd82a19712bc71590142a965f2d14aae4701a48ddf42b4344a"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s07",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_sora/s07_075.mp3",
+      "size_bytes": 53948,
+      "sha256": "6c877caf77fc8d2f06ad0d723f883b2ee5f235decfee72b334c6bc2e4bb9521d"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s07",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_sora/s07_100.mp3",
+      "size_bytes": 40556,
+      "sha256": "a05ca70e343fc1be074ba5aae940e81f9ec37cf578f0c3393961e1063fabee35"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s08",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_sora/s08_075.mp3",
+      "size_bytes": 25292,
+      "sha256": "9196365f29eb735652638966a830131dc8731e8ba4dce3fdbab036ba42e80d32"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s08",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_sora/s08_100.mp3",
+      "size_bytes": 19100,
+      "sha256": "a1213c15ca53595985a64668623e8ccc8fa3e0ecf660d4d4788bd795187c1475"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s09",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_sora/s09_075.mp3",
+      "size_bytes": 50204,
+      "sha256": "ee03534576f6ffc2963d65718e190abbe3b75f0ec695cef1e8df53b0cafc8003"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s09",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_sora/s09_100.mp3",
+      "size_bytes": 37820,
+      "sha256": "2061ecbf523927ae08dc101005b64c0443ef36d69840332616bc886f6258a709"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s10",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_sora/s10_075.mp3",
+      "size_bytes": 58700,
+      "sha256": "6fa325a537d34c5f603843796c01968fb623ba49f71f4ae40d385c759cf04fb2"
+    },
+    {
+      "voice_id": "vv_sora",
+      "sentence_id": "s10",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_sora/s10_100.mp3",
+      "size_bytes": 44012,
+      "sha256": "218df17ef34a310c325ebeb623f501fe53174ff0fe0c7b540d37dae4f174be0b"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s01",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_tsumugi/s01_075.mp3",
+      "size_bytes": 25292,
+      "sha256": "4b57bb9c8a104a79687dead7be72263b513bfb83e5aa58b2a035825f169e74a2"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s01",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_tsumugi/s01_100.mp3",
+      "size_bytes": 19100,
+      "sha256": "df2eae2c11a47b82e384b900bad81bcdd0ff7e09b55630590ab2837cae52cb22"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s02",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_tsumugi/s02_075.mp3",
+      "size_bytes": 28460,
+      "sha256": "10122225b2fe346bcc54e2d860cace3e63a127c0aeeb210d1cd3ba777aba4595"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s02",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_tsumugi/s02_100.mp3",
+      "size_bytes": 21404,
+      "sha256": "a40c796be8b30107f1543c4c37cd1b54daef473f3f80230d488b725e1ada3889"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s03",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_tsumugi/s03_075.mp3",
+      "size_bytes": 19532,
+      "sha256": "ffcfc8b22862a8e175d406fc16cfd839a521bbddf20cb86d1e593d568b19d12e"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s03",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_tsumugi/s03_100.mp3",
+      "size_bytes": 14924,
+      "sha256": "e3808da2cba699467f2ebbd25817d4a932baeaa0a7b428127b0da487cdd8883e"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s04",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_tsumugi/s04_075.mp3",
+      "size_bytes": 28460,
+      "sha256": "82cf6dd97e62debdf3987767dd889fe20db8c74c4edfdd639839a0ffb1edc56e"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s04",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_tsumugi/s04_100.mp3",
+      "size_bytes": 21260,
+      "sha256": "071a11e57fa367b9f8d7c822d712a53fc575d6d21715a608ee1e62d6bab17b36"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s05",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_tsumugi/s05_075.mp3",
+      "size_bytes": 29180,
+      "sha256": "1facb9a2c26a4ec9c68f2a9b6815b21a72980713cb8ba837d32d97a00922a9a2"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s05",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_tsumugi/s05_100.mp3",
+      "size_bytes": 22268,
+      "sha256": "820622d378d8c0e8b2bb078badfdc78249832dc3c91ee5873cf4feaf5d4cee94"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s06",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_tsumugi/s06_075.mp3",
+      "size_bytes": 27020,
+      "sha256": "55156219cf22cd1f048cc886bf81b658efa3f372a48895a21eeecc2b960c3398"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s06",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_tsumugi/s06_100.mp3",
+      "size_bytes": 20252,
+      "sha256": "6bd56e57e4ff298e46e3e23491f7356f5591c999ca93d361480038603f5c0946"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s07",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_tsumugi/s07_075.mp3",
+      "size_bytes": 36524,
+      "sha256": "75022330ee9267cd576b5bc37ceabf0c9a3c7fdca1a0f9f85d68755d21439970"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s07",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_tsumugi/s07_100.mp3",
+      "size_bytes": 27596,
+      "sha256": "3bf6feb03e7d4f986e9921b96c8057f1fb408a9d2a0c9b35212b55bb95a7d639"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s08",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_tsumugi/s08_075.mp3",
+      "size_bytes": 18380,
+      "sha256": "fc1ad1070e70b35ff9ee703214f26ef14c05102c6e3fdce4e89b7c087667a5a9"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s08",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_tsumugi/s08_100.mp3",
+      "size_bytes": 14060,
+      "sha256": "e69a967ad24e3e10e1c5adb20e02fb9637546e4c28b48341b2527a52a0fced38"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s09",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_tsumugi/s09_075.mp3",
+      "size_bytes": 34508,
+      "sha256": "01c496c54a33ad63748bbf2e92c0cbb74cb53c6090c34d2136ba475ddbf11078"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s09",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_tsumugi/s09_100.mp3",
+      "size_bytes": 26012,
+      "sha256": "8ec06d898b55b844ed82ef3198c72feac15f1159f54e569008426dcd6183b264"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s10",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_tsumugi/s10_075.mp3",
+      "size_bytes": 37820,
+      "sha256": "b30589e92c1831a5564ccee24af4bf5f23e0dc29784651e9695a0b3727b50d4e"
+    },
+    {
+      "voice_id": "vv_tsumugi",
+      "sentence_id": "s10",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_tsumugi/s10_100.mp3",
+      "size_bytes": 28460,
+      "sha256": "16dda2dc1731fdf140c0c34764077ea23f754cfa6e270ad5cf1b05ac422cf809"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s01",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_kurono/s01_075.mp3",
+      "size_bytes": 23420,
+      "sha256": "91ae01c10b3adbb83e8d52ff6433162da54589120fd68e037a6b5a9c25a5e15e"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s01",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_kurono/s01_100.mp3",
+      "size_bytes": 17660,
+      "sha256": "c13e8cbc0f664f9269e5b5478e2b88e819940f36084906aebb0b6d9a855ded01"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s02",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_kurono/s02_075.mp3",
+      "size_bytes": 27020,
+      "sha256": "ed38d2e70dd235fee66bf6b74eb9c8886de7568c898f95a0ba3c8b5936d851bb"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s02",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_kurono/s02_100.mp3",
+      "size_bytes": 20108,
+      "sha256": "37ebac3cc6d2e61ad1991be869448940699edac5e137dd380dd6c7c18223c45f"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s03",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_kurono/s03_075.mp3",
+      "size_bytes": 17948,
+      "sha256": "e40725f32204a161f9c64ebba4ec52fa9354f827eb6970c6c87d47691f10d643"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s03",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_kurono/s03_100.mp3",
+      "size_bytes": 13628,
+      "sha256": "2c3bc01ff1f43f0fc36e7ca32cf21d56a678ccdaf195ed2d8a0e26449b9e2f9e"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s04",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_kurono/s04_075.mp3",
+      "size_bytes": 26444,
+      "sha256": "f13a885e49764ba96edb5fe6c9e1e14441db01906c7bcf9fcb0237b7e0f5fa2e"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s04",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_kurono/s04_100.mp3",
+      "size_bytes": 19964,
+      "sha256": "d8a69938a505f1faa903556418c3d2584ec7f60a255c521fde541e5cd4783404"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s05",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_kurono/s05_075.mp3",
+      "size_bytes": 26876,
+      "sha256": "6ce653ccd0715a4bbea2f9dd0e605c992a5e1da2428d4397a19ef832765593d2"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s05",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_kurono/s05_100.mp3",
+      "size_bytes": 20396,
+      "sha256": "641b7e9b0a2833fc42e27d0926ea370322b8f93546133b988db61039b29a763b"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s06",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_kurono/s06_075.mp3",
+      "size_bytes": 24284,
+      "sha256": "218597768fbfed70d0fee6eb5511ae4f620db1b5058169dc2ee160d9ee0ef31e"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s06",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_kurono/s06_100.mp3",
+      "size_bytes": 18524,
+      "sha256": "89f2f8e71d9b6b0005d0ab6542834c893fd717075258c99b79f22682c6e3dc63"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s07",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_kurono/s07_075.mp3",
+      "size_bytes": 33788,
+      "sha256": "6e3bdd943c0fa7d4e37e094c468ed2d7118f5e1ccf2bc362356551f8a4e561bc"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s07",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_kurono/s07_100.mp3",
+      "size_bytes": 25724,
+      "sha256": "bafc7a590208834b32392a4e8bea2666c5ff4110e78a8c77e2b72d7370d0ec1a"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s08",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_kurono/s08_075.mp3",
+      "size_bytes": 16652,
+      "sha256": "129d13ae4af9acfbc297d673af598c46936252d938cd30201332b88ba6d73388"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s08",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_kurono/s08_100.mp3",
+      "size_bytes": 12764,
+      "sha256": "ccfe1e2985a506ddb719614b8ff7cd5b2348f3664e7c9e9e016ae2b10d446883"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s09",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_kurono/s09_075.mp3",
+      "size_bytes": 32060,
+      "sha256": "d7bd1727c265153ece25ff1763acdd12c1a75969b6c9d40f567c610866e76525"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s09",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_kurono/s09_100.mp3",
+      "size_bytes": 24140,
+      "sha256": "aecf58aad5c59e8f9bd774750993cfd8ba1d731d5409a9efdcb4ea4974d1c170"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s10",
+      "rate": "0.75x",
+      "rel_path": "candidates/vv_kurono/s10_075.mp3",
+      "size_bytes": 34220,
+      "sha256": "5c2d26f8eda2d44ac6c25e00a828db961a07d53ecbbf60d4f490bb98fea3d901"
+    },
+    {
+      "voice_id": "vv_kurono",
+      "sentence_id": "s10",
+      "rate": "1.0x",
+      "rel_path": "candidates/vv_kurono/s10_100.mp3",
+      "size_bytes": 25724,
+      "sha256": "711ad61f82e6aa0adf28603439747af26c5ec18a7c3a5456302d89141d347f45"
+    }
+  ]
+}

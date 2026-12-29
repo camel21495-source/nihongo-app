@@ -1,0 +1,150 @@
+{
+  "pack_name": "n1",
+  "pack_version": "1.0.0",
+  "schema_version": 1,
+  "updated_at": "2026-12-29T08:34:09.880031+00:00",
+  "license_notice": "原创讲解/例句/题库 CC BY-NC-SA 4.0；第三方开源底库保留原协议（见 docs/SOURCES.md）；绝不包含商业版权词典。",
+  "items": [
+    {
+      "id": "w_004685",
+      "source_fact_id": "w_004685",
+      "headword": "嗚呼",
+      "reading": "ああ",
+      "furigana": [
+        {
+          "ruby": "嗚呼",
+          "rt": "ああ"
+        }
+      ],
+      "jlpt_level": "N1",
+      "pos": [
+        "int"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "啊，哎呀，唉（书面色彩较重的感叹词，表示深切的感叹、懊悔、失望、赞叹或恍然大悟；现代日常口语多写作平假名「ああ」，汉字「嗚呼」多用于文学、歌词或庄重语境）。",
+      "examples": [
+        {
+          "ja": "嗚呼、これほど美しい夕焼けを再び見られようとは。",
+          "zh": "啊，竟还能再次见到如此美丽的晚霞。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "嗚",
+          "kvg_id": "kvg:kanji_055da",
+          "stroke_count": 13
+        },
+        {
+          "kanji": "呼",
+          "kvg_id": "kvg:kanji_0547c",
+          "stroke_count": 8
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_004689",
+      "source_fact_id": "w_004689",
+      "headword": "間柄",
+      "reading": "あいだがら",
+      "furigana": [
+        {
+          "ruby": "間",
+          "rt": "あいだ"
+        },
+        {
+          "ruby": "柄",
+          "rt": "がら"
+        }
+      ],
+      "jlpt_level": "N1",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "（人与人之间的）关系，交情，来往。（多用于形容熟人、朋友、亲属或同事间的亲疏关系，语感较庄重或客气；常见搭配：親しい間柄／信頼できる間柄／相談する間柄。）",
+      "examples": [
+        {
+          "ja": "彼とは気心の知れた間柄なので、黙っていても互いの考えが伝わる。",
+          "zh": "我和他是彼此知心的关系，即使不说话也能明白对方的想法。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "間",
+          "kvg_id": "kvg:kanji_09593",
+          "stroke_count": 12
+        },
+        {
+          "kanji": "柄",
+          "kvg_id": "kvg:kanji_067c4",
+          "stroke_count": 9
+        }
+      ],
+      "etymology_tier": "compound_analysis",
+      "etymology_note": "复合词：由「間（あいだ，之间／关系）」与「柄（がら，性质／特征）」组合而成，指人与人之间的关系。",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_004691",
+      "source_fact_id": "w_004691",
+      "headword": "敢えて",
+      "reading": "あえて",
+      "furigana": [
+        {
+          "ruby": "敢",
+          "rt": "あ"
+        },
+        {
+          "ruby": "えて"
+        }
+      ],
+      "jlpt_level": "N1",
+      "pos": [
+        "adv"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "故意，刻意，偏偏；硬是，勉强，敢于。（用于明知有风险、困难或与常规相反仍特意采取行动，或接否定表示“并不特意／不强求”；常见搭配：敢えて選ぶ／敢えて言わない／敢えて挑戦する。）",
+      "examples": [
+        {
+          "ja": "近道もあったが、景色を楽しみたかったので敢えて海沿いの道を選んだ。",
+          "zh": "虽然也有近路，但因为想欣赏风景，我特意选了沿海的路。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "敢",
+          "kvg_id": "kvg:kanji_06562",
+          "stroke_count": 12
+        },
+        {
+          "kanji": "え",
+          "kvg_id": "kvg:kanji_03048",
+          "stroke_count": 2
+        },
+        {
+          "kanji": "て",
+          "kvg_id": "kvg:kanji_03066",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "据 Wiktionary（Kaikki）记录，该词由动词「敢ふ（あふ，表承受、忍耐）」的连用形「敢え」接接续助词「て」构成。",
+      "anchor_ref": "kaikki:ja:敢えて|https://en.wiktionary.org/wiki/%E6%95%A2%E3%81%88%E3%81%A6#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    }
+  ]
+}

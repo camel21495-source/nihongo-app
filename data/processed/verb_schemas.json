@@ -1,0 +1,237 @@
+{
+  "pack_name": "verb_schemas",
+  "pack_version": "1.0.0",
+  "schema_version": 1,
+  "updated_at": "2026-12-29T08:34:09.880031+00:00",
+  "license_notice": "原创讲解/例句/题库 CC BY-NC-SA 4.0；第三方开源底库保留原协议（见 docs/SOURCES.md）；绝不包含商业版权词典。",
+  "items": [
+    {
+      "id": "v_0001",
+      "source_fact_id": "kaikki:ja:かける",
+      "headword": "かける",
+      "reading": "かける",
+      "core_image_zh": "让一物或作用力跨过间隙，搭靠、附着并施加到另一对象或支点上的动作图式。",
+      "extensions": [
+        {
+          "stage": "物理动作",
+          "sense_zh": "悬挂、搭靠、覆盖于某物之上",
+          "example_ja": "壁にコートを掛ける。",
+          "example_zh": "把外套挂在墙上。"
+        },
+        {
+          "stage": "空间延伸",
+          "sense_zh": "跨越空间架设、接通或导向对方",
+          "example_ja": "川に新しい橋を架ける。",
+          "example_zh": "在河上架起一座新桥。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "施加心理作用或投入时间、精力、情绪",
+          "example_ja": "友達に心配をかけてしまった。",
+          "example_zh": "让朋友担心了。"
+        },
+        {
+          "stage": "语法虚化",
+          "sense_zh": "接在动词连用形后，表示动作刚做到一半或即将发生",
+          "example_ja": "読みかけた本を机に置いた。",
+          "example_zh": "把看到一半的书放在了桌上。"
+        }
+      ],
+      "etymology_tier": "consensus",
+      "anchor_ref": "kaikki:ja:掛ける|https://en.wiktionary.org/wiki/%E6%8E%9B%E3%81%91%E3%82%8B#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "v_0002",
+      "source_fact_id": "schema:つく",
+      "headword": "つく",
+      "reading": "つく",
+      "core_image_zh": "原本分离的两个实体发生接触并停留在同一表面或位置上，进入贴合・到位・连接的状态。",
+      "extensions": [
+        {
+          "stage": "物理动作",
+          "sense_zh": "物体与表面接触、附着或沾染",
+          "example_ja": "シャツにカレーのしみがついた。",
+          "example_zh": "衬衫上沾到了咖喱渍。"
+        },
+        {
+          "stage": "空间延伸",
+          "sense_zh": "移动后抵达目的地并停靠到位",
+          "example_ja": "列車が予定どおり駅に着いた。",
+          "example_zh": "列车按计划到达了车站。"
+        },
+        {
+          "stage": "物理状态",
+          "sense_zh": "电路接通后灯火、电源开始点亮或运作",
+          "example_ja": "部屋に入ると、自動で電気がついた。",
+          "example_zh": "一进房间，灯就自动亮了。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "能力、习惯、信心等属性“落位并附着”在人或事物上",
+          "example_ja": "毎日練習して、少しずつ自信がついた。",
+          "example_zh": "每天练习后，逐渐有了自信。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "v_0003",
+      "source_fact_id": "kaikki:ja:とる",
+      "headword": "とる",
+      "reading": "とる",
+      "core_image_zh": "与“手”同源，核心意象是伸手把原本在外部或整体中的目标抓握、分离并纳入己方控制之中。",
+      "extensions": [
+        {
+          "stage": "物理动作",
+          "sense_zh": "用手抓取、拿起并移向自己",
+          "example_ja": "机の上からペンを取った。",
+          "example_zh": "从桌上拿起了笔。"
+        },
+        {
+          "stage": "空间延伸",
+          "sense_zh": "从整体空间或集合中划出并预留位置、份额",
+          "example_ja": "早めに窓際の席を二つ取った。",
+          "example_zh": "提前预订了两个靠窗的座位。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "通过媒介将影像、声音或笔记等采集留存",
+          "example_ja": "旅行先で家族の写真を撮った。",
+          "example_zh": "在旅行地拍了家人的照片。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "获取时间、休息、资格或采取某种行动方式",
+          "example_ja": "静かな公園でゆっくり休憩を取った。",
+          "example_zh": "在安静的公园里好好休息了一会儿。"
+        }
+      ],
+      "etymology_tier": "consensus",
+      "anchor_ref": "kaikki:ja:とる|https://en.wiktionary.org/wiki/%E3%81%A8%E3%82%8B#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "v_0004",
+      "source_fact_id": "kaikki:ja:に",
+      "headword": "に",
+      "reading": "に",
+      "core_image_zh": "像图钉一样精准锁定一个静止的着落点或目标点，聚焦存在位置、到达终点与结果归宿。",
+      "extensions": [
+        {
+          "stage": "空间定位",
+          "sense_zh": "标示人或物静态存在的具体位置",
+          "example_ja": "猫が暖かいソファの上にいる。",
+          "example_zh": "猫在温暖的沙发上。"
+        },
+        {
+          "stage": "空间延伸",
+          "sense_zh": "标示移动或作用指向的到达点与对象",
+          "example_ja": "明日の朝、図書館に本を返しに行く。",
+          "example_zh": "明天早上，去图书馆还书。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "把空间上的“点”投射到时间轴，锁定具体时间坐标",
+          "example_ja": "毎朝七時に起きて、冷たい水を飲む。",
+          "example_zh": "每天早上七点起床，喝一杯凉水。"
+        },
+        {
+          "stage": "语法虚化",
+          "sense_zh": "锁定变化的结果归宿，或标示目的、被动句施动者等抽象关系",
+          "example_ja": "この町は春になると桜がきれいに咲く。",
+          "example_zh": "这座小镇一到春天，樱花就开得很美。"
+        }
+      ],
+      "etymology_tier": "consensus",
+      "anchor_ref": "kaikki:ja:に|https://en.wiktionary.org/wiki/%E3%81%AB#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "v_0005",
+      "source_fact_id": "kaikki:ja:で",
+      "headword": "で",
+      "reading": "で",
+      "core_image_zh": "源自“にて”缩略，核心意象是圈定动作发生所依托的舞台、范围与条件边界。",
+      "extensions": [
+        {
+          "stage": "空间延伸",
+          "sense_zh": "标示动态动作展开的场所舞台",
+          "example_ja": "週末に友達と喫茶店で話した。",
+          "example_zh": "周末和朋友在咖啡馆里聊了天。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "从依托场所延伸为动作赖以进行的手段、工具或交通方式",
+          "example_ja": "駅から家まで自転車で帰った。",
+          "example_zh": "从车站骑自行车回了家。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "圈定造成某种结果的原因、理由、期限或总量边界",
+          "example_ja": "強い風で電車の運行が止まった。",
+          "example_zh": "因为大风，电车停运了。"
+        },
+        {
+          "stage": "语法虚化",
+          "sense_zh": "作为断定助动词“だ”的连用形中顿，承接前后两个小句",
+          "example_ja": "彼は大学生で、夜はアルバイトをしている。",
+          "example_zh": "他是大学生，晚上在做兼职。"
+        }
+      ],
+      "etymology_tier": "consensus",
+      "anchor_ref": "kaikki:ja:で|https://en.wiktionary.org/wiki/%E3%81%A7#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "v_0006",
+      "source_fact_id": "kaikki:ja:を",
+      "headword": "を",
+      "reading": "を",
+      "core_image_zh": "像作用轨道或聚光灯一样，标示主体意志与动作直接作用、穿过或离开的对象路径。",
+      "extensions": [
+        {
+          "stage": "物理动作",
+          "sense_zh": "标示他动词直接施力的作用对象（宾语）",
+          "example_ja": "雨の日は窓を閉めて音楽を聴く。",
+          "example_zh": "下雨天关上窗户听音乐。"
+        },
+        {
+          "stage": "空间延伸",
+          "sense_zh": "标示移动动作沿着或穿过的空间路径",
+          "example_ja": "毎晩、家の近くの川沿いを散歩する。",
+          "example_zh": "每天晚上沿着家附近的河岸散步。"
+        },
+        {
+          "stage": "空间延伸",
+          "sense_zh": "标示移动主体脱离的起点",
+          "example_ja": "八時ちょうどに玄関を出た。",
+          "example_zh": "八点整走出了玄关。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "标示时间段被完整经历・度过，或抽象状况被承受体验",
+          "example_ja": "楽しい週末を家族と一緒に過ごした。",
+          "example_zh": "和家人一起度过了愉快的周末。"
+        }
+      ],
+      "etymology_tier": "consensus",
+      "anchor_ref": "kaikki:ja:を|https://en.wiktionary.org/wiki/%E3%82%92#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    }
+  ]
+}
