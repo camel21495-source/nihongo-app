@@ -295,7 +295,7 @@ export function createTauriSqliteStorage(invoke) {
     async hotUpdatePack(manifestEntry, rawJsonText) {
       const actualHash = await sha256Hex(rawJsonText);
       if (actualHash !== manifestEntry.sha256) {
-        throw new Error(`热更新 SHA256 校验失败: ${manifestEntry.file}`);
+        throw new Error(`热更新 SHA256 校验失败: ${manifestEntry.file} expected=${manifestEntry.sha256} actual=${actualHash}`);
       }
       if (Number(manifestEntry.min_schema_version || 1) > SCHEMA_VERSION) {
         throw new Error(`分包要求 schema_version=${manifestEntry.min_schema_version}，高于本地版本 ${SCHEMA_VERSION}`);

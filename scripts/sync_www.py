@@ -7,6 +7,8 @@
 
 from __future__ import annotations
 
+import hashlib
+import json
 import shutil
 import sys
 from pathlib import Path
@@ -74,6 +76,22 @@ def sync_www() -> int:
     for p in sorted(proc_dir.glob("*.json")):
         copy_file(p, WWW_DIR / "data" / "processed" / p.name)
         count += 1
+
+    # 3b. 分包 SHA256 硬卡口（拦截 Windows Git CRLF 自动换行导致运行时校验失败）
+    www_manifest_path = WWW_DIR / "data" / "processed" / "manifest.json"
+    if not www_manifest_path.exists():
+        raise AssertionError("www/data/processed/manifest.json 缺失")
+    www_manifest = json.loads(www_manifest_path.read_text(encoding="utf-8"))
+    for entry in www_manifest.get("packs") or []:
+        pack_fp = WWW_DIR / "data" / "processed" / entry["file"]
+        if not pack_fp.exists():
+            raise AssertionError(f"www/data/processed 缺少分包: {entry['file']}")
+        actual_sha = hashlib.sha256(pack_fp.read_bytes()).hexdigest()
+        if actual_sha != entry["sha256"]:
+            raise AssertionError(
+                f"分包 SHA256 不一致（疑似 CRLF 换行污染）: {entry['file']} "
+                f"expected={entry['sha256']} actual={actual_sha}"
+            )
 
     # 4. 运行时配置文件与人工闸门定稿文件
     explicit = [

@@ -42,6 +42,10 @@ jobs:
     needs: [compliance-gate]
     runs-on: windows-latest
     steps:
+      - name: 禁用 Windows Git 自动 CRLF 转换（保护分包 SHA256 字节一致）
+        shell: pwsh
+        run: git config --global core.autocrlf false
+
       - name: 检出仓库代码
         uses: actions/checkout@v7.0.1
 
