@@ -1,8 +1,8 @@
 {
   "pack_name": "verb_schemas",
-  "pack_version": "1.2.0",
+  "pack_version": "1.3.0",
   "schema_version": 1,
-  "updated_at": "2026-12-29T11:24:55.204567+00:00",
+  "updated_at": "2026-12-29T12:16:27.993903+00:00",
   "license_notice": "原创讲解/例句/题库 CC BY-NC-SA 4.0；第三方开源底库保留原协议（见 docs/SOURCES.md）；绝不包含商业版权词典。",
   "items": [
     {
@@ -757,6 +757,386 @@
           "sense_zh": "构成“〜ば〜ほど”，表示随着基准递增结果同步增强",
           "example_ja": "日本語は勉強すればするほど面白くなる。",
           "example_zh": "日语越学越有意思。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0021",
+      "source_fact_id": "schema:あがる",
+      "headword": "あがる",
+      "reading": "あがる",
+      "core_image_zh": "沿着垂直方向由低处向高处移动，或进入更靠上、更显眼、完成度更高的基准面。",
+      "extensions": [
+        {
+          "stage": "物理移动",
+          "sense_zh": "从低处往高处上升、登上",
+          "example_ja": "二階に上がって本を取ってくる。",
+          "example_zh": "上二楼去把书拿过来。"
+        },
+        {
+          "stage": "数量与状态",
+          "sense_zh": "数值、温度、程度或情绪升高",
+          "example_ja": "夏になって気温がどんどん上がった。",
+          "example_zh": "到了夏天，气温节节上升。"
+        },
+        {
+          "stage": "进入与完成",
+          "sense_zh": "结束洗浴/雨停，或作品完成",
+          "example_ja": "さっきから降り続いていた雨がやっと上がった。",
+          "example_zh": "刚才一直在下的雨终于停了。"
+        },
+        {
+          "stage": "复合虚化",
+          "sense_zh": "接在动词连用形后表示动作彻底完成或程度达到高点",
+          "example_ja": "頼んでいた資料がようやく仕上がった。",
+          "example_zh": "拜托整理的资料终于彻底完成了。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0022",
+      "source_fact_id": "schema:さがる",
+      "headword": "さがる",
+      "reading": "さがる",
+      "core_image_zh": "从原本的高位、前沿或基准线顺势向下回落、垂挂或向后退离。",
+      "extensions": [
+        {
+          "stage": "物理移动",
+          "sense_zh": "位置变低、垂下或往后退",
+          "example_ja": "危ないから、もう少し後ろに下がってください。",
+          "example_zh": "这里危险，请再往后退一点。"
+        },
+        {
+          "stage": "数量与程度",
+          "sense_zh": "温度、价格、分数或水平下降",
+          "example_ja": "薬を飲んだら、ようやく熱が下がった。",
+          "example_zh": "吃了药之后，烧终于退下来了。"
+        },
+        {
+          "stage": "社会与职场",
+          "sense_zh": "退出岗位或从上位退场、领受下行指令",
+          "example_ja": "今日の会議はこれで解散なので、各自下がっていい。",
+          "example_zh": "今天的会议到此结束，大家可以各自退下了。"
+        },
+        {
+          "stage": "心理评价",
+          "sense_zh": "威信、评价或士气低落",
+          "example_ja": "約束を破ったことで、彼の信頼が下がってしまった。",
+          "example_zh": "因为违背了约定，他的信誉下降了。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0023",
+      "source_fact_id": "schema:あける",
+      "headword": "あける",
+      "reading": "あける",
+      "core_image_zh": "移开遮挡物或清空内部占有物，使原本封闭、拥挤的界限出现空隙与通道。",
+      "extensions": [
+        {
+          "stage": "物理开启",
+          "sense_zh": "打开门窗、盖子或封闭容器",
+          "example_ja": "部屋が暑いので、窓を開けて風を入れた。",
+          "example_zh": "房间里很热，所以打开窗户通了风。"
+        },
+        {
+          "stage": "空间腾空",
+          "sense_zh": "腾出座位、房间或留出间隔",
+          "example_ja": "隣に荷物を置かないで、一席空けてください。",
+          "example_zh": "请不要在旁边放行李，空出一个座位。"
+        },
+        {
+          "stage": "时间留白",
+          "sense_zh": "在日程中空出时间或迎来新时段",
+          "example_ja": "来週の土曜日なら、一日中空けておけます。",
+          "example_zh": "下周六的话，我可以一整天都空出时间。"
+        },
+        {
+          "stage": "时间转折",
+          "sense_zh": "黑夜过去、天亮或新时期到来",
+          "example_ja": "長い夜が明けて、東の空が少しずつ明るくなった。",
+          "example_zh": "漫长的黑夜过去了，东边的天空渐渐亮了起来。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0024",
+      "source_fact_id": "schema:しめる",
+      "headword": "しめる",
+      "reading": "しめる",
+      "core_image_zh": "将原本松散、敞开或有缝隙的边界向内收拢、压紧并封闭固定。",
+      "extensions": [
+        {
+          "stage": "物理封闭",
+          "sense_zh": "关上门窗、盖子、店门等开口",
+          "example_ja": "出かける前に、玄関のドアをしっかり閉めてください。",
+          "example_zh": "出门前请把玄关的门关紧。"
+        },
+        {
+          "stage": "勒紧固定",
+          "sense_zh": "系紧领带、腰带或拧紧螺丝",
+          "example_ja": "面接の日なので、紺色のネクタイをきちんと締めた。",
+          "example_zh": "因为是面试的日子，所以我把深蓝色领带系得整整齐齐。"
+        },
+        {
+          "stage": "收束管理",
+          "sense_zh": "收紧纪律、开支或总结账目",
+          "example_ja": "今月は出費が多いので、財布のひもを締めよう。",
+          "example_zh": "这个月开销太大，还是紧缩一下开支吧。"
+        },
+        {
+          "stage": "占据领域",
+          "sense_zh": "（写作「占める」）在整体空间或比例中占据份额",
+          "example_ja": "このグラフでは、学生が全体の半分を占めている。",
+          "example_zh": "在这张图表中，学生占了总数的一半。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0025",
+      "source_fact_id": "schema:かかる",
+      "headword": "かかる",
+      "reading": "かかる",
+      "core_image_zh": "一物或无形作用从上方或外部自然搭落、附着并作用于某个对象或支点。",
+      "extensions": [
+        {
+          "stage": "物理附着",
+          "sense_zh": "悬挂、覆盖、上锁或架设在某处",
+          "example_ja": "ドアに鍵が掛かっていて、中に入れなかった。",
+          "example_zh": "门锁着，没法进到里面去。"
+        },
+        {
+          "stage": "资源消耗",
+          "sense_zh": "花费时间、金钱或产生负荷",
+          "example_ja": "ここから空港までは電車で四十分ほどかかります。",
+          "example_zh": "从这里到机场坐电车大约需要四十分钟。"
+        },
+        {
+          "stage": "作用波及",
+          "sense_zh": "受病症、魔法、电话或制度作用波及",
+          "example_ja": "冬は風邪にかかりやすいので、手洗いを心がけている。",
+          "example_zh": "冬天容易感冒，所以我平时很注意洗手。"
+        },
+        {
+          "stage": "语法虚化",
+          "sense_zh": "接在动词连用形后，表示动作即将开始或刚要发生",
+          "example_ja": "電車が出発しかかったとき、乗客が駆け込んだ。",
+          "example_zh": "电车刚要发车的时候，一名乘客冲了进来。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0026",
+      "source_fact_id": "schema:とめる",
+      "headword": "とめる",
+      "reading": "とめる",
+      "core_image_zh": "施加外力阻断连续的位移或变化，使对象静止、停留在当前位置或状态。",
+      "extensions": [
+        {
+          "stage": "运动中止",
+          "sense_zh": "停下车辆、机器或正在进行的动作",
+          "example_ja": "店の前に車を止めて、急いで買い物を済ませた。",
+          "example_zh": "把车停在店门口，匆匆买完东西。"
+        },
+        {
+          "stage": "位置固定",
+          "sense_zh": "用别针、扣子或夹子把物体固定在某处",
+          "example_ja": "書類がばらばらにならないよう、クリップで留めた。",
+          "example_zh": "为了不让文件散开，用回形针别住了。"
+        },
+        {
+          "stage": "滞在收留",
+          "sense_zh": "（写作「泊める」）留客人在某处住宿停留",
+          "example_ja": "終電を逃した友人を一晩家に泊めてあげた。",
+          "example_zh": "让错过末班车的朋友在家里住了一晚。"
+        },
+        {
+          "stage": "注意保持",
+          "sense_zh": "把某事记在心里、停留在意识之中",
+          "example_ja": "先生の言葉を心に留めて、毎日練習を続けた。",
+          "example_zh": "把老师的话记在心里，每天坚持练习。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0027",
+      "source_fact_id": "schema:ぬく",
+      "headword": "ぬく",
+      "reading": "ぬく",
+      "core_image_zh": "沿轴线用力向外部抽出原本嵌在内部的核心物，或一气呵成穿透阻隔到达彼端。",
+      "extensions": [
+        {
+          "stage": "物理抽出",
+          "sense_zh": "拔出插头、钉子、杂草或抽出气体",
+          "example_ja": "使わない電化製品のプラグはコンセントから抜いておく。",
+          "example_zh": "不用的电器插头要事先从插座上拔下来。"
+        },
+        {
+          "stage": "省略去掉",
+          "sense_zh": "去掉某个成分、步骤或省略不吃",
+          "example_ja": "朝寝坊をしてしまい、今日は朝ご飯を抜いて出かけた。",
+          "example_zh": "早上睡过头了，今天没吃早饭就出门了。"
+        },
+        {
+          "stage": "超越突破",
+          "sense_zh": "在比赛中超过对手或穿过通道",
+          "example_ja": "最後のカーブで前の選手を鮮やかに抜き去った。",
+          "example_zh": "在最后一个弯道利落地超越了前面的选手。"
+        },
+        {
+          "stage": "复合虚化",
+          "sense_zh": "接在动词连用形后，表示坚持到底、彻底完成动作",
+          "example_ja": "どんなに苦しくても、最後まで走り抜くつもりだ。",
+          "example_zh": "无论多么辛苦，我都打算坚持跑到最后。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0028",
+      "source_fact_id": "schema:こむ",
+      "headword": "こむ",
+      "reading": "こむ",
+      "core_image_zh": "大量元素向有限的内部空间持续挤入、汇集并密实填充进去。",
+      "extensions": [
+        {
+          "stage": "空间拥挤",
+          "sense_zh": "车厢、场所或道路挤满人车",
+          "example_ja": "朝の通勤電車はいつもとても混んでいる。",
+          "example_zh": "早上的通勤电车总是非常拥挤。"
+        },
+        {
+          "stage": "进入内部",
+          "sense_zh": "深入某个空间或陷入某种局面",
+          "example_ja": "森の奥へ入り込んでしまい、道に迷いかけた。",
+          "example_zh": "走入了森林深处，差点迷路。"
+        },
+        {
+          "stage": "状态深化",
+          "sense_zh": "接在动词连用形后，表示动作充分渗透或保持深入状态",
+          "example_ja": "寒い夜に、大根と鶏肉をじっくり煮込んだ。",
+          "example_zh": "在寒冷的夜晚，把萝卜和鸡肉慢慢炖透了。"
+        },
+        {
+          "stage": "复杂精细",
+          "sense_zh": "手续、结构或心思变得盘根错节、深入复杂",
+          "example_ja": "この問題は思った以上に話が込み入っている。",
+          "example_zh": "这个问题的来龙去脉比想象中还要复杂。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0029",
+      "source_fact_id": "schema:と",
+      "headword": "と",
+      "reading": "と",
+      "core_image_zh": "把两项事物或前后两个事态绑定在同一界面上，标示共同、引述或必然联动的关系。",
+      "extensions": [
+        {
+          "stage": "并列与共同",
+          "sense_zh": "连接名词表示全部并列，或标示共同动作的伙伴",
+          "example_ja": "日曜日は家族と公園でピクニックをした。",
+          "example_zh": "星期天和家人一起在公园野餐了。"
+        },
+        {
+          "stage": "直接引用",
+          "sense_zh": "把说话内容、想法或拟声词打包为完整对象",
+          "example_ja": "彼は「明日必ず行く」と約束してくれた。",
+          "example_zh": "他答应我说“明天一定去”。"
+        },
+        {
+          "stage": "变化结果",
+          "sense_zh": "标示自然或客观演变后到达的结果状态",
+          "example_ja": "秋が深まるとともに、山の葉が赤く色づいた。",
+          "example_zh": "随着深秋到来，山上的树叶染上了红色。"
+        },
+        {
+          "stage": "条件联动",
+          "sense_zh": "接在简体形后，表示前项一旦成立便必然引出后项",
+          "example_ja": "このボタンを押すと、温かい飲み物が出てきます。",
+          "example_zh": "一按这个按钮，就会出来热饮。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0030",
+      "source_fact_id": "schema:へ",
+      "headword": "へ",
+      "reading": "へ",
+      "core_image_zh": "像画出一支指向远方的箭头一样，强调移动、传递或视线所朝向的大致方位。",
+      "extensions": [
+        {
+          "stage": "空间方向",
+          "sense_zh": "标示移动动作朝向的地点或方位",
+          "example_ja": "来月の連休に、北海道へ旅行に行く予定です。",
+          "example_zh": "计划在下个月的连休去北海道旅行。"
+        },
+        {
+          "stage": "传递对象",
+          "sense_zh": "在书信、寄送、赠送中标示接收方向",
+          "example_ja": "誕生日の友達へ、手書きのカードを送った。",
+          "example_zh": "给过生日的朋友寄了一张手写贺卡。"
+        },
+        {
+          "stage": "抽象趋势",
+          "sense_zh": "从一种状态或阶段迈向另一种局面",
+          "example_ja": "子どもから大人へと成長していく姿が頼もしい。",
+          "example_zh": "从孩子成长为大人的身影真令人欣慰。"
+        },
+        {
+          "stage": "语体修辞",
+          "sense_zh": "与「に」相比更突出“朝向感”，常用于标题、致辞与书面语",
+          "example_ja": "未来への一歩を、ここから踏み出しましょう。",
+          "example_zh": "从这里迈出通往未来的第一步吧。"
         }
       ],
       "etymology_tier": "unknown",

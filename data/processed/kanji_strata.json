@@ -1,8 +1,8 @@
 {
   "pack_name": "kanji_strata",
-  "pack_version": "1.2.0",
+  "pack_version": "1.3.0",
   "schema_version": 1,
-  "updated_at": "2026-12-29T11:24:55.204567+00:00",
+  "updated_at": "2026-12-29T12:16:27.993903+00:00",
   "license_notice": "原创讲解/例句/题库 CC BY-NC-SA 4.0；第三方开源底库保留原协议（见 docs/SOURCES.md）；绝不包含商业版权词典。",
   "items": [
     {
@@ -845,6 +845,403 @@
       "summary_zh": "“経”是经典的吴・汉・唐三层并存字，也示范了中古青韵“吴音 ョウ ↔ 汉音 エイ”规律（可与 京キョウ/ケイ、形ギョウ/ケイ 同记）。吴音 キョウ 专指佛经（如 お経、写経、経典、経文）；汉音 ケイ（接近普通话 jīng）统管现代经济、经历与运营词（如 経験、経済、経営、経過）；唐音 キン（部分辞典亦标作惯用音）仅残存于禅宗用语 看経（かんきん，默诵佛经）等极少数古词中。",
       "etymology_tier": "consensus",
       "anchor_ref": "kanjidic2:経",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0021",
+      "source_fact_id": "kanjidic2:作",
+      "kanji": "作",
+      "grade": 2,
+      "stroke_count": 7,
+      "locked_on_readings": [
+        "サク",
+        "サ"
+      ],
+      "goon": [
+        {
+          "reading": "サ",
+          "examples": [
+            "作業（さぎょう）",
+            "作法（さほう）",
+            "動作（どうさ）",
+            "操作（そうさ）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "サク",
+          "examples": [
+            "作品（さくひん）",
+            "作成（さくせい）",
+            "作文（さくぶん）",
+            "制作（せいさく）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“作”主要有吴、汉两层音读：吴音サ保留了较早期的开音节读法，常见于日常动作与礼法、工序类定型词（如作業、作法、動作、操作）；汉音サク带入声韵尾 -ku，是现代书面语与创作、生产类词汇的主力（如作品、作成、作文、制作）。记忆时可按“工序/举止动作→サ、成果/制作行为→サク”区分。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "KANJIDIC2:作",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0022",
+      "source_fact_id": "kanjidic2:成",
+      "kanji": "成",
+      "grade": 4,
+      "stroke_count": 6,
+      "locked_on_readings": [
+        "セイ",
+        "ジョウ"
+      ],
+      "goon": [
+        {
+          "reading": "ジョウ",
+          "examples": [
+            "成就（じょうじゅ）",
+            "成仏（じょうぶつ）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "セイ",
+          "examples": [
+            "成功（せいこう）",
+            "成長（せいちょう）",
+            "完成（かんせい）",
+            "生成（せいせい）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“成”在中古汉语中属浊声母（禅母），因此吴音读浊音ジョウ，汉音清化后读セイ。吴音ジョウ主要保留在佛教与传统祈愿语境中（如成就、成仏）；汉音セイ则是现代汉语系词汇的绝对主流，广泛用于结果、发展与构建类表达（如成功、成長、完成、生成）。按“佛教/古语祈愿→ジョウ、现代常规→セイ”记忆最稳妥。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "KANJIDIC2:成",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0023",
+      "source_fact_id": "kanjidic2:直",
+      "kanji": "直",
+      "grade": 2,
+      "stroke_count": 8,
+      "locked_on_readings": [
+        "チョク",
+        "ジキ",
+        "ジカ"
+      ],
+      "goon": [
+        {
+          "reading": "ジキ",
+          "examples": [
+            "正直（しょうじき）",
+            "直伝（じきでん）",
+            "直訴（じきそ）",
+            "直参（じきさん）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "チョク",
+          "examples": [
+            "直接（ちょくせつ）",
+            "直線（ちょくせん）",
+            "直感（ちょっかん）",
+            "直後（ちょくご）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“直”属中古浊声母（澄母），吴音读浊音ジキ，汉音清化为チョク。吴音ジキ多见于性格、师承与古代制度词（如正直、直伝、直訴、直参）；汉音チョク用于空间几何、时间紧接与抽象逻辑词（如直接、直線、直感、直後）。另有由吴音衍生的惯用音ジカ，表示“不经中介、当面”（如直談判、直火），不可与唐音混淆。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "KANJIDIC2:直",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0024",
+      "source_fact_id": "kanjidic2:白",
+      "kanji": "白",
+      "grade": 1,
+      "stroke_count": 5,
+      "locked_on_readings": [
+        "ハク",
+        "ビャク"
+      ],
+      "goon": [
+        {
+          "reading": "ビャク",
+          "examples": [
+            "白衣（びゃくえ）",
+            "黒白（こくびゃく）",
+            "白蓮（びゃくれん）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "ハク",
+          "examples": [
+            "白色（はくしょく）",
+            "明白（めいはく）",
+            "告白（こくはく）",
+            "空白（くうはく）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“白”属中古浊声母（並母），吴音保留浊音读作ビャク，汉音清化后读作ハク。吴音ビャク集中于佛教、祭祀服饰与文语定型表达（如白衣、黒白、白蓮；注：“白衣”指医护服时常读はくい）；汉音ハク覆盖绝大多数现代色彩、显露与空白义词（如白色、明白、告白、空白）。按“宗教/古雅固定词→ビャク、现代通用→ハク”区分即可。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "KANJIDIC2:白",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0025",
+      "source_fact_id": "kanjidic2:体",
+      "kanji": "体",
+      "grade": 2,
+      "stroke_count": 7,
+      "locked_on_readings": [
+        "タイ",
+        "テイ"
+      ],
+      "goon": [
+        {
+          "reading": "テイ",
+          "examples": [
+            "体裁（ていさい）",
+            "風体（ふうてい）",
+            "体面（ていめん）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "タイ",
+          "examples": [
+            "身体（しんたい）",
+            "体育（たいいく）",
+            "物体（ぶったい）",
+            "体験（たいけん）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“体”的吴音为テイ，汉音为タイ。吴音テイ主要用来表示外在模样、面子或表面形式（如体裁、風体、体面）；汉音タイ则指实际的躯体、实体及围绕身体与系统展开的现代词汇（如身体、体育、物体、体験）。记忆时可抓住“外观样式/面子→テイ、实体躯体→タイ”的语义分工。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "KANJIDIC2:体",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0026",
+      "source_fact_id": "kanjidic2:名",
+      "kanji": "名",
+      "grade": 1,
+      "stroke_count": 6,
+      "locked_on_readings": [
+        "メイ",
+        "ミョウ"
+      ],
+      "goon": [
+        {
+          "reading": "ミョウ",
+          "examples": [
+            "名字（みょうじ）",
+            "大名（だいみょう）",
+            "戒名（かいみょう）",
+            "本名（ほんみょう）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "メイ",
+          "examples": [
+            "氏名（しめい）",
+            "有名（ゆうめい）",
+            "名誉（めいよ）",
+            "名作（めいさく）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“名”的吴音是ミョウ，汉音是メイ，体现了中古鼻音声母（明母）在吴、汉两层的典型差异：吴音ミョウ多见于姓氏、身份称谓、佛教法名等传统词汇（如名字、大名、戒名、本名）；汉音メイ广泛用于现代书面语、声望评价与杰作类复合词（如氏名、有名、名誉、名作）。记忆口诀为“姓氏/法号/爵位→ミョウ、现代/声望→メイ”。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "KANJIDIC2:名",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0027",
+      "source_fact_id": "kanjidic2:物",
+      "kanji": "物",
+      "grade": 3,
+      "stroke_count": 8,
+      "locked_on_readings": [
+        "ブツ",
+        "モツ"
+      ],
+      "goon": [
+        {
+          "reading": "モツ",
+          "examples": [
+            "食物（しょくもつ）",
+            "荷物（にもつ）",
+            "禁物（きんもつ）",
+            "書物（しょもつ）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "ブツ",
+          "examples": [
+            "物理（ぶつり）",
+            "動物（どうぶつ）",
+            "植物（しょくぶつ）",
+            "物体（ぶったい）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“物”属中古微母，遵循“吴音保留鼻音 m、汉音转为浊塞音 b”的规律，因此吴音为モツ、汉音为ブツ。吴音モツ多用于具体可触及、与日常生活密切相关的物品（如食物、荷物、禁物、書物）；汉音ブツ则活跃在自然科学、分类学与抽象概念词中（如物理、動物、植物、物体）。同类规律亦见于“万/文/無”等字。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "KANJIDIC2:物",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0028",
+      "source_fact_id": "kanjidic2:力",
+      "kanji": "力",
+      "grade": 1,
+      "stroke_count": 2,
+      "locked_on_readings": [
+        "リョク",
+        "リキ",
+        "リイ"
+      ],
+      "goon": [
+        {
+          "reading": "リキ",
+          "examples": [
+            "馬力（ばりき）",
+            "自力（じりき）",
+            "怪力（かいりき）",
+            "力士（りきし）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "リョク",
+          "examples": [
+            "努力（どりょく）",
+            "能力（のうりょく）",
+            "協力（きょうりょく）",
+            "圧力（あつりょく）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“力”的吴音为リキ，汉音为リョク。吴音リキ多强调具体、可见的体力与气力，常见于相扑、武艺及生活口语词（如馬力、自力、怪力、力士）；汉音リョク偏向抽象的能力、效力与物理力学概念（如努力、能力、協力、圧力）。底库另收极罕见的古音/参考音リイ，现代日常复合词中几乎不用，记牢“气力→リキ、抽象能力/力学→リョク”即可。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "KANJIDIC2:力",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0029",
+      "source_fact_id": "kanjidic2:気",
+      "kanji": "気",
+      "grade": 1,
+      "stroke_count": 6,
+      "locked_on_readings": [
+        "キ",
+        "ケ"
+      ],
+      "goon": [
+        {
+          "reading": "ケ",
+          "examples": [
+            "気配（けはい）",
+            "吐き気（はきけ）",
+            "眠気（ねむけ）",
+            "寒気（さむけ）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "キ",
+          "examples": [
+            "気温（きおん）",
+            "天気（てんき）",
+            "元気（げんき）",
+            "空気（くうき）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“気”的吴音读ケ，汉音读キ。吴音ケ保留了较古的元音，常用于表示隐约可感的迹象或身体不适的生理感觉，且常与和语动词/形容词连用形成“～け”（如気配、吐き気、眠気、寒気）；汉音キ则是现代汉语系词汇的绝对主流，涵盖天气、情绪、精神与气体概念（如気温、天気、元気、空気）。记住“迹象/体感→ケ、一般概念→キ”。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "KANJIDIC2:気",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0030",
+      "source_fact_id": "kanjidic2:食",
+      "kanji": "食",
+      "grade": 2,
+      "stroke_count": 9,
+      "locked_on_readings": [
+        "ショク",
+        "ジキ"
+      ],
+      "goon": [
+        {
+          "reading": "ジキ",
+          "examples": [
+            "断食（だんじき）",
+            "乞食（こじき）",
+            "悪食（あくじき）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "ショク",
+          "examples": [
+            "食事（しょくじ）",
+            "食品（しょくひん）",
+            "食堂（しょくどう）",
+            "朝食（ちょうしょく）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“食”在中古属浊声母（船母），因此吴音读浊音ジキ，汉音清化为ショク。吴音ジキ多留存在佛教修行与特定传统习俗词中（如断食、乞食、悪食）；汉音ショク几乎包揽了所有现代饮食、餐食与食品工业词汇（如食事、食品、食堂、朝食）。记忆时按“宗教修行/传统特殊词→ジキ、现代饮食→ショク”区分。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "KANJIDIC2:食",
       "pipeline_status": "rewritten",
       "qa_status": "verified",
       "deprecated": false

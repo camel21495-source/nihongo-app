@@ -597,7 +597,8 @@ def run_check_a(model: str = DEFAULT_OLLAMA_MODEL) -> int:
             chunk = blind_inputs[i : i + 8]
             resp = ollama_chat_json(model, sys_bt, json.dumps(chunk, ensure_ascii=False, indent=2))
             for row in resp.get("items") or []:
-                bt_map[str(row.get("id"))] = str(row.get("back_zh") or "").strip()
+                if isinstance(row, dict) and row.get("id") is not None:
+                    bt_map[str(row.get("id"))] = str(row.get("back_zh") or "").strip()
 
         # 2. 独立语义一致判定（容忍同义词表达，仅拦截核心语义跑偏或漏译）
         print("[verify_pipeline:check-a] 对比回译与原中文译文一致性...")
@@ -619,7 +620,7 @@ def run_check_a(model: str = DEFAULT_OLLAMA_MODEL) -> int:
         for i in range(0, len(judge_inputs), 8):
             chunk = judge_inputs[i : i + 8]
             resp = ollama_chat_json(model, sys_judge, json.dumps(chunk, ensure_ascii=False, indent=2))
-            jmap = {str(r.get("id")): r for r in (resp.get("items") or [])}
+            jmap = {str(r.get("id")): r for r in (resp.get("items") or []) if isinstance(r, dict) and r.get("id") is not None}
             for row in chunk:
                 jr = jmap.get(row["id"], {})
                 results.append({

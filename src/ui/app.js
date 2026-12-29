@@ -51,6 +51,7 @@ const appState = {
   cardFlipped: false,
   grammarLvl: "ALL",
   grammarScene: "ALL",
+  grammarLimit: 20,
   quizMode: "srs",
   quizSubTab: "practice",
   wrongFilter: "unresolved",
@@ -601,7 +602,8 @@ function renderGrammar() {
     return;
   }
 
-  $("grammarList").innerHTML = list
+  const visibleList = list.slice(0, appState.grammarLimit);
+  const cardsHtml = visibleList
     .map((g) => {
       const fs = g.four_stage || {};
       const ex = g.examples?.[0];
@@ -645,6 +647,12 @@ function renderGrammar() {
       </article>`;
     })
     .join("");
+  const moreHtml = list.length > visibleList.length
+    ? `<div style="text-align:center;margin:8px 0 16px;">
+        <button class="btn ghost btn-load-more-grammar" type="button">加载更多语法（显示 ${visibleList.length} / ${list.length} 条）</button>
+      </div>`
+    : (list.length > 20 ? `<div class="muted" style="text-align:center;margin:8px 0 16px;">已显示全部 ${list.length} 条语法</div>` : "");
+  $("grammarList").innerHTML = cardsHtml + moreHtml;
 }
 
 // ---------------------------------------------------------------------------
@@ -1116,6 +1124,7 @@ function bindEvents() {
     const b = e.target.closest("button[data-lvl]");
     if (!b) return;
     appState.grammarLvl = b.dataset.lvl;
+    appState.grammarLimit = 20;
     $("grammarLevelFilter").querySelectorAll("button").forEach((x) => x.classList.toggle("active", x === b));
     renderGrammar();
   });
@@ -1123,6 +1132,7 @@ function bindEvents() {
     const b = e.target.closest("button[data-scene]");
     if (!b) return;
     appState.grammarScene = b.dataset.scene;
+    appState.grammarLimit = 20;
     $("grammarSceneFilter").querySelectorAll("button").forEach((x) => x.classList.toggle("active", x === b));
     renderGrammar();
   });
@@ -1217,6 +1227,13 @@ function bindEvents() {
         openExternalSafe(href);
         return;
       }
+    }
+
+    const lmg = e.target.closest(".btn-load-more-grammar");
+    if (lmg) {
+      appState.grammarLimit += 20;
+      renderGrammar();
+      return;
     }
 
     const sp = e.target.closest(".btn-speak");
