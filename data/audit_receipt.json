@@ -1,9 +1,9 @@
 {
   "receipt_version": 1,
   "rule_version": "1.0.0",
-  "audited_at": "2026-12-29T10:54:09.918992+00:00",
-  "total_items": 36,
-  "passed_items": 36,
+  "audited_at": "2026-12-29T11:38:37.766089+00:00",
+  "total_items": 182,
+  "passed_items": 182,
   "quarantined_items": 0,
   "blocked": false,
   "checks": {
@@ -20,33 +20,33 @@
   "packs": [
     {
       "file": "n5_n3.json",
-      "size_bytes": 34159,
-      "sha256": "db1b107dcdf239cc04ee8a500cd3dafa782a2eff2878cdb9f803a664bdfbf7fa"
+      "size_bytes": 268333,
+      "sha256": "9f1b27bb914bc784f12af1b62b23a7eb40746a13f8e6fbf82f7fdcc30746f173"
     },
     {
       "file": "n2.json",
       "size_bytes": 8357,
-      "sha256": "a77c9e02f61c785f1865afceac4eed1381a7c4ef4452dfca544199bf36e741e3"
+      "sha256": "6906150592c0d3dca14fe53ac86411a0d4026c55689d6d17b11e78efc9d7867c"
     },
     {
       "file": "n1.json",
       "size_bytes": 7943,
-      "sha256": "82db554218cfd1d0bbeaee1c50cfd98edb8b8b0ca3ff78a841fd2fb9fbc448b2"
+      "sha256": "8eb5d4895f30a124cd179bc7fbc04820597bb063e32d7979cab7a3ba41068f3e"
     },
     {
       "file": "grammar.json",
-      "size_bytes": 20459,
-      "sha256": "1d1a31ac584bb2a2af5f27d1d158a3b43d65f7987c60d4c7242799d2c3620c30"
+      "size_bytes": 112802,
+      "sha256": "e1cfe92abb5c318ae2ed56a7fd75c54ba364c924d662e7ebe4e2c793964635d7"
     },
     {
       "file": "kanji_strata.json",
-      "size_bytes": 10226,
-      "sha256": "6332f632a2fd6781b90ba6ec5663c310ab1c321201ff09b05435ad765b7ec0d8"
+      "size_bytes": 32014,
+      "sha256": "9a6699a757607f80a1c992b05d31440f91f547236e46552b85ff1588dd08ad0d"
     },
     {
       "file": "verb_schemas.json",
-      "size_bytes": 9941,
-      "sha256": "6284786a299861b410105a7709d7dfab515fb55b51351d62833b520316425127"
+      "size_bytes": 32427,
+      "sha256": "d5b3afb5406ce7067912e9a1c1aa1f044d5d3d828522dea2454d1fa677bc40af"
     }
   ],
   "error_summary": {

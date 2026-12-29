@@ -1,8 +1,8 @@
 {
   "pack_name": "verb_schemas",
-  "pack_version": "1.1.0",
+  "pack_version": "1.2.0",
   "schema_version": 1,
-  "updated_at": "2026-12-29T10:51:28.767540+00:00",
+  "updated_at": "2026-12-29T11:24:55.204567+00:00",
   "license_notice": "原创讲解/例句/题库 CC BY-NC-SA 4.0；第三方开源底库保留原协议（见 docs/SOURCES.md）；绝不包含商业版权词典。",
   "items": [
     {
@@ -229,6 +229,538 @@
       ],
       "etymology_tier": "consensus",
       "anchor_ref": "kaikki:ja:を|https://en.wiktionary.org/wiki/%E3%82%92#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0007",
+      "source_fact_id": "vs_0007",
+      "headword": "だす",
+      "reading": "だす",
+      "core_image_zh": "从一个有边界的“内部/封闭区域”向“外部/可见空间”主动推出、显现并使之进入外界的动作图式（他动词）。",
+      "extensions": [
+        {
+          "stage": "物理本义",
+          "sense_zh": "把原本在里面的物品移到外面",
+          "example_ja": "カバンから財布を出した。",
+          "example_zh": "从包里拿出了钱包。"
+        },
+        {
+          "stage": "空间引申",
+          "sense_zh": "寄出、提交或递送到外部场所与对象面前",
+          "example_ja": "郵便局で手紙を出してきた。",
+          "example_zh": "刚去邮局把信寄出去了。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "把内在的能量、勇气或声音释放出来",
+          "example_ja": "勇気を出して、自分の意見を言った。",
+          "example_zh": "鼓起勇气，说出了自己的意见。"
+        },
+        {
+          "stage": "语法虚化",
+          "sense_zh": "接在动词连用形后，表示动作或现象突然开始",
+          "example_ja": "空が暗くなって、急に雨が降り出した。",
+          "example_zh": "天色暗了下来，突然下起雨来。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0008",
+      "source_fact_id": "vs_0008",
+      "headword": "でる",
+      "reading": "でる",
+      "core_image_zh": "主体自身越过封闭空间、内部或隐蔽的边界，向外移动并出现在外部视野中的图式（自动词，与“だす”成对）。",
+      "extensions": [
+        {
+          "stage": "物理本义",
+          "sense_zh": "从室内或封闭场所走向外面",
+          "example_ja": "朝八時に家を出た。",
+          "example_zh": "早上八点离开了家。"
+        },
+        {
+          "stage": "空间引申",
+          "sense_zh": "出席、参加或前往公开场合露面",
+          "example_ja": "明日の会議に出る予定です。",
+          "example_zh": "计划参加明天的会议。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "原本隐含的结果、情绪或症状显现出来",
+          "example_ja": "検査の結果が来週出るそうだ。",
+          "example_zh": "听说检查结果下周出来。"
+        },
+        {
+          "stage": "常见搭配",
+          "sense_zh": "接听来电（电话铃声响起时走向“通连”界面）",
+          "example_ja": "シャワーを浴びていて、電話に出られなかった。",
+          "example_zh": "刚才在洗澡，没能接到电话。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0009",
+      "source_fact_id": "vs_0009",
+      "headword": "はいる",
+      "reading": "はいる",
+      "core_image_zh": "主体越过外部边界，移动并落入某个容器、场所、组织或状态的“内部”的图式（自动词，与“いれる”成对）。",
+      "extensions": [
+        {
+          "stage": "物理本义",
+          "sense_zh": "跨入室内、容器或特定物理空间",
+          "example_ja": "靴を脱いで部屋に入った。",
+          "example_zh": "脱下鞋进了房间。"
+        },
+        {
+          "stage": "空间引申",
+          "sense_zh": "加入团体或进入学校、社团等抽象领域",
+          "example_ja": "春から新しいサークルに入るつもりだ。",
+          "example_zh": "打算从春天起加入一个新的社团。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "步入某个时期、季节或特定状态",
+          "example_ja": "来週からいよいよ夏休みに入る。",
+          "example_zh": "从下周起终于要进入暑假了。"
+        },
+        {
+          "stage": "常见搭配",
+          "sense_zh": "泡澡（进入浴缸热水之中）",
+          "example_ja": "疲れたので、温かいお風呂に入りたい。",
+          "example_zh": "好累，想泡个热水澡。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0010",
+      "source_fact_id": "vs_0010",
+      "headword": "いれる",
+      "reading": "いれる",
+      "core_image_zh": "施加外力使对象越过边界，落入某个容器、空间、范围或状态“内部”的动作图式（他动词，与“はいる”成对）。",
+      "extensions": [
+        {
+          "stage": "物理本义",
+          "sense_zh": "把物品放进容器或封闭空间内部",
+          "example_ja": "買った野菜を冷蔵庫に入れた。",
+          "example_zh": "把买来的蔬菜放进了冰箱。"
+        },
+        {
+          "stage": "空间引申",
+          "sense_zh": "让空气、光线或人员进入室内范围",
+          "example_ja": "換気のために窓を開けて、新鮮な空気を入れた。",
+          "example_zh": "为了通风打开窗户，放进了新鲜空气。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "纳入计算、考虑或统计范围",
+          "example_ja": "送料を入れたら、合計で五千円になる。",
+          "example_zh": "加上运费的话，总共是五千日元。"
+        },
+        {
+          "stage": "常见搭配",
+          "sense_zh": "打开开关、接通电源（把电流导入回路）",
+          "example_ja": "寒かったので、エアコンのスイッチを入れた。",
+          "example_zh": "因为冷，打开了空调开关。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0011",
+      "source_fact_id": "vs_0011",
+      "headword": "たつ",
+      "reading": "たつ",
+      "core_image_zh": "原本水平、静止或未成形的事物沿垂直轴“立起”、清晰凸显，或脱离起点持续推移的图式（现代书写按对象分化为“立つ・建つ・経つ・発つ”等）。",
+      "extensions": [
+        {
+          "stage": "物理本义",
+          "sense_zh": "身体垂直挺立或竖直站起",
+          "example_ja": "ドアの前に立っている人は誰ですか。",
+          "example_zh": "站在门前的人是谁？"
+        },
+        {
+          "stage": "空间引申",
+          "sense_zh": "建筑物拔地而起（写作“建つ”）",
+          "example_ja": "駅の近くに新しい図書館が建った。",
+          "example_zh": "车站附近建起了一座新图书馆。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "时间不断推移流逝（写作“経つ”）",
+          "example_ja": "日本に来てから、あっという間に三年が経った。",
+          "example_zh": "来日本之后，转眼间就过了三年。"
+        },
+        {
+          "stage": "常见搭配",
+          "sense_zh": "派上用场（役に立つ）或产生某种作用",
+          "example_ja": "この辞書は毎日の勉強にとても役に立つ。",
+          "example_zh": "这本词典对每天的学习非常有用。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0012",
+      "source_fact_id": "vs_0012",
+      "headword": "ひく",
+      "reading": "ひく",
+      "core_image_zh": "朝着自己或特定方向持续施加牵拉力，使对象贴近、延伸、减少或被牵动的动作图式。",
+      "extensions": [
+        {
+          "stage": "物理本义",
+          "sense_zh": "把门、绳索等朝自己一侧拉动",
+          "example_ja": "このドアは押すのではなく、手前に引いてください。",
+          "example_zh": "这扇门不是推的，请朝自己这边拉。"
+        },
+        {
+          "stage": "空间引申",
+          "sense_zh": "沿着纸面或空间拉出一条线条",
+          "example_ja": "大事な単語に赤い線を引いた。",
+          "example_zh": "在重要的单词下面画了红线。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "翻阅检索辞书，或减去数值",
+          "example_ja": "分からない言葉はすぐに辞書で引くようにしている。",
+          "example_zh": "遇到不懂的词，我尽量马上查词典。"
+        },
+        {
+          "stage": "常见搭配",
+          "sense_zh": "染上感冒（風邪をひく，多写假名）",
+          "example_ja": "夜は冷えるので、風邪をひかないでね。",
+          "example_zh": "晚上挺冷的，别感冒了呀。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0013",
+      "source_fact_id": "vs_0013",
+      "headword": "きる",
+      "reading": "きる",
+      "core_image_zh": "用利器或边界将原本连续的物体、线路或时间一分为二，使之断开、彻底终结的动作图式（与“着る（穿）”无关）。",
+      "extensions": [
+        {
+          "stage": "物理本义",
+          "sense_zh": "用刀剪切断食材、纸张等连续物体",
+          "example_ja": "野菜を細かく切ってから鍋に入れた。",
+          "example_zh": "把蔬菜切碎后再放进了锅里。"
+        },
+        {
+          "stage": "空间引申",
+          "sense_zh": "切断电源、灯光或电话等无形连接",
+          "example_ja": "部屋を出るときは、必ず電気を切ってください。",
+          "example_zh": "离开房间时，请务必关灯。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "跌破、低于某条数值基准线",
+          "example_ja": "気温が零度を切って、とても寒くなった。",
+          "example_zh": "气温跌破零度，变得非常冷。"
+        },
+        {
+          "stage": "语法虚化",
+          "sense_zh": "接在动词连用形后，表示彻底完成到尽头",
+          "example_ja": "長い小説を週末で読みきった。",
+          "example_zh": "利用周末一口气把长篇小说读完了。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0014",
+      "source_fact_id": "vs_0014",
+      "headword": "もつ",
+      "reading": "もつ",
+      "core_image_zh": "用手或内在力量持续抓稳、托住某物，不让它掉落、流失或消散的“握持·维持”图式。",
+      "extensions": [
+        {
+          "stage": "物理本义",
+          "sense_zh": "用手拿住或随身携带物品",
+          "example_ja": "雨が降りそうなので、傘を持って出かけた。",
+          "example_zh": "看样子要下雨，就带着伞出门了。"
+        },
+        {
+          "stage": "空间引申",
+          "sense_zh": "拥有店铺、房产等固定资产或空间",
+          "example_ja": "山田さんは駅前で小さな喫茶店を持っている。",
+          "example_zh": "山田先生在车站前开着一家小咖啡馆。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "怀有想法、兴趣或肩负责任感",
+          "example_ja": "どんな仕事にも責任を持って取り組みたい。",
+          "example_zh": "无论什么工作，我都想带着责任感去对待。"
+        },
+        {
+          "stage": "常见搭配",
+          "sense_zh": "耐久、维持性能或新鲜度（多写假名）",
+          "example_ja": "この電池は一度充電すれば、三日はもつ。",
+          "example_zh": "这块电池充一次电就能用三天。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0015",
+      "source_fact_id": "vs_0015",
+      "headword": "みる",
+      "reading": "みる",
+      "core_image_zh": "把视线和注意力主动投向对象，接收其外形、状态或动向并进行观察确认的图式。",
+      "extensions": [
+        {
+          "stage": "物理本义",
+          "sense_zh": "用眼睛观看画面、新闻或景物",
+          "example_ja": "毎朝、ニュースを見てから会社へ行く。",
+          "example_zh": "每天早上看完新闻再去公司。"
+        },
+        {
+          "stage": "空间引申",
+          "sense_zh": "在视线范围内照顾、看管他人",
+          "example_ja": "週末は妹の子どもの面倒を見ている。",
+          "example_zh": "周末我在帮忙照看妹妹的孩子。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "检查判断病情或状况（写作“診る”）",
+          "example_ja": "喉が痛かったので、病院で先生に診てもらった。",
+          "example_zh": "喉咙疼，所以去医院让医生看了看。"
+        },
+        {
+          "stage": "语法虚化",
+          "sense_zh": "接在“て形”后，表示先尝试一下看结果（写假名）",
+          "example_ja": "このお菓子、おいしいから食べてみて。",
+          "example_zh": "这个点心很好吃，你尝尝看。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0016",
+      "source_fact_id": "vs_0016",
+      "headword": "おく",
+      "reading": "おく",
+      "core_image_zh": "把对象稳妥安放在某个位置并保持原状，由此引申为“预先安排妥当，供后续使用”的图式。",
+      "extensions": [
+        {
+          "stage": "物理本义",
+          "sense_zh": "把物品放到桌面、架子等具体位置",
+          "example_ja": "鍵を玄関の棚の上に置いた。",
+          "example_zh": "把钥匙放在了玄关的架子上。"
+        },
+        {
+          "stage": "空间引申",
+          "sense_zh": "在空间或人际间留出间隔、设立据点",
+          "example_ja": "前の席とは少し間隔を置いて座ってください。",
+          "example_zh": "请和前排座位保持一点间隔坐下。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "把重点、信任或重心安放在某处",
+          "example_ja": "この講座は会話の練習に重点を置いている。",
+          "example_zh": "这门课程把重点放在会话练习上。"
+        },
+        {
+          "stage": "语法虚化",
+          "sense_zh": "接在“て形”后，表示提前准备妥当或维持现状（写假名）",
+          "example_ja": "明日早いので、今のうちに荷物を準備しておく。",
+          "example_zh": "明天起得早，趁现在先把行李准备好。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0017",
+      "source_fact_id": "vs_0017",
+      "headword": "から",
+      "reading": "から",
+      "core_image_zh": "像一支指向前方的箭头，标示运动、变化、时间或逻辑推导的“起点・出发点”（无论空间、时间还是原因，都是“从这里往后推”）。",
+      "extensions": [
+        {
+          "stage": "物理本义",
+          "sense_zh": "表示空间移动的出发点",
+          "example_ja": "駅から学校まで歩いて十分かかる。",
+          "example_zh": "从车站走到学校需要十分钟。"
+        },
+        {
+          "stage": "空间引申",
+          "sense_zh": "表示时间段或顺序的起始点",
+          "example_ja": "午後の授業は一時半から始まります。",
+          "example_zh": "下午的课从一点半开始。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "表示原料、构成或判断的来源",
+          "example_ja": "豆腐は大豆から作られている。",
+          "example_zh": "豆腐是用大豆做成的。"
+        },
+        {
+          "stage": "语法虚化",
+          "sense_zh": "接在句子或谓语后，引出原因或理由（因为……）",
+          "example_ja": "雨が降っているから、傘を持って行ってね。",
+          "example_zh": "正在下雨呢，带上伞再走吧。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0018",
+      "source_fact_id": "vs_0018",
+      "headword": "まで",
+      "reading": "まで",
+      "core_image_zh": "像一条沿路径向前延伸、最终停在边界线上的线段，标示动作、状态或程度的“终点・到达上限”。",
+      "extensions": [
+        {
+          "stage": "物理本义",
+          "sense_zh": "表示空间移动最终抵达的终点",
+          "example_ja": "今日は図書館の前まで自転車で行った。",
+          "example_zh": "今天骑自行车到了图书馆门前。"
+        },
+        {
+          "stage": "空间引申",
+          "sense_zh": "表示动作或状态持续到达的截止时间",
+          "example_ja": "昨夜は夜中の十二時まで起きていた。",
+          "example_zh": "昨晚一直熬夜到半夜十二点。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "表示范围扩展至极端程度（甚至连……都）",
+          "example_ja": "忙しいのに、そこまで手伝ってくれてありがとう。",
+          "example_zh": "你那么忙，甚至还帮我做到这一步，谢谢你。"
+        },
+        {
+          "stage": "常见搭配",
+          "sense_zh": "与“から”成对呼应，标出完整起止区间",
+          "example_ja": "この店は朝九時から夜八時まで開いている。",
+          "example_zh": "这家店从早上九点开到晚上八点。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0019",
+      "source_fact_id": "vs_0019",
+      "headword": "より",
+      "reading": "より",
+      "core_image_zh": "在心理天平上先锚定一个“参照起点”，再从这个起点向外偏出或拉出高低差别的图式（与“から”同源感相通，但侧重对比基准与书面起点）。",
+      "extensions": [
+        {
+          "stage": "物理本义",
+          "sense_zh": "书面正式表达中标示时间或场所的起点",
+          "example_ja": "式は午後二時より講堂で執り行われます。",
+          "example_zh": "仪式将于下午两点起在礼堂举行。"
+        },
+        {
+          "stage": "空间引申",
+          "sense_zh": "设立比较基准点，引出“比……”的差别",
+          "example_ja": "電車で行くより、バスの方が安い。",
+          "example_zh": "比起坐电车，坐公交更便宜。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "与“ほか”和否定词呼应，表示“除了……别无他法”",
+          "example_ja": "こうなったら、自分でやってみるよりほかはない。",
+          "example_zh": "事已至此，除了自己试一试之外别无他法。"
+        },
+        {
+          "stage": "常见搭配",
+          "sense_zh": "与“ずっと／少し”搭配，强化比较的程度差",
+          "example_ja": "今年の夏は去年よりずっと暑い。",
+          "example_zh": "今年夏天比去年热得多。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "vs_0020",
+      "source_fact_id": "vs_0020",
+      "headword": "ほど",
+      "reading": "ほど",
+      "core_image_zh": "在标尺上画出一段“大致幅度・极限刻度”，用来衡量数量规模，或借具体画面标定某种抽象程度（核心感：到“这个刻度”为止）。",
+      "extensions": [
+        {
+          "stage": "物理本义",
+          "sense_zh": "接在数量词后，表示大致估算的幅度（大约、左右）",
+          "example_ja": "駅まではここから歩いて五分ほどの距離です。",
+          "example_zh": "从这里走到车站大约五分钟的路程。"
+        },
+        {
+          "stage": "空间引申",
+          "sense_zh": "用夸张画面标定程度高到“几乎……的地步”",
+          "example_ja": "昨日は声が出ないほど笑った。",
+          "example_zh": "昨天笑到连声音都发不出来了。"
+        },
+        {
+          "stage": "抽象隐喻",
+          "sense_zh": "接否定形式，表示“没有达到……那个刻度”",
+          "example_ja": "この問題は見かけほど難しくない。",
+          "example_zh": "这道题没有表面看起来那么难。"
+        },
+        {
+          "stage": "常见搭配",
+          "sense_zh": "构成“〜ば〜ほど”，表示随着基准递增结果同步增强",
+          "example_ja": "日本語は勉強すればするほど面白くなる。",
+          "example_zh": "日语越学越有意思。"
+        }
+      ],
+      "etymology_tier": "unknown",
+      "anchor_ref": "",
       "pipeline_status": "rewritten",
       "qa_status": "verified",
       "deprecated": false

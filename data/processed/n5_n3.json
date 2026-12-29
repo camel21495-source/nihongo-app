@@ -1,8 +1,8 @@
 {
   "pack_name": "n5_n3",
-  "pack_version": "1.1.0",
+  "pack_version": "1.2.0",
   "schema_version": 1,
-  "updated_at": "2026-12-29T10:51:28.767540+00:00",
+  "updated_at": "2026-12-29T11:24:55.204567+00:00",
   "license_notice": "原创讲解/例句/题库 CC BY-NC-SA 4.0；第三方开源底库保留原协议（见 docs/SOURCES.md）；绝不包含商业版权词典。",
   "items": [
     {
@@ -915,6 +915,6468 @@
       ],
       "etymology_tier": "compound_analysis",
       "etymology_note": "复合词：由「朝（早晨）」与「ごはん（饭／餐食）」组合而成，表示早饭。",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000013",
+      "source_fact_id": "w_000013",
+      "headword": "明後日",
+      "reading": "あさって",
+      "furigana": [
+        {
+          "ruby": "明後日",
+          "rt": "あさって"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adv",
+        "adj-no"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "后天；（方向等）跑偏、不相干",
+      "senses": [
+        {
+          "gloss_zh": "后天",
+          "register": "日常通用",
+          "occasion_zh": "日常口语与一般书面中指明天的下一天，可直接作名词或时间副词（不加「に」）。注意正式场合或新闻里有时读作「みょうごにち」，但日常几乎都读「あさって」。",
+          "example": {
+            "ja": "明後日は友達と映画を見に行く予定です。",
+            "zh": "后天我打算和朋友去看电影。"
+          }
+        },
+        {
+          "gloss_zh": "（方向等）跑偏、不相干",
+          "register": "口语常见",
+          "occasion_zh": "常见搭配「明後日の方を向く（看向毫不相干的方向）」「明後日の返事（答非所问）」，作连体修饰（adj-no）时带幽默或吐槽感，表示完全偏离正题。",
+          "example": {
+            "ja": "質問したのに、彼は明後日の方を向いて笑った。",
+            "zh": "我明明问了他问题，他却把头扭向别处笑了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "明後日は友達と映画を見に行く予定です。",
+          "zh": "后天我打算和朋友去看电影。"
+        },
+        {
+          "ja": "質問したのに、彼は明後日の方を向いて笑った。",
+          "zh": "我明明问了他问题，他却把头扭向别处笑了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "明",
+          "kvg_id": "kvg:kanji_0660e",
+          "stroke_count": 8
+        },
+        {
+          "kanji": "後",
+          "kvg_id": "kvg:kanji_05f8c",
+          "stroke_count": 9
+        },
+        {
+          "kanji": "日",
+          "kvg_id": "kvg:kanji_065e5",
+          "stroke_count": 4
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由早期读音「あさて（asate）」促音化演变为「あさって」；汉字写法「明後日」借自同义汉语音读词「みょうごにち（myōgonichi）」。",
+      "anchor_ref": "kaikki:ja:明後日|https://en.wiktionary.org/wiki/%E6%98%8E%E5%BE%8C%E6%97%A5#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000014",
+      "source_fact_id": "w_000014",
+      "headword": "足",
+      "reading": "あし",
+      "furigana": [
+        {
+          "ruby": "足",
+          "rt": "あし"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "脚、足部；腿；家具的脚；代步工具、脚步",
+      "senses": [
+        {
+          "gloss_zh": "脚、足部",
+          "register": "日常通用",
+          "occasion_zh": "指脚踝以下的脚部（日常也常泛指整条腿）。描述走路后酸痛常说「足が痛い」「足が疲れる」。与中文不同，日语「足」常同时覆盖脚和腿。",
+          "example": {
+            "ja": "長い時間歩いたので、足が痛くなりました。",
+            "zh": "因为走了很久，脚疼起来了。"
+          }
+        },
+        {
+          "gloss_zh": "腿；家具的脚",
+          "register": "日常通用",
+          "kanji_note": "脚",
+          "occasion_zh": "现代公用文与出版规范中，强调大腿、小腿等支撑部位及桌椅的腿时常用「脚」，脚踝以下用「足」；不过日常书写混用「足」也很常见。",
+          "example": {
+            "ja": "このテーブルの脚は少しぐらついています。",
+            "zh": "这张桌子的腿有点摇晃。"
+          }
+        },
+        {
+          "gloss_zh": "代步工具、脚步",
+          "register": "固定搭配",
+          "occasion_zh": "常见于「足がある/ない（有没有交通工具）」「足を運ぶ（亲自前往）」「足が遠のく（渐渐不常去了）」等惯用表达，多作主语或宾语搭配特定动词。",
+          "example": {
+            "ja": "台風で電車が止まり、通勤の足がなくなりました。",
+            "zh": "因为台风电车停运，没有上班的交通工具了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "長い時間歩いたので、足が痛くなりました。",
+          "zh": "因为走了很久，脚疼起来了。"
+        },
+        {
+          "ja": "このテーブルの脚は少しぐらついています。",
+          "zh": "这张桌子的腿有点摇晃。"
+        },
+        {
+          "ja": "台風で電車が止まり、通勤の足がなくなりました。",
+          "zh": "因为台风电车停运，没有上班的交通工具了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "足",
+          "kvg_id": "kvg:kanji_08db3",
+          "stroke_count": 7
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上代日语「足（asi）」，一般认为与古语表示脚、腿的「足（a）」同源或由其派生。",
+      "anchor_ref": "kaikki:ja:あし|https://en.wiktionary.org/wiki/%E3%81%82%E3%81%97#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000015",
+      "source_fact_id": "w_000015",
+      "headword": "明日",
+      "reading": "あした",
+      "furigana": [
+        {
+          "ruby": "明日",
+          "rt": "あした"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adv"
+      ],
+      "pitch_accent": "3",
+      "word_layer": "wago",
+      "meaning_zh": "明天；未来、今后",
+      "senses": [
+        {
+          "gloss_zh": "明天",
+          "register": "日常通用",
+          "occasion_zh": "日常对话最常用的读法是「あした」。作时间副词时通常不加「に」（如「明日行きます」）。注意「明日」在新闻、广播或礼貌书面语中常读「あす」，极正式场合读「みょうにち」。",
+          "example": {
+            "ja": "明日は朝から会議があるので、早く寝ます。",
+            "zh": "明天一早有会议，所以我要早点睡。"
+          }
+        },
+        {
+          "gloss_zh": "未来、今后",
+          "register": "书面正式",
+          "occasion_zh": "常以「日本の明日」「明るい明日」等比喻用法指未来的日子或前景，前面多接名词＋「の」或形容词。",
+          "example": {
+            "ja": "若い世代が、この町の明日を作っていきます。",
+            "zh": "年轻一代将创造这座城市的未来。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "明日は朝から会議があるので、早く寝ます。",
+          "zh": "明天一早有会议，所以我要早点睡。"
+        },
+        {
+          "ja": "若い世代が、この町の明日を作っていきます。",
+          "zh": "年轻一代将创造这座城市的未来。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "明",
+          "kvg_id": "kvg:kanji_0660e",
+          "stroke_count": 8
+        },
+        {
+          "kanji": "日",
+          "kvg_id": "kvg:kanji_065e5",
+          "stroke_count": 4
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "原指「次日清晨（あした）」，与「朝（あさ）」同源，后词义扩展为「明天」；汉字写法「明日」借自汉语。",
+      "anchor_ref": "kaikki:ja:明日|https://en.wiktionary.org/wiki/%E6%98%8E%E6%97%A5#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000016",
+      "source_fact_id": "w_000016",
+      "headword": "彼処",
+      "reading": "あそこ",
+      "furigana": [
+        {
+          "ruby": "彼処",
+          "rt": "あそこ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "pn",
+        "n"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "那里、那儿（远指）；老地方、那种地步",
+      "senses": [
+        {
+          "gloss_zh": "那里、那儿（远指）",
+          "register": "日常通用",
+          "occasion_zh": "こそあど远指代词，指离说话人与听话人都较远的场所，也用于双方都知道的地点。现代几乎总写作假名「あそこ」，汉字「彼処」只偶见于文学作品；礼貌场合改用「あちら」。",
+          "example": {
+            "ja": "あそこにある白い建物が図書館です。",
+            "zh": "那边的那栋白色建筑是图书馆。"
+          }
+        },
+        {
+          "gloss_zh": "老地方、那种地步",
+          "register": "口语常见",
+          "occasion_zh": "用于指代谈话双方心照不宣的场所，或表示事情发展到的程度（如「あそこまで言われたら」），带有默契或强调语气。",
+          "example": {
+            "ja": "仕事が終わったら、いつものあそこで待ち合わせよう。",
+            "zh": "下班后就在老地方碰头吧。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "あそこにある白い建物が図書館です。",
+          "zh": "那边的那栋白色建筑是图书馆。"
+        },
+        {
+          "ja": "仕事が終わったら、いつものあそこで待ち合わせよう。",
+          "zh": "下班后就在老地方碰头吧。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "彼",
+          "kvg_id": "kvg:kanji_05f7c",
+          "stroke_count": 8
+        },
+        {
+          "kanji": "処",
+          "kvg_id": "kvg:kanji_051e6",
+          "stroke_count": 5
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由古语「あしこ（ashiko）」音变而来，「あそこ」这一形式在平安时代后期的文献中已见使用。",
+      "anchor_ref": "kaikki:ja:あそこ|https://en.wiktionary.org/wiki/%E3%81%82%E3%81%9D%E3%81%93#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000017",
+      "source_fact_id": "w_000017",
+      "headword": "遊ぶ",
+      "reading": "あそぶ",
+      "furigana": [
+        {
+          "ruby": "遊",
+          "rt": "あそ"
+        },
+        {
+          "ruby": "ぶ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v5b",
+        "vi"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "玩、游玩、消遣；闲置、空闲无事；逛逛、串门拜访",
+      "senses": [
+        {
+          "gloss_zh": "玩、游玩、消遣",
+          "register": "日常通用",
+          "occasion_zh": "五段バ行自动词，常配「～で遊ぶ（在某处玩）」或「～と遊ぶ（和某人玩）」。注意中文「玩游戏/玩手机」在日语里常说「ゲームをする」，不一定用「遊ぶ」。",
+          "example": {
+            "ja": "日曜日は公園で子供と楽しく遊びました。",
+            "zh": "周日我和孩子在公园里玩得很开心。"
+          }
+        },
+        {
+          "gloss_zh": "闲置、空闲无事",
+          "register": "口语常见",
+          "occasion_zh": "表示人暂时无事或无业，或指物品、空间等闲置不用，如「遊んでいる部屋（空着的房间）」「使わずに遊んでいる」。",
+          "example": {
+            "ja": "使わずに遊んでいる自転車を兄に譲った。",
+            "zh": "我把一直闲置不用的自行车送给了哥哥。"
+          }
+        },
+        {
+          "gloss_zh": "逛逛、串门拜访",
+          "register": "日常通用",
+          "occasion_zh": "常用「～へ/に遊びに行く」「～に遊びに来る」，语气轻松亲切，也可用于成年人之间聚餐逛街或邀请朋友来家里做客。",
+          "example": {
+            "ja": "今度の連休に、ぜひうちへ遊びに来てください。",
+            "zh": "下次连休请一定来我家玩呀。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "日曜日は公園で子供と楽しく遊びました。",
+          "zh": "周日我和孩子在公园里玩得很开心。"
+        },
+        {
+          "ja": "使わずに遊んでいる自転車を兄に譲った。",
+          "zh": "我把一直闲置不用的自行车送给了哥哥。"
+        },
+        {
+          "ja": "今度の連休に、ぜひうちへ遊びに来てください。",
+          "zh": "下次连休请一定来我家玩呀。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "遊",
+          "kvg_id": "kvg:kanji_0904a",
+          "stroke_count": 12
+        },
+        {
+          "kanji": "ぶ",
+          "kvg_id": "kvg:kanji_03076",
+          "stroke_count": 6
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上代日语及原始日语词形 *asonpu，在《古事记》（712年）中已有用例。",
+      "anchor_ref": "kaikki:ja:遊ぶ|https://en.wiktionary.org/wiki/%E9%81%8A%E3%81%B6#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000018",
+      "source_fact_id": "w_000018",
+      "headword": "暖かい",
+      "reading": "あたたかい",
+      "furigana": [
+        {
+          "ruby": "暖",
+          "rt": "あたた"
+        },
+        {
+          "ruby": "かい"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "4",
+      "word_layer": "wago",
+      "meaning_zh": "（气候、空气等）暖和的；（食物、手感、人心）温暖的",
+      "senses": [
+        {
+          "gloss_zh": "（气候、空气等）暖和的",
+          "register": "日常通用",
+          "occasion_zh": "「暖かい」专指气温、天气、季节、房间空气或衣物带来的整体暖意。反义词是「寒い」。口语中常缩读为「あったかい」。",
+          "example": {
+            "ja": "今日は春のように暖かくて、散歩にぴったりです。",
+            "zh": "今天像春天一样暖和，很适合散步。"
+          }
+        },
+        {
+          "gloss_zh": "（食物、手感、人心）温暖的",
+          "register": "日常通用",
+          "kanji_note": "温かい",
+          "occasion_zh": "指饭菜、饮品、体温、水等具体物体的温热，以及「温かい言葉」「温かい家庭」等情感上的温情时，规范写作「温かい」。温度上的反义词通常是「冷たい」。",
+          "example": {
+            "ja": "寒い夜に飲む温かいスープはおいしいですね。",
+            "zh": "寒冷的夜晚喝一碗热乎乎的汤真好喝啊。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "今日は春のように暖かくて、散歩にぴったりです。",
+          "zh": "今天像春天一样暖和，很适合散步。"
+        },
+        {
+          "ja": "寒い夜に飲む温かいスープはおいしいですね。",
+          "zh": "寒冷的夜晚喝一碗热乎乎的汤真好喝啊。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "暖",
+          "kvg_id": "kvg:kanji_06696",
+          "stroke_count": 13
+        },
+        {
+          "kanji": "か",
+          "kvg_id": "kvg:kanji_0304b",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由较早的形容动词「あたたか」用法演变而来，词根「あたた」与他动词「温める」、自动词「温まる」同源。",
+      "anchor_ref": "kaikki:ja:あたたかい|https://en.wiktionary.org/wiki/%E3%81%82%E3%81%9F%E3%81%9F%E3%81%8B%E3%81%84#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000019",
+      "source_fact_id": "w_000019",
+      "headword": "頭",
+      "reading": "あたま",
+      "furigana": [
+        {
+          "ruby": "頭",
+          "rt": "あたま"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "3,2",
+      "word_layer": "wago",
+      "meaning_zh": "头、脑袋；头脑、智力、思维；开头、顶部",
+      "senses": [
+        {
+          "gloss_zh": "头、脑袋",
+          "register": "日常通用",
+          "occasion_zh": "指身体脖子以上的头部，常见搭配「頭が痛い（头疼）」「頭を洗う（洗头）」。与中文不同，也常直接指代发型的“头”。",
+          "example": {
+            "ja": "昨日から少し頭が痛くて、薬を飲みました。",
+            "zh": "从昨天起头有点疼，就吃了药。"
+          }
+        },
+        {
+          "gloss_zh": "头脑、智力、思维",
+          "register": "日常通用",
+          "occasion_zh": "表示聪明程度、脑筋或记忆力，常用「頭がいい（聪明）」「頭を使う（动脑筋）」「頭に残る（记忆犹新）」。",
+          "example": {
+            "ja": "彼女は頭が良くて、説明がとても分かりやすい。",
+            "zh": "她很聪明，讲解特别容易听懂。"
+          }
+        },
+        {
+          "gloss_zh": "开头、顶部",
+          "register": "口语常见",
+          "occasion_zh": "用于表示月日、队伍或事物的开头与顶端，如「来月の頭（下个月初）」「列の頭（队首）」。",
+          "example": {
+            "ja": "次の会議は来月の頭に行う予定です。",
+            "zh": "下次会议计划在下个月初举行。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "昨日から少し頭が痛くて、薬を飲みました。",
+          "zh": "从昨天起头有点疼，就吃了药。"
+        },
+        {
+          "ja": "彼女は頭が良くて、説明がとても分かりやすい。",
+          "zh": "她很聪明，讲解特别容易听懂。"
+        },
+        {
+          "ja": "次の会議は来月の頭に行う予定です。",
+          "zh": "下次会议计划在下个月初举行。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "頭",
+          "kvg_id": "kvg:kanji_0982d",
+          "stroke_count": 16
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000020",
+      "source_fact_id": "w_000020",
+      "headword": "新しい",
+      "reading": "あたらしい",
+      "furigana": [
+        {
+          "ruby": "新",
+          "rt": "あたら"
+        },
+        {
+          "ruby": "しい"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "4",
+      "word_layer": "wago",
+      "meaning_zh": "新的、刚买/刚做的；新鲜的、新颖的",
+      "senses": [
+        {
+          "gloss_zh": "新的、刚买/刚做的",
+          "register": "日常通用",
+          "occasion_zh": "最常用的“新”，修饰物品、地方、关系或经历，如「新しい靴」「新しい友達」。反义词是「古い」。",
+          "example": {
+            "ja": "来月から新しい会社で働くことになりました。",
+            "zh": "下个月起我要在新公司工作了。"
+          }
+        },
+        {
+          "gloss_zh": "新鲜的、新颖的",
+          "register": "日常通用",
+          "occasion_zh": "用于食材新鲜度（比汉源词「新鮮な」更口语）或想法、设计富有新意，如「新しい魚」「新しいアイデア」。",
+          "example": {
+            "ja": "この魚は朝とれたばかりで、とても新しいです。",
+            "zh": "这条鱼是早上刚捕的，非常新鲜。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "来月から新しい会社で働くことになりました。",
+          "zh": "下个月起我要在新公司工作了。"
+        },
+        {
+          "ja": "この魚は朝とれたばかりで、とても新しいです。",
+          "zh": "这条鱼是早上刚捕的，非常新鲜。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "新",
+          "kvg_id": "kvg:kanji_065b0",
+          "stroke_count": 13
+        },
+        {
+          "kanji": "し",
+          "kvg_id": "kvg:kanji_03057",
+          "stroke_count": 1
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "上代日语原形为「新たし（aratashi）」，由「新た（arata）」加形容词后缀「し」构成，后经音位换位演变为「あたらしい」。",
+      "anchor_ref": "kaikki:ja:新しい|https://en.wiktionary.org/wiki/%E6%96%B0%E3%81%97%E3%81%84#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000021",
+      "source_fact_id": "w_000021",
+      "headword": "彼方",
+      "reading": "あちら",
+      "furigana": [
+        {
+          "ruby": "彼方",
+          "rt": "あちら"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "pn"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "那边、那个方向（礼貌）；那位、对方（礼貌）",
+      "senses": [
+        {
+          "gloss_zh": "那边、那个方向（礼貌）",
+          "register": "礼貌表达",
+          "occasion_zh": "こそあど远指代词，既可指方向也可作「あそこ」的礼貌说法，常见于店员与职场引导。现代通常写假名「あちら」，口语常略读「あっち」。注意汉字「彼方」另读「かなた」，意为“远方/彼端”。",
+          "example": {
+            "ja": "お手洗いは、あちらの階段の右側にございます。",
+            "zh": "洗手间在那边楼梯的右侧。"
+          }
+        },
+        {
+          "gloss_zh": "那位、对方（礼貌）",
+          "register": "礼貌表达",
+          "occasion_zh": "用于礼貌地指代远处的人或谈话中的第三方/对方公司，如「あちらの方（那位先生/女士）」「あちらのご都合（对方的时间安排）」。",
+          "example": {
+            "ja": "あちらの方が、今日の会議の担当者です。",
+            "zh": "那位就是今天会议的负责人。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "お手洗いは、あちらの階段の右側にございます。",
+          "zh": "洗手间在那边楼梯的右侧。"
+        },
+        {
+          "ja": "あちらの方が、今日の会議の担当者です。",
+          "zh": "那位就是今天会议的负责人。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "彼",
+          "kvg_id": "kvg:kanji_05f7c",
+          "stroke_count": 8
+        },
+        {
+          "kanji": "方",
+          "kvg_id": "kvg:kanji_065b9",
+          "stroke_count": 4
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由古语远指词「あち（achi）」与表示概数或范围的后缀「ら」组合而成。",
+      "anchor_ref": "kaikki:ja:あちら|https://en.wiktionary.org/wiki/%E3%81%82%E3%81%A1%E3%82%89#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000022",
+      "source_fact_id": "w_000022",
+      "headword": "厚い",
+      "reading": "あつい",
+      "furigana": [
+        {
+          "ruby": "厚",
+          "rt": "あつ"
+        },
+        {
+          "ruby": "い"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "（书、墙、衣服等）厚的；（情谊、信任、招待）深厚的、热情的",
+      "senses": [
+        {
+          "gloss_zh": "（书、墙、衣服等）厚的",
+          "register": "日常通用",
+          "occasion_zh": "描述物体前后、上下两面距离大，如「厚い本」「厚いコート」。反义词是「薄い」。口语中常说「分厚い」。声调为平板型，靠声调可与同音的「暑い」「熱い」区分。",
+          "example": {
+            "ja": "冬は風が強いので、厚いコートを着て出かけます。",
+            "zh": "冬天风大，所以穿着厚外套出门。"
+          }
+        },
+        {
+          "gloss_zh": "（情谊、信任、招待）深厚的、热情的",
+          "register": "书面正式",
+          "occasion_zh": "形容信赖、人情、款待或信仰深厚时常用「厚い」（如「厚い信頼」「もてなしが厚い」）。表外异体用字「篤い」多用于「信仰が篤い」「情に篤い」「志が篤い」「病が篤い」等郑重书面语境，与「信頼」搭配时按常规写作「厚い」。",
+          "example": {
+            "ja": "彼は長年の努力で、上司から厚い信頼を得ている。",
+            "zh": "他凭借多年的努力，赢得了上司深厚的信任。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "冬は風が強いので、厚いコートを着て出かけます。",
+          "zh": "冬天风大，所以穿着厚外套出门。"
+        },
+        {
+          "ja": "彼は長年の努力で、上司から厚い信頼を得ている。",
+          "zh": "他凭借多年的努力，赢得了上司深厚的信任。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "厚",
+          "kvg_id": "kvg:kanji_0539a",
+          "stroke_count": 9
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上代日语及原始日语词形 *atu，声调为平板型（0），与中高型（2）的「暑い」「熱い」区分。",
+      "anchor_ref": "kaikki:ja:あつい|https://en.wiktionary.org/wiki/%E3%81%82%E3%81%A4%E3%81%84#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000023",
+      "source_fact_id": "w_000023",
+      "headword": "暑い",
+      "reading": "あつい",
+      "furigana": [
+        {
+          "ruby": "暑",
+          "rt": "あつ"
+        },
+        {
+          "ruby": "い"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "（天气、气候、室内）炎热的",
+      "senses": [
+        {
+          "gloss_zh": "（天气、气候、室内）炎热的",
+          "register": "日常通用",
+          "occasion_zh": "专指气温、天气、季节或房间让人感到闷热难耐。反义词是「寒い」。注意不可用来形容烫嘴的茶水或发烫的物体（那要用「熱い」）。",
+          "example": {
+            "ja": "今年の夏はとても暑くて、毎日エアコンをつけています。",
+            "zh": "今年夏天非常炎热，每天都开着空调。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "今年の夏はとても暑くて、毎日エアコンをつけています。",
+          "zh": "今年夏天非常炎热，每天都开着空调。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "暑",
+          "kvg_id": "kvg:kanji_06691",
+          "stroke_count": 12
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上代日语及原始日语词形 *atu，声调为中高型（2），与平板型（0）的「厚い」区分。",
+      "anchor_ref": "kaikki:ja:あつい|https://en.wiktionary.org/wiki/%E3%81%82%E3%81%A4%E3%81%84#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000024",
+      "source_fact_id": "w_000024",
+      "headword": "熱い",
+      "reading": "あつい",
+      "furigana": [
+        {
+          "ruby": "熱",
+          "rt": "あつ"
+        },
+        {
+          "ruby": "い"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "（物体、水、食物）烫的、很热的；热烈的、充满激情的",
+      "senses": [
+        {
+          "gloss_zh": "（物体、水、食物）烫的、很热的",
+          "register": "日常通用",
+          "occasion_zh": "专指接触到的物体表面、汤水、食物、体温等温度高到发烫。反义词是「冷たい」。形容整体气温炎热时改用「暑い」。",
+          "example": {
+            "ja": "このお茶は熱いので、気をつけて飲んでください。",
+            "zh": "这杯茶很烫，请小心喝。"
+          }
+        },
+        {
+          "gloss_zh": "热烈的、充满激情的",
+          "register": "口语常见",
+          "occasion_zh": "比喻强烈的感情、眼神、加油或讨论气氛，如「熱い思い（满腔热情）」「熱い視線（炙热的目光）」「熱い議論」。",
+          "example": {
+            "ja": "観客は選手たちに熱い声援を送りました。",
+            "zh": "观众们向选手们送上了热烈的加油声。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "このお茶は熱いので、気をつけて飲んでください。",
+          "zh": "这杯茶很烫，请小心喝。"
+        },
+        {
+          "ja": "観客は選手たちに熱い声援を送りました。",
+          "zh": "观众们向选手们送上了热烈的加油声。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "熱",
+          "kvg_id": "kvg:kanji_071b1",
+          "stroke_count": 15
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上代日语及原始日语词形 *atu，声调为中高型（2）。",
+      "anchor_ref": "kaikki:ja:あつい|https://en.wiktionary.org/wiki/%E3%81%82%E3%81%A4%E3%81%84#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000025",
+      "source_fact_id": "w_000025",
+      "headword": "後",
+      "reading": "あと",
+      "furigana": [
+        {
+          "ruby": "後",
+          "rt": "あと"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adj-no",
+        "adv"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "之后、以后、后面；再（过）、还剩；后续、剩下的部分",
+      "senses": [
+        {
+          "gloss_zh": "之后、以后、后面",
+          "register": "日常通用",
+          "occasion_zh": "常用句型为「名词＋の後（で）」「动词た形＋後（で）」，表示在某事完成之后。反义词是「前」。注意「後」在「午後」「最後」等汉源词中读「ご」，书面语里还可读「のち」。",
+          "example": {
+            "ja": "食事の後で、いっしょにコーヒーを飲みましょう。",
+            "zh": "饭后我们一起去喝咖啡吧。"
+          }
+        },
+        {
+          "gloss_zh": "再（过）、还剩",
+          "register": "日常通用",
+          "occasion_zh": "直接放在数量词前作副词用，表示剩余的数量或时间，如「あと五分（再过五分钟）」「あと二つ（还剩两个）」。此义通常写作假名「あと」。",
+          "example": {
+            "ja": "駅までは、あと十分くらい歩けば着きます。",
+            "zh": "去车站的话，再走大概十分钟就能到。"
+          }
+        },
+        {
+          "gloss_zh": "后续、剩下的部分",
+          "register": "口语常见",
+          "occasion_zh": "指接下来的工作、安排或尚未处理的部分，如「後は任せてください（剩下的交给我）」「後で片づける（待会儿收拾）」。",
+          "example": {
+            "ja": "準備はだいたい終わったので、後は待つだけです。",
+            "zh": "准备大致完成了，剩下的就只有等了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "食事の後で、いっしょにコーヒーを飲みましょう。",
+          "zh": "饭后我们一起去喝咖啡吧。"
+        },
+        {
+          "ja": "駅までは、あと十分くらい歩けば着きます。",
+          "zh": "去车站的话，再走大概十分钟就能到。"
+        },
+        {
+          "ja": "準備はだいたい終わったので、後は待つだけです。",
+          "zh": "准备大致完成了，剩下的就只有等了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "後",
+          "kvg_id": "kvg:kanji_05f8c",
+          "stroke_count": 9
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000026",
+      "source_fact_id": "w_000026",
+      "headword": "貴方",
+      "reading": "あなた",
+      "furigana": [
+        {
+          "ruby": "貴方",
+          "rt": "あなた"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "pn"
+      ],
+      "pitch_accent": "2,1",
+      "word_layer": "wago",
+      "meaning_zh": "你、您（慎用）；老公、亲爱的（妻呼夫）",
+      "senses": [
+        {
+          "gloss_zh": "你、您（慎用）",
+          "register": "日常通用",
+          "occasion_zh": "教科书常译为“你”，但实际日语中对认识的人（尤其长辈、上司、客户）直接叫「あなた」容易显得疏离甚至失礼；知道姓名时应叫「姓氏＋さん」或职务。多见于问卷、广告或不知对方姓名的泛指场景。",
+          "example": {
+            "ja": "あなたが一番好きな季節はいつですか。",
+            "zh": "你最喜欢的季节是什么时候？"
+          }
+        },
+        {
+          "gloss_zh": "老公、亲爱的（妻呼夫）",
+          "register": "口语常见",
+          "occasion_zh": "部分家庭中妻子对丈夫的亲切称呼（多见于影视文学或年长一代），现代年轻夫妻也常直接互称名字。",
+          "example": {
+            "ja": "あなた、そろそろ晩ご飯ができますよ。",
+            "zh": "亲爱的，晚饭快做好啦。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "あなたが一番好きな季節はいつですか。",
+          "zh": "你最喜欢的季节是什么时候？"
+        },
+        {
+          "ja": "あなた、そろそろ晩ご飯ができますよ。",
+          "zh": "亲爱的，晚饭快做好啦。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "貴",
+          "kvg_id": "kvg:kanji_08cb4",
+          "stroke_count": 12
+        },
+        {
+          "kanji": "方",
+          "kvg_id": "kvg:kanji_065b9",
+          "stroke_count": 4
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由远指成分「あ」（同「あれ」「あそこ」）等复合演变而来，现代通常写作假名「あなた」。",
+      "anchor_ref": "kaikki:ja:あなた|https://en.wiktionary.org/wiki/%E3%81%82%E3%81%AA%E3%81%9F#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000027",
+      "source_fact_id": "w_000027",
+      "headword": "兄",
+      "reading": "あに",
+      "furigana": [
+        {
+          "ruby": "兄",
+          "rt": "あに"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "（自己的）哥哥",
+      "senses": [
+        {
+          "gloss_zh": "（自己的）哥哥",
+          "register": "日常通用",
+          "occasion_zh": "谦称用法：对外人谈起自己的哥哥时说「兄」。直接呼唤自家哥哥一般用「お兄ちゃん」「お兄さん」，称呼别人的哥哥时须加尊称说「お兄さん」。",
+          "example": {
+            "ja": "私の兄は今、大阪の会社で働いています。",
+            "zh": "我哥哥现在在大阪的公司工作。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "私の兄は今、大阪の会社で働いています。",
+          "zh": "我哥哥现在在大阪的公司工作。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "兄",
+          "kvg_id": "kvg:kanji_05144",
+          "stroke_count": 5
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000028",
+      "source_fact_id": "w_000028",
+      "headword": "姉",
+      "reading": "あね",
+      "furigana": [
+        {
+          "ruby": "姉",
+          "rt": "あね"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "（自己的）姐姐",
+      "senses": [
+        {
+          "gloss_zh": "（自己的）姐姐",
+          "register": "日常通用",
+          "occasion_zh": "谦称用法：对外人提及自己的姐姐时用「姉」。直接叫自家姐姐常用「お姉ちゃん」「お姉さん」，称呼别人的姐姐则用「お姉さん」。声调为平板型（0），与「兄（1）」不同。",
+          "example": {
+            "ja": "姉は料理が得意で、よくお菓子を作ってくれます。",
+            "zh": "我姐姐擅长做饭，经常给我做点心。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "姉は料理が得意で、よくお菓子を作ってくれます。",
+          "zh": "我姐姐擅长做饭，经常给我做点心。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "姉",
+          "kvg_id": "kvg:kanji_059c9",
+          "stroke_count": 8
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000029",
+      "source_fact_id": "w_000029",
+      "headword": "あの",
+      "reading": "あの",
+      "furigana": [],
+      "jlpt_level": "N5",
+      "pos": [
+        "int"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "那个……、嗯……（停顿迟疑）；请问、劳驾（搭话）",
+      "senses": [
+        {
+          "gloss_zh": "那个……、嗯……（停顿迟疑）",
+          "register": "口语常见",
+          "occasion_zh": "本词条为感叹词（int），在开口寻找措辞、犹豫或难以启齿时使用，口语中也常拉长作「あのう」「あのー」。注意区分作连体修饰的「あの（那个～，如「あの人」）」。",
+          "example": {
+            "ja": "あの、明日の予定を少し変更してもいいですか。",
+            "zh": "那个，明天的安排可以稍微调整一下吗？"
+          }
+        },
+        {
+          "gloss_zh": "请问、劳驾（搭话）",
+          "register": "日常通用",
+          "occasion_zh": "向陌生人问路、呼叫店员或礼貌打断对方时用于引起注意，常与「すみません」连用为「あの、すみません」。",
+          "example": {
+            "ja": "あの、駅へ行く道を教えていただけますか。",
+            "zh": "请问，能告诉我怎么去车站吗？"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "あの、明日の予定を少し変更してもいいですか。",
+          "zh": "那个，明天的安排可以稍微调整一下吗？"
+        },
+        {
+          "ja": "あの、駅へ行く道を教えていただけますか。",
+          "zh": "请问，能告诉我怎么去车站吗？"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "あ",
+          "kvg_id": "kvg:kanji_03042",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "の",
+          "kvg_id": "kvg:kanji_0306e",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "原由远指代词成分「あ」加属格助词「の」结合而成。",
+      "anchor_ref": "kaikki:ja:あの|https://en.wiktionary.org/wiki/%E3%81%82%E3%81%AE#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000030",
+      "source_fact_id": "w_000030",
+      "headword": "浴びる",
+      "reading": "あびる",
+      "furigana": [
+        {
+          "ruby": "浴",
+          "rt": "あ"
+        },
+        {
+          "ruby": "びる"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v1",
+        "vt"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "冲、淋、浇（水或淋浴）；沐浴（阳光、微风）；受到、遭到（批评、关注）",
+      "senses": [
+        {
+          "gloss_zh": "冲、淋、浇（水或淋浴）",
+          "register": "日常通用",
+          "occasion_zh": "一段他动词，表示液体从上方洒满全身或物体。最常见搭配为「シャワーを浴びる（冲澡/淋浴）」「水を浴びる（浇冷水）」。泡澡一般说「お風呂に入る」。",
+          "example": {
+            "ja": "朝起きてから、すぐに温かいシャワーを浴びました。",
+            "zh": "早上起床后，我立刻冲了个热水澡。"
+          }
+        },
+        {
+          "gloss_zh": "沐浴（阳光、微风）",
+          "register": "日常通用",
+          "occasion_zh": "以「～を浴びる」搭配阳光、光线或微风等自然元素，如「日光を浴びる（晒太阳）」。",
+          "example": {
+            "ja": "天気のいい日は、ベランダで日光を浴びています。",
+            "zh": "天气好的日子，我会在阳台上晒晒太阳。"
+          }
+        },
+        {
+          "gloss_zh": "受到、遭到（批评、关注）",
+          "register": "书面正式",
+          "occasion_zh": "引申为集中承受来自外界的言语、目光或评价，常见「批判を浴びる（遭到批评）」「注目を浴びる（备受瞩目）」「拍手を浴びる」。",
+          "example": {
+            "ja": "その新しい映画は、若い人たちから注目を浴びている。",
+            "zh": "那部新电影正受到年轻人们的广泛关注。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "朝起きてから、すぐに温かいシャワーを浴びました。",
+          "zh": "早上起床后，我立刻冲了个热水澡。"
+        },
+        {
+          "ja": "天気のいい日は、ベランダで日光を浴びています。",
+          "zh": "天气好的日子，我会在阳台上晒晒太阳。"
+        },
+        {
+          "ja": "その新しい映画は、若い人たちから注目を浴びている。",
+          "zh": "那部新电影正受到年轻人们的广泛关注。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "浴",
+          "kvg_id": "kvg:kanji_06d74",
+          "stroke_count": 10
+        },
+        {
+          "kanji": "び",
+          "kvg_id": "kvg:kanji_03073",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "る",
+          "kvg_id": "kvg:kanji_0308b",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自古典日语上二段活用动词「浴ぶ」，现代演变为一段动词「浴びる」。",
+      "anchor_ref": "kaikki:ja:浴びる|https://en.wiktionary.org/wiki/%E6%B5%B4%E3%81%B3%E3%82%8B#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000031",
+      "source_fact_id": "w_000031",
+      "headword": "危ない",
+      "reading": "あぶない",
+      "furigana": [
+        {
+          "ruby": "危",
+          "rt": "あぶ"
+        },
+        {
+          "ruby": "ない"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i",
+        "int"
+      ],
+      "pitch_accent": "0,3",
+      "word_layer": "wago",
+      "meaning_zh": "危险的、不安全的；小心！危险！（惊呼）",
+      "senses": [
+        {
+          "gloss_zh": "危险的、不安全的",
+          "register": "日常通用",
+          "occasion_zh": "表示存在受伤、事故或失败风险。与汉源词「危険な」近义，但「危ない」更口语直观，反义词常为「安全な」。口语中也常说「危ないところだった（好险差点出事）」。",
+          "example": {
+            "ja": "夜は道が暗いので、一人で歩くのは危ないです。",
+            "zh": "晚上路很黑，一个人走很危险。"
+          }
+        },
+        {
+          "gloss_zh": "小心！危险！（惊呼）",
+          "register": "口语常见",
+          "occasion_zh": "作为感叹词单独喊出，提醒他人避开眼前的危险（如车辆靠近、物品掉落），语气急促直接。",
+          "example": {
+            "ja": "危ない！自転車が後ろから来ていますよ。",
+            "zh": "小心！后面有自行车骑过来了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "夜は道が暗いので、一人で歩くのは危ないです。",
+          "zh": "晚上路很黑，一个人走很危险。"
+        },
+        {
+          "ja": "危ない！自転車が後ろから来ていますよ。",
+          "zh": "小心！后面有自行车骑过来了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "危",
+          "kvg_id": "kvg:kanji_05371",
+          "stroke_count": 6
+        },
+        {
+          "kanji": "な",
+          "kvg_id": "kvg:kanji_0306a",
+          "stroke_count": 4
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000032",
+      "source_fact_id": "w_000032",
+      "headword": "甘い",
+      "reading": "あまい",
+      "furigana": [
+        {
+          "ruby": "甘",
+          "rt": "あま"
+        },
+        {
+          "ruby": "い"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "甜的；淡的（盐少）；（对人）纵容的、宽松的；（想法）天真的；（声音、气氛）温柔甜美的",
+      "senses": [
+        {
+          "gloss_zh": "甜的；淡的（盐少）",
+          "register": "日常通用",
+          "occasion_zh": "形容糖果、水果、饮料等有甜味。也可搭配「塩が甘い」表示盐放得偏少、不够咸，这是学习者容易忽略的用法。反义词通常是「苦い」「辛い」。",
+          "example": {
+            "ja": "このいちごはとても甘くて、何もつけなくてもおいしい。",
+            "zh": "这颗草莓非常甜，什么都不蘸也很好吃。"
+          }
+        },
+        {
+          "gloss_zh": "（对人）纵容的、宽松的；（想法）天真的",
+          "register": "日常通用",
+          "occasion_zh": "常配助词「に」构成「～に甘い」，表示对某人过于心软或标准太松（如「子供に甘い」）；修饰判断、想法时意为“天真、不切实际”（如「考えが甘い」）。",
+          "example": {
+            "ja": "彼は弟に甘くて、何でも買ってあげます。",
+            "zh": "他很宠弟弟，什么都会给弟弟买。"
+          }
+        },
+        {
+          "gloss_zh": "（声音、气氛）温柔甜美的",
+          "register": "口语常见",
+          "occasion_zh": "形容声音、眼神、微笑或恋爱氛围温柔迷人，如「甘い声」「甘い雰囲気」。",
+          "example": {
+            "ja": "歌手の甘い声に、会場のみんなが聴き入っていた。",
+            "zh": "全场的观众都沉醉在歌手温柔甜美的嗓音里。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "このいちごはとても甘くて、何もつけなくてもおいしい。",
+          "zh": "这颗草莓非常甜，什么都不蘸也很好吃。"
+        },
+        {
+          "ja": "彼は弟に甘くて、何でも買ってあげます。",
+          "zh": "他很宠弟弟，什么都会给弟弟买。"
+        },
+        {
+          "ja": "歌手の甘い声に、会場のみんなが聴き入っていた。",
+          "zh": "全场的观众都沉醉在歌手温柔甜美的嗓音里。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "甘",
+          "kvg_id": "kvg:kanji_07518",
+          "stroke_count": 5
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自中古日语形容词「甘し（あまし）」，其终止形后来被连体形取代，演变为现代「甘い」。",
+      "anchor_ref": "kaikki:ja:甘い|https://en.wiktionary.org/wiki/%E7%94%98%E3%81%84#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000033",
+      "source_fact_id": "w_000033",
+      "headword": "余り",
+      "reading": "あまり",
+      "furigana": [
+        {
+          "ruby": "余",
+          "rt": "あま"
+        },
+        {
+          "ruby": "り"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adj-no",
+        "adv",
+        "adj-na",
+        "n-suf"
+      ],
+      "pitch_accent": "(形動)3,(副)3,1,0",
+      "word_layer": "wago",
+      "meaning_zh": "不太……、不怎么……（接否定）；剩余、剩下的东西；有余；过于……、太……",
+      "senses": [
+        {
+          "gloss_zh": "不太……、不怎么……（接否定）",
+          "register": "日常通用",
+          "occasion_zh": "N5 核心副词用法：后接否定形（如「あまり～ない」「あまり好きじゃない」），表示程度不高。几乎总写作假名「あまり」，口语常说「あんまり」。",
+          "example": {
+            "ja": "私は辛い食べ物が、あまり好きではありません。",
+            "zh": "我不太喜欢吃辣的食物。"
+          }
+        },
+        {
+          "gloss_zh": "剩余、剩下的东西；有余",
+          "register": "日常通用",
+          "occasion_zh": "作名词表示用完后多出来的部分（如「カレーの余り」），此时常写汉字「余り」。也可接在数量词后作后缀表示“……多”（如「十分余り」）。",
+          "example": {
+            "ja": "昨日作ったカレーの余りを、お昼に食べました。",
+            "zh": "我午饭吃了昨天做的剩下的咖喱。"
+          }
+        },
+        {
+          "gloss_zh": "过于……、太……",
+          "register": "书面正式",
+          "occasion_zh": "常用「あまりに（も）～（太过……）」「～の余り（因过于……而……）」，带感叹或说明极端原因。",
+          "example": {
+            "ja": "あまりに嬉しくて、涙が出そうになりました。",
+            "zh": "高兴过头，眼泪都快掉下来了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "私は辛い食べ物が、あまり好きではありません。",
+          "zh": "我不太喜欢吃辣的食物。"
+        },
+        {
+          "ja": "昨日作ったカレーの余りを、お昼に食べました。",
+          "zh": "我午饭吃了昨天做的剩下的咖喱。"
+        },
+        {
+          "ja": "あまりに嬉しくて、涙が出そうになりました。",
+          "zh": "高兴过头，眼泪都快掉下来了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "余",
+          "kvg_id": "kvg:kanji_04f59",
+          "stroke_count": 7
+        },
+        {
+          "kanji": "り",
+          "kvg_id": "kvg:kanji_0308a",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "动词「余る（剩下、过多）」的连用形名词化，在《古事记》（712年）中已有用例；口语中常促音化为「あんまり」。",
+      "anchor_ref": "kaikki:ja:余り|https://en.wiktionary.org/wiki/%E4%BD%99%E3%82%8A#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000034",
+      "source_fact_id": "w_000034",
+      "headword": "雨",
+      "reading": "あめ",
+      "furigana": [
+        {
+          "ruby": "雨",
+          "rt": "あめ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "雨、下雨；雨天",
+      "senses": [
+        {
+          "gloss_zh": "雨、下雨",
+          "register": "日常通用",
+          "occasion_zh": "描述自然降雨现象。常用搭配有「雨が降る（下雨）」「雨がやむ（雨停）」「雨が上がる（雨过天晴）」「雨に濡れる（淋雨）」。声调为头高型（1），可与「飴（0）」区分。",
+          "example": {
+            "ja": "夕方から雨が降りそうなので、傘を持って行きます。",
+            "zh": "傍晚好像要下雨，所以我带把伞去。"
+          }
+        },
+        {
+          "gloss_zh": "雨天",
+          "register": "日常通用",
+          "occasion_zh": "常置于「の」前修饰名词或用于判断句，如「雨の日」「今日は雨です」。",
+          "example": {
+            "ja": "雨の日は家でゆっくり本を読むのが好きです。",
+            "zh": "下雨天我喜欢在家悠闲地看书。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "夕方から雨が降りそうなので、傘を持って行きます。",
+          "zh": "傍晚好像要下雨，所以我带把伞去。"
+        },
+        {
+          "ja": "雨の日は家でゆっくり本を読むのが好きです。",
+          "zh": "下雨天我喜欢在家悠闲地看书。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "雨",
+          "kvg_id": "kvg:kanji_096e8",
+          "stroke_count": 8
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上代日语及原始日语 *amay，与表示天空的「天（あめ）」同源。声调为头高型（1），与平板型（0）的「飴」区分。",
+      "anchor_ref": "kaikki:ja:雨|https://en.wiktionary.org/wiki/%E9%9B%A8#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000035",
+      "source_fact_id": "w_000035",
+      "headword": "飴",
+      "reading": "あめ",
+      "furigana": [
+        {
+          "ruby": "飴",
+          "rt": "あめ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "糖果、硬糖；麦芽糖、饴糖",
+      "senses": [
+        {
+          "gloss_zh": "糖果、硬糖",
+          "register": "日常通用",
+          "occasion_zh": "多指含在嘴里溶化的硬糖或润喉糖（如「のど飴」），关西等口语中也常说「飴ちゃん」。泛指零食甜点常用「お菓子」。声调为平板型（0），与「雨（1）」不同。",
+          "example": {
+            "ja": "のどが痛いので、かばんから飴を出してなめた。",
+            "zh": "因为嗓子疼，我从包里拿出一颗糖含着。"
+          }
+        },
+        {
+          "gloss_zh": "麦芽糖、饴糖",
+          "register": "固定搭配",
+          "occasion_zh": "指传统熬制的黏稠糖浆（如「水飴」），常用于传统点心或料理调味。",
+          "example": {
+            "ja": "お祭りでは、割り箸に巻いた水飴が人気です。",
+            "zh": "庙会上，卷在一次性筷子上的麦芽糖很受欢迎。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "のどが痛いので、かばんから飴を出してなめた。",
+          "zh": "因为嗓子疼，我从包里拿出一颗糖含着。"
+        },
+        {
+          "ja": "お祭りでは、割り箸に巻いた水飴が人気です。",
+          "zh": "庙会上，卷在一次性筷子上的麦芽糖很受欢迎。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "飴",
+          "kvg_id": "kvg:kanji_098f4",
+          "stroke_count": 14
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上代日语，古代元音及现代声调（平板型 0）均与「雨（头高型 1）」相区别。",
+      "anchor_ref": "kaikki:ja:飴|https://en.wiktionary.org/wiki/%E9%A3%B4#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000036",
+      "source_fact_id": "w_000036",
+      "headword": "洗う",
+      "reading": "あらう",
+      "furigana": [
+        {
+          "ruby": "洗",
+          "rt": "あら"
+        },
+        {
+          "ruby": "う"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v5u",
+        "vt"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "洗、清洗；（波浪）冲刷；彻底调查",
+      "senses": [
+        {
+          "gloss_zh": "洗、清洗",
+          "register": "日常通用",
+          "occasion_zh": "五段ワ行他动词，用于清洗身体部位、餐具、衣物或蔬果（如「手を洗う」「皿を洗う」「髪を洗う」）。注意“洗澡”一般说「お風呂に入る」或「シャワーを浴びる」。",
+          "example": {
+            "ja": "外から帰ったら、まず石けんで手を洗います。",
+            "zh": "从外面回来后，首先要用肥皂洗手。"
+          }
+        },
+        {
+          "gloss_zh": "（波浪）冲刷；彻底调查",
+          "register": "书面正式",
+          "occasion_zh": "引申用于海浪拍打沙滩（「波が岸を洗う」），或在刑侦・新闻语境中表示彻底查清身世、账目等（「身元を洗う」）。",
+          "example": {
+            "ja": "静かな夜の海岸では、小さな波が砂浜を洗っていた。",
+            "zh": "在安静的夜晚海岸边，小小的海浪冲刷着沙滩。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "外から帰ったら、まず石けんで手を洗います。",
+          "zh": "从外面回来后，首先要用肥皂洗手。"
+        },
+        {
+          "ja": "静かな夜の海岸では、小さな波が砂浜を洗っていた。",
+          "zh": "在安静的夜晚海岸边，小小的海浪冲刷着沙滩。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "洗",
+          "kvg_id": "kvg:kanji_06d17",
+          "stroke_count": 9
+        },
+        {
+          "kanji": "う",
+          "kvg_id": "kvg:kanji_03046",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000037",
+      "source_fact_id": "w_000037",
+      "headword": "有る",
+      "reading": "ある",
+      "furigana": [
+        {
+          "ruby": "有",
+          "rt": "あ"
+        },
+        {
+          "ruby": "る"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v5r-i",
+        "vi",
+        "aux-v"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "（无生命物、植物）有、在、存在；拥有、持有；举办、发生；（接动词て形后）保持着……状态",
+      "senses": [
+        {
+          "gloss_zh": "（无生命物、植物）有、在、存在",
+          "register": "日常通用",
+          "occasion_zh": "句型为「地点＋に＋物＋がある」。对象多为物品、建筑、植物或抽象事物（人、动物通常用「いる」）。现代几乎总写作假名「ある」。注意五段变位不规则（v5r-i）：否定形不是「あらない」，而是「ない」。",
+          "example": {
+            "ja": "机の上に、日本語の辞書が二冊あります。",
+            "zh": "桌子上放着两本日语词典。"
+          }
+        },
+        {
+          "gloss_zh": "拥有、持有；举办、发生",
+          "register": "日常通用",
+          "occasion_zh": "可表示拥有时间、金钱或安排（如「時間がある」「用事がある」），也可表示举办活动（如「会議がある」），举办场所多用助词「で」。",
+          "example": {
+            "ja": "来週の金曜日に、教室で大切なテストがあります。",
+            "zh": "下周五教室里有一场重要的考试。"
+          }
+        },
+        {
+          "gloss_zh": "（接动词て形后）保持着……状态",
+          "register": "日常通用",
+          "occasion_zh": "作为补助动词构成「～てある」（通常用假名「ある」），多搭配他动词，表示人为动作完成后的结果状态仍留存，如「窓が開けてある」「名前が書いてある」。",
+          "example": {
+            "ja": "冷蔵庫に冷たいジュースが用意してありますよ。",
+            "zh": "冰箱里已经准备好冰果汁啦。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "机の上に、日本語の辞書が二冊あります。",
+          "zh": "桌子上放着两本日语词典。"
+        },
+        {
+          "ja": "来週の金曜日に、教室で大切なテストがあります。",
+          "zh": "下周五教室里有一场重要的考试。"
+        },
+        {
+          "ja": "冷蔵庫に冷たいジュースが用意してありますよ。",
+          "zh": "冰箱里已经准备好冰果汁啦。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "有",
+          "kvg_id": "kvg:kanji_06709",
+          "stroke_count": 6
+        },
+        {
+          "kanji": "る",
+          "kvg_id": "kvg:kanji_0308b",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上代日语及原始日语 *aru，古典日语形为「有り（あり）」。",
+      "anchor_ref": "kaikki:ja:ある|https://en.wiktionary.org/wiki/%E3%81%82%E3%82%8B#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000038",
+      "source_fact_id": "w_000038",
+      "headword": "歩く",
+      "reading": "あるく",
+      "furigana": [
+        {
+          "ruby": "歩",
+          "rt": "ある"
+        },
+        {
+          "ruby": "く"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v5k",
+        "vi"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "走、步行；走动；（接动词连用形）四处……",
+      "senses": [
+        {
+          "gloss_zh": "走、步行",
+          "register": "日常通用",
+          "occasion_zh": "五段カ行自动词。经过的道路或场所用助词「を」（如「公園を歩く」），表示移动空间而非宾语；目的地用「まで/へ/に」。表示“走着去”常用「歩いて行く」。",
+          "example": {
+            "ja": "健康のために、毎朝駅まで歩いて行きます。",
+            "zh": "为了健康，我每天早上都走着去车站。"
+          }
+        },
+        {
+          "gloss_zh": "走动；（接动词连用形）四处……",
+          "register": "口语常见",
+          "occasion_zh": "接在其他动词ます形词干后（如「探し歩く」「食べ歩く」），表示一边走一边做某事或四处寻找、品尝。",
+          "example": {
+            "ja": "休日に京都の町を楽しく食べ歩きました。",
+            "zh": "休息日我在京都街头开心地一路吃一路逛。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "健康のために、毎朝駅まで歩いて行きます。",
+          "zh": "为了健康，我每天早上都走着去车站。"
+        },
+        {
+          "ja": "休日に京都の町を楽しく食べ歩きました。",
+          "zh": "休息日我在京都街头开心地一路吃一路逛。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "歩",
+          "kvg_id": "kvg:kanji_06b69",
+          "stroke_count": 8
+        },
+        {
+          "kanji": "く",
+          "kvg_id": "kvg:kanji_0304f",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上代日语，在《万叶集》（约759年）中已有用例。",
+      "anchor_ref": "kaikki:ja:歩く|https://en.wiktionary.org/wiki/%E6%AD%A9%E3%81%8F#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000039",
+      "source_fact_id": "w_000039",
+      "headword": "いい",
+      "reading": "いい",
+      "furigana": [],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-ix",
+        "suf",
+        "adj-i"
+      ],
+      "pitch_accent": "",
+      "word_layer": "wago",
+      "meaning_zh": "好的、不错的、优秀的；可以、行（允许/同意）；（接动词连用形后）容易……、舒服顺手",
+      "senses": [
+        {
+          "gloss_zh": "好的、不错的、优秀的",
+          "register": "日常通用",
+          "occasion_zh": "现代口语最常用的“好”。注意活用不规则（adj-ix）：只有终止形和连体形用「いい」，否定、过去、连用、假定等变形必须回到「よ」词干（如「よくない」「よかった」「よくて」「よければ」），绝不能说「いくない」。",
+          "example": {
+            "ja": "今日はとてもいい天気なので、洗濯物がすぐ乾きます。",
+            "zh": "今天天气非常好，洗好的衣服很快就能干。"
+          }
+        },
+        {
+          "gloss_zh": "可以、行（允许/同意）",
+          "register": "日常通用",
+          "occasion_zh": "常构成句型「～てもいいですか（可以……吗）」「～ていいよ（可以哦）」。另外「もういいです」在点餐等场合可能委婉表示“够了、不用了”。",
+          "example": {
+            "ja": "ここの写真を一枚撮ってもいいですか。",
+            "zh": "可以在这里拍一张照片吗？"
+          }
+        },
+        {
+          "gloss_zh": "（接动词连用形后）容易……、舒服顺手",
+          "register": "口语常见",
+          "occasion_zh": "作为后缀接在动词ます形词干后（如「住みいい」「使いいい」），表示做起来方便舒适。现代口语中「～やすい」更为常见。",
+          "example": {
+            "ja": "この町は静かで住みいいので、長く暮らしたいです。",
+            "zh": "这座城市安静又宜居，我想长久住下去。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "今日はとてもいい天気なので、洗濯物がすぐ乾きます。",
+          "zh": "今天天气非常好，洗好的衣服很快就能干。"
+        },
+        {
+          "ja": "ここの写真を一枚撮ってもいいですか。",
+          "zh": "可以在这里拍一张照片吗？"
+        },
+        {
+          "ja": "この町は静かで住みいいので、長く暮らしたいです。",
+          "zh": "这座城市安静又宜居，我想长久住下去。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由「良い（よい）」（古典形「良し」）经长期语音演变而来，因此只有原形与连体形常用「いい」。",
+      "anchor_ref": "kaikki:ja:いい|https://en.wiktionary.org/wiki/%E3%81%84%E3%81%84#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000040",
+      "source_fact_id": "w_000040",
+      "headword": "いいえ",
+      "reading": "いいえ",
+      "furigana": [],
+      "jlpt_level": "N5",
+      "pos": [
+        "int"
+      ],
+      "pitch_accent": "",
+      "word_layer": "wago",
+      "meaning_zh": "不、不是；不用谢、没什么、哪里哪里",
+      "senses": [
+        {
+          "gloss_zh": "不、不是",
+          "register": "礼貌表达",
+          "occasion_zh": "用于礼貌地否定是非疑问句；朋友间更常说「ううん」「いや」。另外日语否定疑问句的「はい／いいえ」取决于对方陈述的事实是否成立，与中文习惯相反，需要特别留意。",
+          "example": {
+            "ja": "いいえ、私はまだその映画を見ていません。",
+            "zh": "不，我还没看那部电影。"
+          }
+        },
+        {
+          "gloss_zh": "不用谢、没什么、哪里哪里",
+          "register": "礼貌表达",
+          "occasion_zh": "别人道谢或夸奖时用来谦虚回应，表示“不客气/哪里哪里”。口语中也常说「いえいえ」。",
+          "example": {
+            "ja": "いいえ、とんでもないです。お役に立ててよかったです。",
+            "zh": "哪里哪里，没什么。能帮上忙真是太好了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "いいえ、私はまだその映画を見ていません。",
+          "zh": "不，我还没看那部电影。"
+        },
+        {
+          "ja": "いいえ、とんでもないです。お役に立ててよかったです。",
+          "zh": "哪里哪里，没什么。能帮上忙真是太好了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        },
+        {
+          "kanji": "え",
+          "kvg_id": "kvg:kanji_03048",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由古语「否（いな）」演变为「いや」，再在江户时期（17世纪末文献初见）拉长音变为「いいえ」。",
+      "anchor_ref": "kaikki:ja:いいえ|https://en.wiktionary.org/wiki/%E3%81%84%E3%81%84%E3%81%88#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000041",
+      "source_fact_id": "w_000041",
+      "headword": "言う",
+      "reading": "いう",
+      "furigana": [
+        {
+          "ruby": "言",
+          "rt": "い"
+        },
+        {
+          "ruby": "う"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v5u",
+        "vt",
+        "vi"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "说、讲、告知；叫做、称为；提出、表达（感谢/意见等）",
+      "senses": [
+        {
+          "gloss_zh": "说、讲、告知",
+          "register": "日常通用",
+          "occasion_zh": "五段ワ行动词，引述内容用助词「と」，说话对象用「に」。注意假名写作「いう」，但自然口语发音几乎都读「ゆう」；活用形（言います、言って、言った）仍按「い」变位。",
+          "example": {
+            "ja": "先生は黒板を指して、とても大事なことを言いました。",
+            "zh": "老师指着黑板，说了非常重要的话。"
+          }
+        },
+        {
+          "gloss_zh": "叫做、称为",
+          "register": "日常通用",
+          "occasion_zh": "常用「～と言う」「～という（名词）」来介绍名称、译法或解释某个词，表示命名时多写作假名「という」。",
+          "example": {
+            "ja": "これは日本語で「おにぎり」という食べ物です。",
+            "zh": "这是一种在日语里叫做“饭团”的食物。"
+          }
+        },
+        {
+          "gloss_zh": "提出、表达（感谢/意见等）",
+          "register": "口语常见",
+          "occasion_zh": "常见固定搭配有「お礼を言う（道谢）」「文句を言う（发牢骚）」「冗談を言う（开玩笑）」。",
+          "example": {
+            "ja": "助けてもらったので、きちんと相手にお礼を言いました。",
+            "zh": "因为得到了帮助，我好好地向对方道了谢。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "先生は黒板を指して、とても大事なことを言いました。",
+          "zh": "老师指着黑板，说了非常重要的话。"
+        },
+        {
+          "ja": "これは日本語で「おにぎり」という食べ物です。",
+          "zh": "这是一种在日语里叫做“饭团”的食物。"
+        },
+        {
+          "ja": "助けてもらったので、きちんと相手にお礼を言いました。",
+          "zh": "因为得到了帮助，我好好地向对方道了谢。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "言",
+          "kvg_id": "kvg:kanji_08a00",
+          "stroke_count": 7
+        },
+        {
+          "kanji": "う",
+          "kvg_id": "kvg:kanji_03046",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上代日语及原始日语 *ipu，经由规则音变（p → φ → w）演变为「いう」，现代口语多读作长音「ゆう」。",
+      "anchor_ref": "kaikki:ja:言う|https://en.wiktionary.org/wiki/%E8%A8%80%E3%81%86#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000042",
+      "source_fact_id": "w_000042",
+      "headword": "家",
+      "reading": "いえ",
+      "furigana": [
+        {
+          "ruby": "家",
+          "rt": "いえ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "房子、住宅、家；家庭、家族、家系",
+      "senses": [
+        {
+          "gloss_zh": "房子、住宅、家",
+          "register": "日常通用",
+          "occasion_zh": "既可指建筑物本身（如「新しい家を建てる」），也可指日常居住处（「家に帰る」「家にいる」）。与「うち」常可互换，但「うち」语气更亲切口语、偏向“自己家”。注意「家」在复合词中常读「や」「か」（如「本屋」「作家」）。",
+          "example": {
+            "ja": "駅の近くに、小さな庭のある静かな家があります。",
+            "zh": "车站附近有一栋带小院子的安静房子。"
+          }
+        },
+        {
+          "gloss_zh": "家庭、家族、家系",
+          "register": "书面正式",
+          "occasion_zh": "指家庭成员、家世或传统家业，如「家を守る（顾家/守护家业）」「彼の家は代々医者だ」。",
+          "example": {
+            "ja": "友人の家は、祖父の代から続く和菓子店です。",
+            "zh": "朋友家是从祖父那一代传下来的和果子店。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "駅の近くに、小さな庭のある静かな家があります。",
+          "zh": "车站附近有一栋带小院子的安静房子。"
+        },
+        {
+          "ja": "友人の家は、祖父の代から続く和菓子店です。",
+          "zh": "朋友家是从祖父那一代传下来的和果子店。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "家",
+          "kvg_id": "kvg:kanji_05bb6",
+          "stroke_count": 10
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000043",
+      "source_fact_id": "w_000043",
+      "headword": "如何",
+      "reading": "いかが",
+      "furigana": [
+        {
+          "ruby": "如何",
+          "rt": "いかが"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adv",
+        "adj-na"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "怎么样，如何（礼貌询问）；要不要来点……（礼貌劝请）",
+      "senses": [
+        {
+          "gloss_zh": "怎么样，如何（礼貌询问）",
+          "register": "礼貌表达",
+          "occasion_zh": "「どう」的礼貌说法，用于询问对方近况、意见或感受，句尾常接「ですか」。现代日语多写假名「いかが」。",
+          "example": {
+            "ja": "新しい職場のお仕事はいかがですか。",
+            "zh": "您在新职场的工作还顺利吗？"
+          }
+        },
+        {
+          "gloss_zh": "要不要来点……（礼貌劝请）",
+          "register": "礼貌表达",
+          "occasion_zh": "常接在「名词＋は／を」后，委婉询问对方是否想吃点、喝点或尝试某事，比「どうですか」更客气。注意不要与问价格的「いくら」混淆。",
+          "example": {
+            "ja": "温かいお茶をもう一杯いかがですか。",
+            "zh": "要不要再来一杯热茶？"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "新しい職場のお仕事はいかがですか。",
+          "zh": "您在新职场的工作还顺利吗？"
+        },
+        {
+          "ja": "温かいお茶をもう一杯いかがですか。",
+          "zh": "要不要再来一杯热茶？"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "如",
+          "kvg_id": "kvg:kanji_05982",
+          "stroke_count": 6
+        },
+        {
+          "kanji": "何",
+          "kvg_id": "kvg:kanji_04f55",
+          "stroke_count": 7
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上古日语（可追溯至原始日语 *i-ka），见于 759 年成书的《万叶集》；汉字“如何”为表意借用写法。",
+      "anchor_ref": "kaikki:ja:如何|https://en.wiktionary.org/wiki/%E5%A6%82%E4%BD%95#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000044",
+      "source_fact_id": "w_000044",
+      "headword": "行く",
+      "reading": "いく",
+      "furigana": [
+        {
+          "ruby": "行",
+          "rt": "い"
+        },
+        {
+          "ruby": "く"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v5k-s",
+        "vi",
+        "aux-v"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "去，前往；进展，进行（顺利与否）；逐渐……，持续下去（补助动词）",
+      "senses": [
+        {
+          "gloss_zh": "去，前往",
+          "register": "日常通用",
+          "occasion_zh": "表示从当前位置离开、前往别处，目的地前用助词「に」或「へ」。属于特殊五段动词，て形为「行って」、た形为「行った」，不要误变作「いいて」。",
+          "example": {
+            "ja": "日曜日に友達と動物園へ行きます。",
+            "zh": "星期天我和朋友一起去动物园。"
+          }
+        },
+        {
+          "gloss_zh": "进展，进行（顺利与否）",
+          "register": "口语常见",
+          "occasion_zh": "常与「うまく（顺利）」「順調に」等副词搭配，表达事情推进是否顺利，此时不表示空间移动。",
+          "example": {
+            "ja": "今回のテストはうまくいきました。",
+            "zh": "这次考试考得很顺利。"
+          }
+        },
+        {
+          "gloss_zh": "逐渐……，持续下去（补助动词）",
+          "register": "固定搭配",
+          "occasion_zh": "接在动词「て形」后构成「～ていく」，表示变化从现在向未来延伸或做完某事后离开，此时一般写假名「いく」，与「～てくる」相对。",
+          "example": {
+            "ja": "これからはもっと寒くなっていきます。",
+            "zh": "接下来天气会越来越冷。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "日曜日に友達と動物園へ行きます。",
+          "zh": "星期天我和朋友一起去动物园。"
+        },
+        {
+          "ja": "今回のテストはうまくいきました。",
+          "zh": "这次考试考得很顺利。"
+        },
+        {
+          "ja": "これからはもっと寒くなっていきます。",
+          "zh": "接下来天气会越来越冷。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "行",
+          "kvg_id": "kvg:kanji_0884c",
+          "stroke_count": 6
+        },
+        {
+          "kanji": "く",
+          "kvg_id": "kvg:kanji_0304f",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000045",
+      "source_fact_id": "w_000045",
+      "headword": "幾つ",
+      "reading": "いくつ",
+      "furigana": [
+        {
+          "ruby": "幾",
+          "rt": "いく"
+        },
+        {
+          "ruby": "つ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adv"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "几个，多少个；几岁，多大年纪",
+      "senses": [
+        {
+          "gloss_zh": "几个，多少个",
+          "register": "日常通用",
+          "occasion_zh": "用于询问一般物品的数量（对应量词「～つ」），现代日语多写假名「いくつ」。问人数用「何人」，问价钱用「いくら」，不可混用。",
+          "example": {
+            "ja": "机の上にりんごがいくつありますか。",
+            "zh": "桌子上有几个苹果？"
+          }
+        },
+        {
+          "gloss_zh": "几岁，多大年纪",
+          "register": "口语常见",
+          "occasion_zh": "用于询问年龄。问小孩直接用「いくつ」，对成年人或客户则应加美化语「お」说「おいくつですか」，比「何歳ですか」更委婉。",
+          "example": {
+            "ja": "お子さんは今おいくつですか。",
+            "zh": "您的孩子现在几岁了？"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "机の上にりんごがいくつありますか。",
+          "zh": "桌子上有几个苹果？"
+        },
+        {
+          "ja": "お子さんは今おいくつですか。",
+          "zh": "您的孩子现在几岁了？"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "幾",
+          "kvg_id": "kvg:kanji_05e7e",
+          "stroke_count": 12
+        },
+        {
+          "kanji": "つ",
+          "kvg_id": "kvg:kanji_03064",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "最终可追溯至原始日语 *eku，属和语固有疑问词。",
+      "anchor_ref": "kaikki:ja:幾つ|https://en.wiktionary.org/wiki/%E5%B9%BE%E3%81%A4#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000046",
+      "source_fact_id": "w_000046",
+      "headword": "幾ら",
+      "reading": "いくら",
+      "furigana": [
+        {
+          "ruby": "幾",
+          "rt": "いく"
+        },
+        {
+          "ruby": "ら"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adv",
+        "n-suf"
+      ],
+      "pitch_accent": "(名)1,(副)1,0",
+      "word_layer": "wago",
+      "meaning_zh": "多少钱；无论怎么……，再怎么……；多少（数量或程度，多用于否定）",
+      "senses": [
+        {
+          "gloss_zh": "多少钱",
+          "register": "日常通用",
+          "occasion_zh": "购物询问价格的基础表达，现代日语基本都写假名「いくら」，常见句型为「Aはいくらですか」。注意不要与问数量的「いくつ」混淆。",
+          "example": {
+            "ja": "この黒い靴はいくらですか。",
+            "zh": "这双黑鞋多少钱？"
+          }
+        },
+        {
+          "gloss_zh": "无论怎么……，再怎么……",
+          "register": "固定搭配",
+          "occasion_zh": "与「～ても／でも」呼应使用，表示即使程度很高、付出再多，结果依然不变，此时与价格无关。",
+          "example": {
+            "ja": "いくら待っても返事が来ません。",
+            "zh": "无论等多久也没有收到回复。"
+          }
+        },
+        {
+          "gloss_zh": "多少（数量或程度，多用于否定）",
+          "register": "口语常见",
+          "occasion_zh": "常以「いくらも～ない」的形式表示“没多少、所剩无几”，用来弱化或强调数量很少。",
+          "example": {
+            "ja": "締め切りまで時間はいくらもありません。",
+            "zh": "离截止日期已经没剩多少时间了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "この黒い靴はいくらですか。",
+          "zh": "这双黑鞋多少钱？"
+        },
+        {
+          "ja": "いくら待っても返事が来ません。",
+          "zh": "无论等多久也没有收到回复。"
+        },
+        {
+          "ja": "締め切りまで時間はいくらもありません。",
+          "zh": "离截止日期已经没剩多少时间了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "幾",
+          "kvg_id": "kvg:kanji_05e7e",
+          "stroke_count": 12
+        },
+        {
+          "kanji": "ら",
+          "kvg_id": "kvg:kanji_03089",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000047",
+      "source_fact_id": "w_000047",
+      "headword": "池",
+      "reading": "いけ",
+      "furigana": [
+        {
+          "ruby": "池",
+          "rt": "いけ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "池塘，水池",
+      "senses": [
+        {
+          "gloss_zh": "池塘，水池",
+          "register": "日常通用",
+          "occasion_zh": "指公园、庭院或郊外面积不大且水流平缓的水体。面积远小于「湖（みずうみ）」，也不用于指游泳池（游泳池应说「プール」）。",
+          "example": {
+            "ja": "公園の池で白いアヒルが泳いでいます。",
+            "zh": "公园的池塘里有白鸭子在游水。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "公園の池で白いアヒルが泳いでいます。",
+          "zh": "公园的池塘里有白鸭子在游水。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "池",
+          "kvg_id": "kvg:kanji_06c60",
+          "stroke_count": 6
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上古日语（原始日语 *ikay），最早见于 712 年成书的《古事记》。",
+      "anchor_ref": "kaikki:ja:池|https://en.wiktionary.org/wiki/%E6%B1%A0#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000048",
+      "source_fact_id": "w_000048",
+      "headword": "医者",
+      "reading": "いしゃ",
+      "furigana": [
+        {
+          "ruby": "医",
+          "rt": "い"
+        },
+        {
+          "ruby": "者",
+          "rt": "しゃ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "kango",
+      "meaning_zh": "医生，大夫",
+      "senses": [
+        {
+          "gloss_zh": "医生，大夫",
+          "register": "日常通用",
+          "occasion_zh": "指医生这一职业。日常客气提及时常加敬称说「お医者さん」；在医院当面称呼医生通常直接叫「先生（せんせい）」，不用「医者さん」。",
+          "example": {
+            "ja": "熱が高いので、すぐ医者に診てもらいます。",
+            "zh": "因为烧得厉害，马上去找医生看看。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "熱が高いので、すぐ医者に診てもらいます。",
+          "zh": "因为烧得厉害，马上去找医生看看。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "医",
+          "kvg_id": "kvg:kanji_0533b",
+          "stroke_count": 7
+        },
+        {
+          "kanji": "者",
+          "kvg_id": "kvg:kanji_08005",
+          "stroke_count": 8
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "借自汉语词汇「醫者／医者」。",
+      "anchor_ref": "kaikki:ja:医者|https://en.wiktionary.org/wiki/%E5%8C%BB%E8%80%85#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000049",
+      "source_fact_id": "w_000049",
+      "headword": "椅子",
+      "reading": "いす",
+      "furigana": [
+        {
+          "ruby": "椅",
+          "rt": "い"
+        },
+        {
+          "ruby": "子",
+          "rt": "す"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "kango",
+      "meaning_zh": "椅子",
+      "senses": [
+        {
+          "gloss_zh": "椅子",
+          "register": "日常通用",
+          "occasion_zh": "表示“坐在椅子上”时搭配助词「に」（如「椅子に座る」）。现代日语也常写假名「いす」，软沙发一般另用外来语「ソファ」。",
+          "example": {
+            "ja": "窓際の椅子に座って本を読みました。",
+            "zh": "我坐在窗边的椅子上看了书。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "窓際の椅子に座って本を読みました。",
+          "zh": "我坐在窗边的椅子上看了书。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "椅",
+          "kvg_id": "kvg:kanji_06905",
+          "stroke_count": 12
+        },
+        {
+          "kanji": "子",
+          "kvg_id": "kvg:kanji_05b50",
+          "stroke_count": 3
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "音变自 /isi/ → /isɨ/ → /isu/；早期多写作「倚子」，指朝廷高官使用的带靠背或无靠背坐具，后随禅宗传入演变为现代「椅子」。",
+      "anchor_ref": "kaikki:ja:椅子|https://en.wiktionary.org/wiki/%E6%A4%85%E5%AD%90#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000050",
+      "source_fact_id": "w_000050",
+      "headword": "忙しい",
+      "reading": "いそがしい",
+      "furigana": [
+        {
+          "ruby": "忙",
+          "rt": "いそが"
+        },
+        {
+          "ruby": "しい"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "4",
+      "word_layer": "wago",
+      "meaning_zh": "忙碌的，忙的；（店铺、时期）繁忙的，客流多的",
+      "senses": [
+        {
+          "gloss_zh": "忙碌的，忙的",
+          "register": "日常通用",
+          "occasion_zh": "形容时间被事务占满。表达“因某事而忙”时，原因前常配助词「で」（如「仕事で忙しい」），不能套用中文直译成「仕事を忙しい」。",
+          "example": {
+            "ja": "年末は毎日仕事がとても忙しいです。",
+            "zh": "年底每天工作都非常忙。"
+          }
+        },
+        {
+          "gloss_zh": "（店铺、时期）繁忙的，客流多的",
+          "register": "日常通用",
+          "occasion_zh": "也可形容场所或季节事务集中、顾客盈门，常作「忙しい時期」「忙しい店」，侧重外界运转节奏快。",
+          "example": {
+            "ja": "土曜日の夜は駅前のカフェが忙しいです。",
+            "zh": "星期六晚上车站前的咖啡馆非常忙碌。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "年末は毎日仕事がとても忙しいです。",
+          "zh": "年底每天工作都非常忙。"
+        },
+        {
+          "ja": "土曜日の夜は駅前のカフェが忙しいです。",
+          "zh": "星期六晚上车站前的咖啡馆非常忙碌。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "忙",
+          "kvg_id": "kvg:kanji_05fd9",
+          "stroke_count": 6
+        },
+        {
+          "kanji": "し",
+          "kvg_id": "kvg:kanji_03057",
+          "stroke_count": 1
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由动词「急ぐ（急忙、赶）」派生而来，最早见于 850 年文献；一说为其未然形「急が」接形容词词尾构成。",
+      "anchor_ref": "kaikki:ja:忙しい|https://en.wiktionary.org/wiki/%E5%BF%99%E3%81%97%E3%81%84#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000051",
+      "source_fact_id": "w_000051",
+      "headword": "痛い",
+      "reading": "いたい",
+      "furigana": [
+        {
+          "ruby": "痛",
+          "rt": "いた"
+        },
+        {
+          "ruby": "い"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "疼，痛；让人心疼的，吃亏的，棘手的",
+      "senses": [
+        {
+          "gloss_zh": "疼，痛",
+          "register": "日常通用",
+          "occasion_zh": "描述身体部位疼痛，基本句型为「部位＋が痛い」（如「頭が痛い」「のどが痛い」）。若表达泛泛的不舒服或生病，应使用「具合が悪い」。",
+          "example": {
+            "ja": "昨夜から少しのどが痛いです。",
+            "zh": "从昨晚起嗓子有点疼。"
+          }
+        },
+        {
+          "gloss_zh": "让人心疼的，吃亏的，棘手的",
+          "register": "口语常见",
+          "occasion_zh": "用于比喻金钱损失或严重失误带来的打击感，常见搭配有「痛い出費」「痛い失敗」，此时多修饰名词。",
+          "example": {
+            "ja": "財布を落として痛い出費になりました。",
+            "zh": "丢了钱包，成了一笔让人肉疼的开销。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "昨夜から少しのどが痛いです。",
+          "zh": "从昨晚起嗓子有点疼。"
+        },
+        {
+          "ja": "財布を落として痛い出費になりました。",
+          "zh": "丢了钱包，成了一笔让人肉疼的开销。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "痛",
+          "kvg_id": "kvg:kanji_075db",
+          "stroke_count": 12
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000052",
+      "source_fact_id": "w_000052",
+      "headword": "一",
+      "reading": "いち",
+      "furigana": [
+        {
+          "ruby": "一",
+          "rt": "いち"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "num",
+        "pref",
+        "adj-no",
+        "suf",
+        "n",
+        "n-pref"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "kango",
+      "meaning_zh": "一（数字）；第一，最……（接尾）",
+      "senses": [
+        {
+          "gloss_zh": "一（数字）",
+          "register": "日常通用",
+          "occasion_zh": "音读数字，用于报数、编号及搭配音读量词（如「一時」「一回」「一冊」）。遇到部分辅音会促音变为「いっ」；数一般物品时改用和语「一つ（ひとつ）」。",
+          "example": {
+            "ja": "一から十までゆっくり数えてください。",
+            "zh": "请从一到十慢慢地数一遍。"
+          }
+        },
+        {
+          "gloss_zh": "第一，最……（接尾）",
+          "register": "固定搭配",
+          "occasion_zh": "紧接在地名、团体名等名词后构成「～一」，表示“在某范围内排第一、最顶尖”（如「日本一」），中间不加助词「の」。",
+          "example": {
+            "ja": "この山は日本一高いと言われています。",
+            "zh": "据说这座山是日本最高的。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "一から十までゆっくり数えてください。",
+          "zh": "请从一到十慢慢地数一遍。"
+        },
+        {
+          "ja": "この山は日本一高いと言われています。",
+          "zh": "据说这座山是日本最高的。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "一",
+          "kvg_id": "kvg:kanji_04e00",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "音变自 /itɨ/ → /it͡sɨ/ → /it͡ɕɨ/，源自中古汉语「一」（ʔiɪt̚），可对照闽南语读音 it。",
+      "anchor_ref": "kaikki:ja:一|https://en.wiktionary.org/wiki/%E4%B8%80#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000053",
+      "source_fact_id": "w_000053",
+      "headword": "一日",
+      "reading": "いちにち",
+      "furigana": [
+        {
+          "ruby": "一",
+          "rt": "いち"
+        },
+        {
+          "ruby": "日",
+          "rt": "にち"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adv"
+      ],
+      "pitch_accent": "4",
+      "word_layer": "kango",
+      "meaning_zh": "一天（时长）；一整天，全天",
+      "senses": [
+        {
+          "gloss_zh": "一天（时长）",
+          "register": "日常通用",
+          "occasion_zh": "表示 24 小时的天数长度，如「一日休む」「一日三回」。务必与同形异读的「ついたち（每月 1 号）」区分开。",
+          "example": {
+            "ja": "雨なので、一日部屋で映画を見ました。",
+            "zh": "因为下雨，我在房间里看了一整天电影。"
+          }
+        },
+        {
+          "gloss_zh": "一整天，全天",
+          "register": "口语常见",
+          "occasion_zh": "作副词直接修饰动词，强调从早到晚持续一整天，后不加「に」；想更强调全天时也可说「一日中」。",
+          "example": {
+            "ja": "今日は朝から一日歩いたので疲れました。",
+            "zh": "今天从早到晚走了一整天，累坏了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "雨なので、一日部屋で映画を見ました。",
+          "zh": "因为下雨，我在房间里看了一整天电影。"
+        },
+        {
+          "ja": "今日は朝から一日歩いたので疲れました。",
+          "zh": "今天从早到晚走了一整天，累坏了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "一",
+          "kvg_id": "kvg:kanji_04e00",
+          "stroke_count": 1
+        },
+        {
+          "kanji": "日",
+          "kvg_id": "kvg:kanji_065e5",
+          "stroke_count": 4
+        }
+      ],
+      "etymology_tier": "compound_analysis",
+      "etymology_note": "由数词「一（いち）」与表示天数的「日（にち）」组合而成。",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000054",
+      "source_fact_id": "w_000054",
+      "headword": "一番",
+      "reading": "いちばん",
+      "furigana": [
+        {
+          "ruby": "一",
+          "rt": "いち"
+        },
+        {
+          "ruby": "番",
+          "rt": "ばん"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adj-no",
+        "adv"
+      ],
+      "pitch_accent": "2,0",
+      "word_layer": "kango",
+      "meaning_zh": "最……（最高级副词）；第一名，头一个；一号",
+      "senses": [
+        {
+          "gloss_zh": "最……（最高级副词）",
+          "register": "日常通用",
+          "occasion_zh": "用于三者及以上范围内的比较，范围前常配「～の中で」。两者之间比较时一般改用「～のほうが」。",
+          "example": {
+            "ja": "季節の中で秋が一番好きです。",
+            "zh": "在所有季节里我最喜欢秋天。"
+          }
+        },
+        {
+          "gloss_zh": "第一名，头一个；一号",
+          "register": "日常通用",
+          "occasion_zh": "作名词表示排名第一、顺序最先或编号为一（如「一番になる」「一番の電車」）。",
+          "example": {
+            "ja": "今日のテストで妹が一番になりました。",
+            "zh": "在今天的测验中，妹妹拿了第一名。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "季節の中で秋が一番好きです。",
+          "zh": "在所有季节里我最喜欢秋天。"
+        },
+        {
+          "ja": "今日のテストで妹が一番になりました。",
+          "zh": "在今天的测验中，妹妹拿了第一名。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "一",
+          "kvg_id": "kvg:kanji_04e00",
+          "stroke_count": 1
+        },
+        {
+          "kanji": "番",
+          "kvg_id": "kvg:kanji_0756a",
+          "stroke_count": 12
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由「一（いち）」与表示序号的「番（ばん）」组合而成。",
+      "anchor_ref": "kaikki:ja:一番|https://en.wiktionary.org/wiki/%E4%B8%80%E7%95%AA#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000055",
+      "source_fact_id": "w_000055",
+      "headword": "一緒",
+      "reading": "いっしょ",
+      "furigana": [
+        {
+          "ruby": "一",
+          "rt": "いっ"
+        },
+        {
+          "ruby": "緒",
+          "rt": "しょ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adj-no"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "kango",
+      "meaning_zh": "一起，共同；一样，相同",
+      "senses": [
+        {
+          "gloss_zh": "一起，共同",
+          "register": "日常通用",
+          "occasion_zh": "常以「名词＋と一緒（に）」的形式出现，表示与某人共同行动。修饰动词时别漏掉后面的助词「に」。",
+          "example": {
+            "ja": "駅まで一緒に歩いて帰りましょう。",
+            "zh": "我们一起走到车站吧。"
+          }
+        },
+        {
+          "gloss_zh": "一样，相同",
+          "register": "口语常见",
+          "occasion_zh": "口语中常代替「同じ」，表达事物或颜色等相同（如「AとBは一緒だ」）。书面或正式说明中建议改用「同じ」。",
+          "example": {
+            "ja": "私のかばんと兄のものは色が一緒です。",
+            "zh": "我的包和哥哥的颜色一样。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "駅まで一緒に歩いて帰りましょう。",
+          "zh": "我们一起走到车站吧。"
+        },
+        {
+          "ja": "私のかばんと兄のものは色が一緒です。",
+          "zh": "我的包和哥哥的颜色一样。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "一",
+          "kvg_id": "kvg:kanji_04e00",
+          "stroke_count": 1
+        },
+        {
+          "kanji": "緒",
+          "kvg_id": "kvg:kanji_07dd2",
+          "stroke_count": 14
+        }
+      ],
+      "etymology_tier": "compound_analysis",
+      "etymology_note": "由「一（相同、同一个）」与「緒（线头、端绪）」组合而成的汉语复合词。",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000056",
+      "source_fact_id": "w_000056",
+      "headword": "何時",
+      "reading": "いつ",
+      "furigana": [
+        {
+          "ruby": "何時",
+          "rt": "いつ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "pn"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "什么时候，何时；随时，无论何时（搭配助词）",
+      "senses": [
+        {
+          "gloss_zh": "什么时候，何时",
+          "register": "日常通用",
+          "occasion_zh": "用于泛指询问时间（哪一天或哪个时期）。现代日语几乎总写假名「いつ」；若写作汉字「何時」，通常会被读作「なんじ（几点）」。",
+          "example": {
+            "ja": "次のバスはいつ到着しますか。",
+            "zh": "下一班公交车什么时候到达？"
+          }
+        },
+        {
+          "gloss_zh": "随时，无论何时（搭配助词）",
+          "register": "固定搭配",
+          "occasion_zh": "与「か」「でも」「まで」结合构成「いつか（总有一天）」「いつでも（随时）」「いつまで（到何时）」。",
+          "example": {
+            "ja": "都合のいいときは、いつでも連絡してください。",
+            "zh": "您方便的时候，随时联系我就好。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "次のバスはいつ到着しますか。",
+          "zh": "下一班公交车什么时候到达？"
+        },
+        {
+          "ja": "都合のいいときは、いつでも連絡してください。",
+          "zh": "您方便的时候，随时联系我就好。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "何",
+          "kvg_id": "kvg:kanji_04f55",
+          "stroke_count": 7
+        },
+        {
+          "kanji": "時",
+          "kvg_id": "kvg:kanji_06642",
+          "stroke_count": 10
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上古日语（原始日语 *Etu），见于 759 年以后成书的《万叶集》。",
+      "anchor_ref": "kaikki:ja:いつ|https://en.wiktionary.org/wiki/%E3%81%84%E3%81%A4#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000057",
+      "source_fact_id": "w_000057",
+      "headword": "５日",
+      "reading": "いつか",
+      "furigana": [
+        {
+          "ruby": "５",
+          "rt": "いつ"
+        },
+        {
+          "ruby": "日",
+          "rt": "か"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "五号，每月第五天；五天（时长）",
+      "senses": [
+        {
+          "gloss_zh": "五号，每月第五天",
+          "register": "日常通用",
+          "occasion_zh": "横排现代日语常写作半角「5日」或全角「５日」，竖排与正式文书中常写「五日」。需与表示“总有一天”的副词「いつか」靠上下文与汉字区分。",
+          "example": {
+            "ja": "会議は来月の５日に開かれます。",
+            "zh": "会议将于下个月五号召开。"
+          }
+        },
+        {
+          "gloss_zh": "五天（时长）",
+          "register": "日常通用",
+          "occasion_zh": "也可表示五天的时间长度，搭配「間」写作「五日間（いつかかん）」会更清楚；作时长副词时后面一般不加「に」。",
+          "kanji_note": "五日",
+          "example": {
+            "ja": "冬休みに五日間、京都を旅行しました。",
+            "zh": "寒假期间我在京都旅行了五天。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "会議は来月の５日に開かれます。",
+          "zh": "会议将于下个月五号召开。"
+        },
+        {
+          "ja": "冬休みに五日間、京都を旅行しました。",
+          "zh": "寒假期间我在京都旅行了五天。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "日",
+          "kvg_id": "kvg:kanji_065e5",
+          "stroke_count": 4
+        }
+      ],
+      "etymology_tier": "compound_analysis",
+      "etymology_note": "由和语数词词干「いつ（五）」与表示日数的词尾「か（日）」组合而成。",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000058",
+      "source_fact_id": "w_000058",
+      "headword": "五つ",
+      "reading": "いつつ",
+      "furigana": [
+        {
+          "ruby": "五",
+          "rt": "いつ"
+        },
+        {
+          "ruby": "つ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "num",
+        "n"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "五个；五岁",
+      "senses": [
+        {
+          "gloss_zh": "五个",
+          "register": "日常通用",
+          "occasion_zh": "和语固有数词「一つ〜十」之一，用于数一般物品或抽象事项（如问题、理由）。注意读音是清音「いつつ」，没有浊音。",
+          "example": {
+            "ja": "駅前のパン屋で丸いパンを五つ買いました。",
+            "zh": "我在车站前的面包店买了五个圆面包。"
+          }
+        },
+        {
+          "gloss_zh": "五岁",
+          "register": "口语常见",
+          "occasion_zh": "常用于回答「おいくつですか」等询问幼童年龄的场合，一般只用到九岁；十岁以上改用音读「じゅっさい」。",
+          "example": {
+            "ja": "隣の家の男の子は今年五つになります。",
+            "zh": "邻居家的小男孩今年五岁了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "駅前のパン屋で丸いパンを五つ買いました。",
+          "zh": "我在车站前的面包店买了五个圆面包。"
+        },
+        {
+          "ja": "隣の家の男の子は今年五つになります。",
+          "zh": "邻居家的小男孩今年五岁了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "五",
+          "kvg_id": "kvg:kanji_04e94",
+          "stroke_count": 4
+        },
+        {
+          "kanji": "つ",
+          "kvg_id": "kvg:kanji_03064",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "compound_analysis",
+      "etymology_note": "由和语数词「いつ（五）」与固有量词后缀「つ」组合而成。",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000059",
+      "source_fact_id": "w_000059",
+      "headword": "何時も",
+      "reading": "いつも",
+      "furigana": [
+        {
+          "ruby": "何時",
+          "rt": "いつ"
+        },
+        {
+          "ruby": "も"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adv",
+        "adj-no",
+        "n"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "总是，平时，经常；一如既往的，老样子的",
+      "senses": [
+        {
+          "gloss_zh": "总是，平时，经常",
+          "register": "日常通用",
+          "occasion_zh": "表示习惯动作或一贯状态，现代日语多写假名「いつも」。搭配肯定句意为“总是”，搭配否定句常表示“未必每次都”。",
+          "example": {
+            "ja": "父は朝ごはんをいつも七時に食べます。",
+            "zh": "爸爸平时总是在七点吃早饭。"
+          }
+        },
+        {
+          "gloss_zh": "一如既往的，老样子的",
+          "register": "口语常见",
+          "occasion_zh": "加助词「の」构成「いつもの＋名词」，表达“常去的那家、老样子那款”，语气亲切自然。",
+          "example": {
+            "ja": "いつもの喫茶店で少し休みましょう。",
+            "zh": "去常去的那家咖啡店歇一会儿吧。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "父は朝ごはんをいつも七時に食べます。",
+          "zh": "爸爸平时总是在七点吃早饭。"
+        },
+        {
+          "ja": "いつもの喫茶店で少し休みましょう。",
+          "zh": "去常去的那家咖啡店歇一会儿吧。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "何",
+          "kvg_id": "kvg:kanji_04f55",
+          "stroke_count": 7
+        },
+        {
+          "kanji": "時",
+          "kvg_id": "kvg:kanji_06642",
+          "stroke_count": 10
+        },
+        {
+          "kanji": "も",
+          "kvg_id": "kvg:kanji_03082",
+          "stroke_count": 3
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由疑问词「いつ（何时）」与助词「も（也、都）」组合而成。",
+      "anchor_ref": "kaikki:ja:いつも|https://en.wiktionary.org/wiki/%E3%81%84%E3%81%A4%E3%82%82#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000060",
+      "source_fact_id": "w_000060",
+      "headword": "犬",
+      "reading": "いぬ",
+      "furigana": [
+        {
+          "ruby": "犬",
+          "rt": "いぬ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "n-pref"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "狗，犬",
+      "senses": [
+        {
+          "gloss_zh": "狗，犬",
+          "register": "日常通用",
+          "occasion_zh": "日常与书面通用。表示“养狗”用「犬を飼う」，“遛狗”用「犬を散歩させる」或「犬の散歩をする」；亲昵称呼小狗常用「ワンちゃん」。",
+          "example": {
+            "ja": "毎朝、川沿いで犬を散歩させています。",
+            "zh": "每天早上我都会在河边遛狗。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "毎朝、川沿いで犬を散歩させています。",
+          "zh": "每天早上我都会在河边遛狗。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "犬",
+          "kvg_id": "kvg:kanji_072ac",
+          "stroke_count": 4
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上古日语（原始日语 *enu），具体更深层词源尚无定论。",
+      "anchor_ref": "kaikki:ja:犬|https://en.wiktionary.org/wiki/%E7%8A%AC#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000061",
+      "source_fact_id": "w_000061",
+      "headword": "今",
+      "reading": "いま",
+      "furigana": [
+        {
+          "ruby": "今",
+          "rt": "いま"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adj-no",
+        "adv"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "现在，眼下；刚才，刚刚；马上，这就（紧接着）",
+      "senses": [
+        {
+          "gloss_zh": "现在，眼下",
+          "register": "日常通用",
+          "occasion_zh": "指说话当下，单独作副词修饰动词时不加「に」；修饰名词时须加「の」（如「今の仕事」）。",
+          "example": {
+            "ja": "今、外では強い雨が降っています。",
+            "zh": "现在外面正在下大雨。"
+          }
+        },
+        {
+          "gloss_zh": "刚才，刚刚",
+          "register": "口语常见",
+          "occasion_zh": "与过去式动词或「〜たばかり／〜たところ」搭配，强调动作就在极短时间前完成，语气比「さっき」更贴近“就刚刚”。",
+          "example": {
+            "ja": "電車の切符は今買ったばかりです。",
+            "zh": "电车票我刚才刚买好。"
+          }
+        },
+        {
+          "gloss_zh": "马上，这就（紧接着）",
+          "register": "口语常见",
+          "occasion_zh": "在回应呼唤或催促时搭配非过去式，表示“马上就去、这就动手”。",
+          "example": {
+            "ja": "呼ばれたので、今すぐそちらへ行きます。",
+            "zh": "听到叫我，我这就马上过去。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "今、外では強い雨が降っています。",
+          "zh": "现在外面正在下大雨。"
+        },
+        {
+          "ja": "電車の切符は今買ったばかりです。",
+          "zh": "电车票我刚才刚买好。"
+        },
+        {
+          "ja": "呼ばれたので、今すぐそちらへ行きます。",
+          "zh": "听到叫我，我这就马上过去。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "今",
+          "kvg_id": "kvg:kanji_04eca",
+          "stroke_count": 4
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上古日语（原始日语 *ima），最早见于 712 年成书的《古事记》。",
+      "anchor_ref": "kaikki:ja:今|https://en.wiktionary.org/wiki/%E4%BB%8A#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000062",
+      "source_fact_id": "w_000062",
+      "headword": "意味",
+      "reading": "いみ",
+      "furigana": [
+        {
+          "ruby": "意",
+          "rt": "い"
+        },
+        {
+          "ruby": "味",
+          "rt": "み"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "vs",
+        "vt"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "kango",
+      "meaning_zh": "意思，含义；意义，价值",
+      "senses": [
+        {
+          "gloss_zh": "意思，含义",
+          "register": "日常通用",
+          "occasion_zh": "指词语、句子或行为所表达的内容，常说「〜の意味」「どういう意味ですか」。与汉语「意味深长」的感情色彩不同，是最基础的“意思”。",
+          "example": {
+            "ja": "この漢字の意味を辞書で調べました。",
+            "zh": "我用词典查了这个汉字的意思。"
+          }
+        },
+        {
+          "gloss_zh": "意义，价值",
+          "register": "日常通用",
+          "occasion_zh": "用于评价某事是否值得做或有没有效果，高频搭配为「意味がある（有意义）」「意味がない（没意义）」。",
+          "example": {
+            "ja": "急いで出かけても、もう意味がありません。",
+            "zh": "就算急匆匆出门，也没有什么意义了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "この漢字の意味を辞書で調べました。",
+          "zh": "我用词典查了这个汉字的意思。"
+        },
+        {
+          "ja": "急いで出かけても、もう意味がありません。",
+          "zh": "就算急匆匆出门，也没有什么意义了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "意",
+          "kvg_id": "kvg:kanji_0610f",
+          "stroke_count": 13
+        },
+        {
+          "kanji": "味",
+          "kvg_id": "kvg:kanji_05473",
+          "stroke_count": 8
+        }
+      ],
+      "etymology_tier": "compound_analysis",
+      "etymology_note": "由「意（心意、意思）」与「味（旨趣、含义）」组合而成的汉语复合词。",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000063",
+      "source_fact_id": "w_000063",
+      "headword": "妹",
+      "reading": "いもうと",
+      "furigana": [
+        {
+          "ruby": "妹",
+          "rt": "いもうと"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "4",
+      "word_layer": "wago",
+      "meaning_zh": "（我的）妹妹",
+      "senses": [
+        {
+          "gloss_zh": "（我的）妹妹",
+          "register": "日常通用",
+          "occasion_zh": "用于称呼自己的妹妹或做客观说明。称呼对方及他人的妹妹时需加敬称说「妹さん（いもうとさん）」，不要直接说「あなたの妹」。",
+          "example": {
+            "ja": "妹は春から大学生になります。",
+            "zh": "妹妹从春天起就要成为大学生了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "妹は春から大学生になります。",
+          "zh": "妹妹从春天起就要成为大学生了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "妹",
+          "kvg_id": "kvg:kanji_059b9",
+          "stroke_count": 8
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "与上古日语「妹（いも）」同源，最早见于 712 年成书的《古事记》。",
+      "anchor_ref": "kaikki:ja:妹|https://en.wiktionary.org/wiki/%E5%A6%B9#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000064",
+      "source_fact_id": "w_000064",
+      "headword": "嫌",
+      "reading": "いや",
+      "furigana": [
+        {
+          "ruby": "嫌",
+          "rt": "いや"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-na",
+        "int"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "讨厌的，令人不快的；不，不要（拒绝）",
+      "senses": [
+        {
+          "gloss_zh": "讨厌的，令人不快的",
+          "register": "日常通用",
+          "occasion_zh": "な形容词，修饰名词用「嫌な〜」。讨厌的对象前配助词「が」而非「を」，比「嫌い」更强调当下的抵触和心烦感。",
+          "example": {
+            "ja": "雨の日は靴がぬれて嫌です。",
+            "zh": "下雨天鞋子会弄湿，真让人讨厌。"
+          }
+        },
+        {
+          "gloss_zh": "不，不要（拒绝）",
+          "register": "口语常见",
+          "occasion_zh": "作感叹词单独使用，语气较直接，只适合对平辈或晚辈；正式场合或对长辈应改用「いいえ」等礼貌表达。",
+          "example": {
+            "ja": "いや、その話はもう聞きたくありません。",
+            "zh": "不，那件事我不想再听了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "雨の日は靴がぬれて嫌です。",
+          "zh": "下雨天鞋子会弄湿，真让人讨厌。"
+        },
+        {
+          "ja": "いや、その話はもう聞きたくありません。",
+          "zh": "不，那件事我不想再听了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "嫌",
+          "kvg_id": "kvg:kanji_05acc",
+          "stroke_count": 13
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "一说源于表达厌恶或排斥情绪的自然感叹声，与多语言中类似嫌弃的短叹词相近。",
+      "anchor_ref": "kaikki:ja:いや|https://en.wiktionary.org/wiki/%E3%81%84%E3%82%84#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000065",
+      "source_fact_id": "w_000065",
+      "headword": "入り口",
+      "reading": "いりぐち",
+      "furigana": [
+        {
+          "ruby": "入",
+          "rt": "い"
+        },
+        {
+          "ruby": "り"
+        },
+        {
+          "ruby": "口",
+          "rt": "ぐち"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "入口，大门；入门，开端（起点）",
+      "senses": [
+        {
+          "gloss_zh": "入口，大门",
+          "register": "日常通用",
+          "occasion_zh": "指进入建筑、车站或会场的通道口，反义词为「出口（でぐち）」。标牌和地图上常省去送假名写作「入口」，但读音仍是「いりぐち」，注意连浊。",
+          "example": {
+            "ja": "美術館の入り口でチケットを見せてください。",
+            "zh": "请在美术馆入口处出示门票。"
+          }
+        },
+        {
+          "gloss_zh": "入门，开端（起点）",
+          "register": "书面正式",
+          "occasion_zh": "引申表示学习、工作或某个领域的入门阶段与最初接触点，常以「～の入り口」搭配使用。",
+          "example": {
+            "ja": "語学学習の入り口として発音は大切です。",
+            "zh": "作为语言学习的入门，发音非常重要。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "美術館の入り口でチケットを見せてください。",
+          "zh": "请在美术馆入口处出示门票。"
+        },
+        {
+          "ja": "語学学習の入り口として発音は大切です。",
+          "zh": "作为语言学习的入门，发音非常重要。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "入",
+          "kvg_id": "kvg:kanji_05165",
+          "stroke_count": 2
+        },
+        {
+          "kanji": "り",
+          "kvg_id": "kvg:kanji_0308a",
+          "stroke_count": 2
+        },
+        {
+          "kanji": "口",
+          "kvg_id": "kvg:kanji_053e3",
+          "stroke_count": 3
+        }
+      ],
+      "etymology_tier": "compound_analysis",
+      "etymology_note": "由动词「入る（进入）」的连用形「入り」与名词「口（通道口）」复合而成，发生连浊（くち→ぐち）。",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000066",
+      "source_fact_id": "w_000066",
+      "headword": "居る",
+      "reading": "いる",
+      "furigana": [
+        {
+          "ruby": "居",
+          "rt": "い"
+        },
+        {
+          "ruby": "る"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v1",
+        "vi",
+        "aux-v"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "在，存在（人、动物）；正在……，……着（补助动词）；待在，停留，居住",
+      "senses": [
+        {
+          "gloss_zh": "在，存在（人、动物）",
+          "register": "日常通用",
+          "occasion_zh": "表示有生命体存在，地点前用「に」（无生命物体用「ある」）。现代日语绝大部分场合写假名「いる」；是一段动词（いない／います／いた），注意区别于五段动词「要る」。",
+          "example": {
+            "ja": "教室の中に学生が三人います。",
+            "zh": "教室里有三名学生。"
+          }
+        },
+        {
+          "gloss_zh": "正在……，……着（补助动词）",
+          "register": "日常通用",
+          "occasion_zh": "接在动词「て形」后构成「～ている」，表示动作进行中、结果状态持续或反复习惯。此用法一律写假名「いる」。",
+          "example": {
+            "ja": "弟は台所で夕ごはんを作っています。",
+            "zh": "弟弟正在厨房里做晚饭。"
+          }
+        },
+        {
+          "gloss_zh": "待在，停留，居住",
+          "register": "口语常见",
+          "occasion_zh": "强调主语在某地停留或生活一段时间，常见说法有「ここにいてください（请待在这里）」「日本にいる（在日本）」。",
+          "example": {
+            "ja": "今日は一日じゅう家にいる予定です。",
+            "zh": "我打算今天一整天都待在家里。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "教室の中に学生が三人います。",
+          "zh": "教室里有三名学生。"
+        },
+        {
+          "ja": "弟は台所で夕ごはんを作っています。",
+          "zh": "弟弟正在厨房里做晚饭。"
+        },
+        {
+          "ja": "今日は一日じゅう家にいる予定です。",
+          "zh": "我打算今天一整天都待在家里。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "居",
+          "kvg_id": "kvg:kanji_05c45",
+          "stroke_count": 8
+        },
+        {
+          "kanji": "る",
+          "kvg_id": "kvg:kanji_0308b",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "音变自 /wiru/ → /iru/，源自上古日语（原始日语 *wu），见于约 720 年成书的《日本书纪》。",
+      "anchor_ref": "kaikki:ja:いる|https://en.wiktionary.org/wiki/%E3%81%84%E3%82%8B#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000067",
+      "source_fact_id": "w_000067",
+      "headword": "要る",
+      "reading": "いる",
+      "furigana": [
+        {
+          "ruby": "要",
+          "rt": "い"
+        },
+        {
+          "ruby": "る"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v5r",
+        "vi"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "需要，必备；耗费（金钱、功夫等）",
+      "senses": [
+        {
+          "gloss_zh": "需要，必备",
+          "register": "日常通用",
+          "occasion_zh": "表示客观上必需某物，对象前用助词「が」而非「を」。属于五段动词（要らない／要ります／要った），务必与一段动词「居る（いない／います／いた）」区分。",
+          "example": {
+            "ja": "この手続きには学生証が要ります。",
+            "zh": "办理这项手续需要学生证。"
+          }
+        },
+        {
+          "gloss_zh": "耗费（金钱、功夫等）",
+          "register": "口语常见",
+          "occasion_zh": "表达完成某事需要花钱或费功夫，如「お金が要る」「手間が要る」。日常中也常写作假名「いる」。",
+          "example": {
+            "ja": "家の修理にはかなりお金が要ります。",
+            "zh": "修理房子需要不少钱。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "この手続きには学生証が要ります。",
+          "zh": "办理这项手续需要学生证。"
+        },
+        {
+          "ja": "家の修理にはかなりお金が要ります。",
+          "zh": "修理房子需要不少钱。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "要",
+          "kvg_id": "kvg:kanji_08981",
+          "stroke_count": 9
+        },
+        {
+          "kanji": "る",
+          "kvg_id": "kvg:kanji_0308b",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000068",
+      "source_fact_id": "w_000068",
+      "headword": "入れる",
+      "reading": "いれる",
+      "furigana": [
+        {
+          "ruby": "入",
+          "rt": "い"
+        },
+        {
+          "ruby": "れる"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v1",
+        "vt"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "放进，装入；冲（咖啡），泡（茶）；打开（开关、电源）",
+      "senses": [
+        {
+          "gloss_zh": "放进，装入",
+          "register": "日常通用",
+          "occasion_zh": "他动词（一段动词），常配「AをBに入れる」。必须与自动词「入る（はいる，进入）」区分，后者配「が／に」。",
+          "example": {
+            "ja": "かばんにノートとペンを入れました。",
+            "zh": "我把笔记本和笔放进了包里。"
+          }
+        },
+        {
+          "gloss_zh": "冲（咖啡），泡（茶）",
+          "register": "日常通用",
+          "occasion_zh": "表示冲泡饮品，日常多写假名「いれる」，讲究场合常写作「淹れる」。对象前配助词「を」。",
+          "example": {
+            "ja": "朝起きたら、まず熱いコーヒーをいれます。",
+            "zh": "早上起床后，我先冲一杯热咖啡。"
+          }
+        },
+        {
+          "gloss_zh": "打开（开关、电源）",
+          "register": "口语常见",
+          "occasion_zh": "常搭配「スイッチ」「電源」「エアコン」等，反义词为「切る（きる）」。开灯一般用「つける」，不用「電気を入れる」。",
+          "example": {
+            "ja": "部屋が寒いので、エアコンを入れました。",
+            "zh": "房间很冷，所以我打开了空调。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "かばんにノートとペンを入れました。",
+          "zh": "我把笔记本和笔放进了包里。"
+        },
+        {
+          "ja": "朝起きたら、まず熱いコーヒーをいれます。",
+          "zh": "早上起床后，我先冲一杯热咖啡。"
+        },
+        {
+          "ja": "部屋が寒いので、エアコンを入れました。",
+          "zh": "房间很冷，所以我打开了空调。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "入",
+          "kvg_id": "kvg:kanji_05165",
+          "stroke_count": 2
+        },
+        {
+          "kanji": "れ",
+          "kvg_id": "kvg:kanji_0308c",
+          "stroke_count": 2
+        },
+        {
+          "kanji": "る",
+          "kvg_id": "kvg:kanji_0308b",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由古典下二段活用他动词「入る（いる，把某物放入别处）」按规律演变而来。",
+      "anchor_ref": "kaikki:ja:入れる|https://en.wiktionary.org/wiki/%E5%85%A5%E3%82%8C%E3%82%8B#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000069",
+      "source_fact_id": "w_000069",
+      "headword": "色",
+      "reading": "いろ",
+      "furigana": [
+        {
+          "ruby": "色",
+          "rt": "いろ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "颜色，色彩；神色，脸色，流露的情绪；特色，风味，风格",
+      "senses": [
+        {
+          "gloss_zh": "颜色，色彩",
+          "register": "日常通用",
+          "occasion_zh": "指红、蓝、白等视觉颜色；问颜色用「何色（なにいろ）」。日常里表达“蓝色的伞”直接说「青い傘」比「青い色の傘」更自然。",
+          "example": {
+            "ja": "このシャツの色はとてもきれいですね。",
+            "zh": "这件衬衫的颜色真好看啊。"
+          }
+        },
+        {
+          "gloss_zh": "神色，脸色，流露的情绪",
+          "register": "口语常见",
+          "occasion_zh": "常构成「安心の色」「疲れの色」或「顔の色」，用于描写神情中流露出的情绪或身体状态。",
+          "example": {
+            "ja": "合格を知って、彼の顔に喜びの色が見えました。",
+            "zh": "得知合格后，他脸上露出了喜悦的神色。"
+          }
+        },
+        {
+          "gloss_zh": "特色，风味，风格",
+          "register": "书面正式",
+          "occasion_zh": "引申表示个人风格、地域特征或事物独特之处，如「地域の色が出る」，初学者先重点掌握前两个义项即可。",
+          "example": {
+            "ja": "この料理には地元ならではの色が出ています。",
+            "zh": "这道菜体现出了当地特有的风味特色。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "このシャツの色はとてもきれいですね。",
+          "zh": "这件衬衫的颜色真好看啊。"
+        },
+        {
+          "ja": "合格を知って、彼の顔に喜びの色が見えました。",
+          "zh": "得知合格后，他脸上露出了喜悦的神色。"
+        },
+        {
+          "ja": "この料理には地元ならではの色が出ています。",
+          "zh": "这道菜体现出了当地特有的风味特色。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "色",
+          "kvg_id": "kvg:kanji_08272",
+          "stroke_count": 6
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "音变自上古日语 /iro₂/ → /iro/，最早见于 712 年成书的《古事记》等古籍。",
+      "anchor_ref": "kaikki:ja:いろ|https://en.wiktionary.org/wiki/%E3%81%84%E3%82%8D#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000070",
+      "source_fact_id": "w_000070",
+      "headword": "色々",
+      "reading": "いろいろ",
+      "furigana": [
+        {
+          "ruby": "色",
+          "rt": "いろ"
+        },
+        {
+          "ruby": "々",
+          "rt": "いろ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-na",
+        "adj-no",
+        "adv",
+        "adv-to",
+        "n"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "各种各样的；在很多方面，种种（副词）",
+      "senses": [
+        {
+          "gloss_zh": "各种各样的",
+          "register": "日常通用",
+          "occasion_zh": "作形容动词修饰名词用「色々な」（也可见「色々の」）。现代日语中汉字「色々」和假名「いろいろ」都很常用。",
+          "example": {
+            "ja": "本屋で色々な雑誌を見ました。",
+            "zh": "我在书店看了各种各样的杂志。"
+          }
+        },
+        {
+          "gloss_zh": "在很多方面，种种（副词）",
+          "register": "口语常见",
+          "occasion_zh": "不加「な」直接修饰动词，表达“多方关照、做了不少事情或想了许多”，如「色々お世話になりました」。",
+          "example": {
+            "ja": "旅行の準備で色々手伝ってくれてありがとう。",
+            "zh": "谢谢你在旅行准备上帮了那么多忙。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "本屋で色々な雑誌を見ました。",
+          "zh": "我在书店看了各种各样的杂志。"
+        },
+        {
+          "ja": "旅行の準備で色々手伝ってくれてありがとう。",
+          "zh": "谢谢你在旅行准备上帮了那么多忙。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "色",
+          "kvg_id": "kvg:kanji_08272",
+          "stroke_count": 6
+        },
+        {
+          "kanji": "々",
+          "kvg_id": "kvg:kanji_03005",
+          "stroke_count": 3
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由名词「色（いろ，颜色、种类）」叠词构成。",
+      "anchor_ref": "kaikki:ja:色々|https://en.wiktionary.org/wiki/%E8%89%B2%E3%80%85#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000071",
+      "source_fact_id": "w_000071",
+      "headword": "上",
+      "reading": "うえ",
+      "furigana": [
+        {
+          "ruby": "上",
+          "rt": "うえ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adj-no",
+        "suf"
+      ],
+      "pitch_accent": "0,2",
+      "word_layer": "wago",
+      "meaning_zh": "上面，上方；（年龄、等级）更大，更高；而且，不仅……还……（接尾）",
+      "senses": [
+        {
+          "gloss_zh": "上面，上方",
+          "register": "日常通用",
+          "occasion_zh": "指空间位置在另一事物上方，常用「名词＋の上（に／で）」。注意区别于动词「上がる（あがる）」与音读「上（じょう）」。",
+          "example": {
+            "ja": "ベッドの上に青いタオルが置いてあります。",
+            "zh": "床上放着一条蓝色毛巾。"
+          }
+        },
+        {
+          "gloss_zh": "（年龄、等级）更大，更高",
+          "register": "日常通用",
+          "occasion_zh": "常与比较助词「より」搭配，表示年龄比对方大或实力、职位高于对方（如「三つ上」「実力が上」）。",
+          "example": {
+            "ja": "兄は私より三つ上です。",
+            "zh": "哥哥比我大三岁。"
+          }
+        },
+        {
+          "gloss_zh": "而且，不仅……还……（接尾）",
+          "register": "书面正式",
+          "occasion_zh": "接在动词、形容词普通形后构成「～上（に）」，表示在已有情况上再叠加同类因素，偏书面或稍正式。",
+          "example": {
+            "ja": "今日は風が強い上に、雨も降っています。",
+            "zh": "今天不仅风大，而且还在下雨。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "ベッドの上に青いタオルが置いてあります。",
+          "zh": "床上放着一条蓝色毛巾。"
+        },
+        {
+          "ja": "兄は私より三つ上です。",
+          "zh": "哥哥比我大三岁。"
+        },
+        {
+          "ja": "今日は風が強い上に、雨も降っています。",
+          "zh": "今天不仅风大，而且还在下雨。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "上",
+          "kvg_id": "kvg:kanji_04e0a",
+          "stroke_count": 3
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "音变自上古日语 ⟨upe₂⟩ → /upe/ → /ufe/ → /uwe/ → /ue/，源自原始日语 *upay。",
+      "anchor_ref": "kaikki:ja:上|https://en.wiktionary.org/wiki/%E4%B8%8A#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000072",
+      "source_fact_id": "w_000072",
+      "headword": "後ろ",
+      "reading": "うしろ",
+      "furigana": [
+        {
+          "ruby": "後",
+          "rt": "うし"
+        },
+        {
+          "ruby": "ろ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adj-no"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "后面，后方；身后，背后（方向）",
+      "senses": [
+        {
+          "gloss_zh": "后面，后方",
+          "register": "日常通用",
+          "occasion_zh": "表示空间上的后方，常用「名词＋の後ろ（に／で）」。务必与时间上的“以后”「後（あと）」区分开。",
+          "example": {
+            "ja": "駅の後ろに大きな駐車場があります。",
+            "zh": "车站后面有一个大停车场。"
+          }
+        },
+        {
+          "gloss_zh": "身后，背后（方向）",
+          "register": "口语常见",
+          "occasion_zh": "单独指人的身后或物体的背面，常用搭配有「後ろを見る（回头看）」「後ろを向く（背过身去）」。",
+          "example": {
+            "ja": "名前を呼ばれたので、急いで後ろを見ました。",
+            "zh": "因为有人叫我的名字，我连忙回头看了一眼。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "駅の後ろに大きな駐車場があります。",
+          "zh": "车站后面有一个大停车场。"
+        },
+        {
+          "ja": "名前を呼ばれたので、急いで後ろを見ました。",
+          "zh": "因为有人叫我的名字，我连忙回头看了一眼。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "後",
+          "kvg_id": "kvg:kanji_05f8c",
+          "stroke_count": 9
+        },
+        {
+          "kanji": "ろ",
+          "kvg_id": "kvg:kanji_0308d",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上古日语（原始日语 *osirə），见于 712 年《古事记》及 781 年《续日本纪》（万叶假名「宇志呂」）。",
+      "anchor_ref": "kaikki:ja:後ろ|https://en.wiktionary.org/wiki/%E5%BE%8C%E3%82%8D#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000073",
+      "source_fact_id": "w_000073",
+      "headword": "薄い",
+      "reading": "うすい",
+      "furigana": [
+        {
+          "ruby": "薄",
+          "rt": "うす"
+        },
+        {
+          "ruby": "い"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "0,2",
+      "word_layer": "wago",
+      "meaning_zh": "（厚度）薄的；（味道、颜色、妆容等）淡的、清淡的；（毛发、存在感、关心或可能性等）稀疏的、淡薄的",
+      "senses": [
+        {
+          "gloss_zh": "（厚度）薄的",
+          "register": "日常通用",
+          "occasion_zh": "用于纸张、布料、书籍、墙壁、玻璃等物理厚度薄的对象（如「薄い紙」「壁が薄い」）。反义词是「厚い（あつい）」。",
+          "example": {
+            "ja": "このノートは紙が薄いので、裏にインクが染みてしまう。",
+            "zh": "这个笔记本纸很薄，墨水会透到背面。"
+          }
+        },
+        {
+          "gloss_zh": "（味道、颜色、妆容等）淡的、清淡的",
+          "register": "日常通用",
+          "occasion_zh": "形容调味、茶饮、色彩或妆容浓度不高时，中文多译作“淡”（如「味が薄い」「薄い青」）。反义词是「濃い（こい）」。",
+          "example": {
+            "ja": "塩を減らしたせいか、今日のスープは少し味が薄いね。",
+            "zh": "可能是少放了盐，今天的汤味道有点淡啊。"
+          }
+        },
+        {
+          "gloss_zh": "（毛发、存在感、关心或可能性等）稀疏的、淡薄的",
+          "register": "日常通用",
+          "occasion_zh": "引申用于密度低或程度弱的抽象/身体状态，如「髪が薄い」「影が薄い」「関心が薄い」「可能性が薄い」。",
+          "example": {
+            "ja": "雨が降る可能性は薄いが、念のため折り畳み傘を持っていこう。",
+            "zh": "下雨的可能性不大，不过保险起见还是带把折叠伞吧。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "このノートは紙が薄いので、裏にインクが染みてしまう。",
+          "zh": "这个笔记本纸很薄，墨水会透到背面。"
+        },
+        {
+          "ja": "塩を減らしたせいか、今日のスープは少し味が薄いね。",
+          "zh": "可能是少放了盐，今天的汤味道有点淡啊。"
+        },
+        {
+          "ja": "雨が降る可能性は薄いが、念のため折り畳み傘を持っていこう。",
+          "zh": "下雨的可能性不大，不过保险起见还是带把折叠伞吧。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "薄",
+          "kvg_id": "kvg:kanji_08584",
+          "stroke_count": 16
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000074",
+      "source_fact_id": "w_000074",
+      "headword": "歌",
+      "reading": "うた",
+      "furigana": [
+        {
+          "ruby": "歌",
+          "rt": "うた"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "歌曲、歌谣；和歌、短歌、古体诗歌",
+      "senses": [
+        {
+          "gloss_zh": "歌曲、歌谣",
+          "register": "日常通用",
+          "occasion_zh": "最常用的“歌”，常见搭配「歌を歌う」「歌が上手だ」。传统民谣或小调场合偶见异形「唄」，日常流行歌统一写作「歌」。",
+          "example": {
+            "ja": "車の中で懐かしい歌が流れてきて、思わず口ずさんだ。",
+            "zh": "车里放出一首怀念的歌，我忍不住轻声跟着哼了起来。"
+          }
+        },
+        {
+          "gloss_zh": "和歌、短歌、古体诗歌",
+          "register": "书面正式",
+          "occasion_zh": "多用于日本古典文学或短歌语境，动词常配「歌を詠む（よむ）」。现代诗或外国诗歌通常改用「詩（し）」。",
+          "example": {
+            "ja": "平安時代の貴族は、季節の移ろいを題材に多くの歌を詠んだ。",
+            "zh": "平安时代的贵族常以季节变迁为题材创作大量和歌。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "車の中で懐かしい歌が流れてきて、思わず口ずさんだ。",
+          "zh": "车里放出一首怀念的歌，我忍不住轻声跟着哼了起来。"
+        },
+        {
+          "ja": "平安時代の貴族は、季節の移ろいを題材に多くの歌を詠んだ。",
+          "zh": "平安时代的贵族常以季节变迁为题材创作大量和歌。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "歌",
+          "kvg_id": "kvg:kanji_06b4c",
+          "stroke_count": 14
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上代日语，一般认为可追溯至原始日语 *ota。",
+      "anchor_ref": "kaikki:ja:歌|https://en.wiktionary.org/wiki/%E6%AD%8C#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000075",
+      "source_fact_id": "w_000075",
+      "headword": "歌う",
+      "reading": "うたう",
+      "furigana": [
+        {
+          "ruby": "歌",
+          "rt": "うた"
+        },
+        {
+          "ruby": "う"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v5u",
+        "vt",
+        "vi"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "唱、演唱（歌曲）；歌颂、吟咏（情感或理念）",
+      "senses": [
+        {
+          "gloss_zh": "唱、演唱（歌曲）",
+          "register": "日常通用",
+          "occasion_zh": "五段动词（可作他动词或自动词）。说唱哪首歌用「を」（「好きな歌を歌う」），说在哪里唱用「で」（「ステージで歌う」）。否定形是「歌わない」。",
+          "example": {
+            "ja": "友だちとカラオケに行って、夜遅くまで楽しく歌った。",
+            "zh": "和朋友去卡拉 OK，开心地唱到了很晚。"
+          }
+        },
+        {
+          "gloss_zh": "歌颂、吟咏（情感或理念）",
+          "register": "书面正式",
+          "occasion_zh": "常用于乐评、书评或歌词解读，表示作品以歌唱或诗句表达某种主题（如「平和を歌う」「青春を歌う」）。民谣语境偶见「唄う」，古典吟诗写作「詠う」。",
+          "example": {
+            "ja": "このアルバムは、都会で暮らす若者の孤独を静かに歌っている。",
+            "zh": "这张专辑平静地吟唱出在都市里生活的年轻人的孤独。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "友だちとカラオケに行って、夜遅くまで楽しく歌った。",
+          "zh": "和朋友去卡拉 OK，开心地唱到了很晚。"
+        },
+        {
+          "ja": "このアルバムは、都会で暮らす若者の孤独を静かに歌っている。",
+          "zh": "这张专辑平静地吟唱出在都市里生活的年轻人的孤独。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "歌",
+          "kvg_id": "kvg:kanji_06b4c",
+          "stroke_count": 14
+        },
+        {
+          "kanji": "う",
+          "kvg_id": "kvg:kanji_03046",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上代日语，与名词「歌（うた）」同源，最早见于 712 年成书的《古事记》。",
+      "anchor_ref": "kaikki:ja:うたう|https://en.wiktionary.org/wiki/%E3%81%86%E3%81%9F%E3%81%86#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000076",
+      "source_fact_id": "w_000076",
+      "headword": "生まれる",
+      "reading": "うまれる",
+      "furigana": [
+        {
+          "ruby": "生",
+          "rt": "う"
+        },
+        {
+          "ruby": "まれる"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v1",
+        "vi"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "出生、诞生；产生、问世（抽象事物）",
+      "senses": [
+        {
+          "gloss_zh": "出生、诞生",
+          "register": "日常通用",
+          "occasion_zh": "一段自动词，出生的人用「が」，年份用「に」，地点用「で」（「大阪で生まれた」）。强调分娩出产过程时也常见异形「産まれる」。",
+          "example": {
+            "ja": "姉に元気な女の子が生まれて、家族みんなで大喜びしている。",
+            "zh": "姐姐生了个健康的女孩，全家人高兴坏了。"
+          }
+        },
+        {
+          "gloss_zh": "产生、问世（抽象事物）",
+          "register": "日常通用",
+          "occasion_zh": "用于想法、机会、差距、规则、新作品等出现（如「新しいアイデアが生まれる」「誤解が生まれる」）。中文常译作“产生、诞生”。",
+          "example": {
+            "ja": "部署を越えて話し合った結果、面白い企画がいくつも生まれた。",
+            "zh": "跨部门讨论之后，诞生了好几个有意思的企划。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "姉に元気な女の子が生まれて、家族みんなで大喜びしている。",
+          "zh": "姐姐生了个健康的女孩，全家人高兴坏了。"
+        },
+        {
+          "ja": "部署を越えて話し合った結果、面白い企画がいくつも生まれた。",
+          "zh": "跨部门讨论之后，诞生了好几个有意思的企划。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "生",
+          "kvg_id": "kvg:kanji_0751f",
+          "stroke_count": 5
+        },
+        {
+          "kanji": "ま",
+          "kvg_id": "kvg:kanji_0307e",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "れ",
+          "kvg_id": "kvg:kanji_0308c",
+          "stroke_count": 2
+        },
+        {
+          "kanji": "る",
+          "kvg_id": "kvg:kanji_0308b",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由他动词「生む（うむ，生育）」的被动态发展而来，古典日语作下二段活用「生まる」。",
+      "anchor_ref": "kaikki:ja:生まれる|https://en.wiktionary.org/wiki/%E7%94%9F%E3%81%BE%E3%82%8C%E3%82%8B#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000077",
+      "source_fact_id": "w_000077",
+      "headword": "海",
+      "reading": "うみ",
+      "furigana": [
+        {
+          "ruby": "海",
+          "rt": "うみ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "大海、海洋；海边、海滨",
+      "senses": [
+        {
+          "gloss_zh": "大海、海洋",
+          "register": "日常通用",
+          "occasion_zh": "指广阔的海域本身，常见搭配「海が青い」「海を渡る」。指具体大洋专名时用音读词「洋」（如「太平洋」）。",
+          "example": {
+            "ja": "窓を開けると、はるか遠くまで広がる青い海が見えた。",
+            "zh": "一打开窗户，就看见延伸到极远处的蔚蓝大海。"
+          }
+        },
+        {
+          "gloss_zh": "海边、海滨",
+          "register": "口语常见",
+          "occasion_zh": "日常去海边游玩直接说「海に行く」「海で泳ぐ」，不必特意换成「海辺（うみべ）」。",
+          "example": {
+            "ja": "次の日曜日は天気がよさそうなので、海へドライブに行きたい。",
+            "zh": "下周日天气好像不错，我想开车去海边兜风。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "窓を開けると、はるか遠くまで広がる青い海が見えた。",
+          "zh": "一打开窗户，就看见延伸到极远处的蔚蓝大海。"
+        },
+        {
+          "ja": "次の日曜日は天気がよさそうなので、海へドライブに行きたい。",
+          "zh": "下周日天气好像不错，我想开车去海边兜风。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "海",
+          "kvg_id": "kvg:kanji_06d77",
+          "stroke_count": 9
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上代日语，一般认为追溯至原始日语 *omi，其更早词源尚有多种学说。",
+      "anchor_ref": "kaikki:ja:海|https://en.wiktionary.org/wiki/%E6%B5%B7#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000078",
+      "source_fact_id": "w_000078",
+      "headword": "売る",
+      "reading": "うる",
+      "furigana": [
+        {
+          "ruby": "売",
+          "rt": "う"
+        },
+        {
+          "ruby": "る"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v5r",
+        "vt"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "卖、出售；（惯用）博取、宣扬或挑衅",
+      "senses": [
+        {
+          "gloss_zh": "卖、出售",
+          "register": "日常通用",
+          "occasion_zh": "五段他动词，商品用「を」，买家或对象用「に」，地点与成交价均用「で」（「千円で買って千五百円で売る」）。对应自动词是「売れる（畅销、卖掉）」，反义词是「買う」。",
+          "example": {
+            "ja": "もう読まなくなった文庫本を、駅の近くの古本屋に売ってきた。",
+            "zh": "我把不再看的文库本卖给了车站附近的旧书店。"
+          }
+        },
+        {
+          "gloss_zh": "（惯用）博取、宣扬或挑衅",
+          "register": "固定搭配",
+          "occasion_zh": "不表示实物买卖，而用于固定表达，如「名前を売る」（打响名气）、「けんかを売る」（挑衅找茬）、「恩を売る」（卖人情）。",
+          "example": {
+            "ja": "地方の小さな店だが、SNSでの発信のおかげで全国に名前を売った。",
+            "zh": "虽是地方上的小店，但多亏了社交媒体宣传而在全国打响了名气。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "もう読まなくなった文庫本を、駅の近くの古本屋に売ってきた。",
+          "zh": "我把不再看的文库本卖给了车站附近的旧书店。"
+        },
+        {
+          "ja": "地方の小さな店だが、SNSでの発信のおかげで全国に名前を売った。",
+          "zh": "虽是地方上的小店，但多亏了社交媒体宣传而在全国打响了名气。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "売",
+          "kvg_id": "kvg:kanji_058f2",
+          "stroke_count": 7
+        },
+        {
+          "kanji": "る",
+          "kvg_id": "kvg:kanji_0308b",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自上代日语，见于《正仓院文书》中的「宇利」，可追溯至原始日语 *ur-。",
+      "anchor_ref": "kaikki:ja:売る|https://en.wiktionary.org/wiki/%E5%A3%B2%E3%82%8B#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000079",
+      "source_fact_id": "w_000079",
+      "headword": "煩い",
+      "reading": "うるさい",
+      "furigana": [
+        {
+          "ruby": "煩",
+          "rt": "うるさ"
+        },
+        {
+          "ruby": "い"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i",
+        "int"
+      ],
+      "pitch_accent": "3",
+      "word_layer": "wago",
+      "meaning_zh": "吵闹的、喧哗的；啰嗦的、烦人的；挑剔的、讲究的",
+      "senses": [
+        {
+          "gloss_zh": "吵闹的、喧哗的",
+          "register": "日常通用",
+          "occasion_zh": "现代日语中几乎总写作假名「うるさい」（汉字「煩い」较少用，且易与读作「わずらわしい」的词形混淆；「五月蝿い」属借字）。声音来源用「が」标出。",
+          "example": {
+            "ja": "外で工事が始まって、午前中はとてもうるさかった。",
+            "zh": "外面开始施工了，一上午都非常吵。"
+          }
+        },
+        {
+          "gloss_zh": "啰嗦的、烦人的",
+          "register": "口语常见",
+          "occasion_zh": "形容人不停唠叨、催促或规则繁琐让人心烦。单独感叹「うるさい！」相当于“吵死了/别烦我/闭嘴”，语气很冲，切忌对长辈、同事或陌生人说。",
+          "example": {
+            "ja": "同じ注意を何度も繰り返されると、さすがにうるさいと感じてしまう。",
+            "zh": "同一件事被反复提醒好多遍，我也忍不住觉得太啰嗦了。"
+          }
+        },
+        {
+          "gloss_zh": "挑剔的、讲究的",
+          "register": "日常通用",
+          "occasion_zh": "固定搭配「～にうるさい」，表示对某领域要求严格或特别挑剔（如「味にうるさい」「時間にうるさい」）。注意对象前用助词「に」。",
+          "example": {
+            "ja": "父はコーヒーの味にうるさくて、豆から自分でひいている。",
+            "zh": "爸爸对咖啡的味道很挑剔，连豆子都是自己现磨的。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "外で工事が始まって、午前中はとてもうるさかった。",
+          "zh": "外面开始施工了，一上午都非常吵。"
+        },
+        {
+          "ja": "同じ注意を何度も繰り返されると、さすがにうるさいと感じてしまう。",
+          "zh": "同一件事被反复提醒好多遍，我也忍不住觉得太啰嗦了。"
+        },
+        {
+          "ja": "父はコーヒーの味にうるさくて、豆から自分でひいている。",
+          "zh": "爸爸对咖啡的味道很挑剔，连豆子都是自己现磨的。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "煩",
+          "kvg_id": "kvg:kanji_07169",
+          "stroke_count": 13
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "一般推测由古语「心（うる）」与「狭し（さし，狭窄）」复合演变而来，字面接近心里拥塞不畅。",
+      "anchor_ref": "kaikki:ja:うるさい|https://en.wiktionary.org/wiki/%E3%81%86%E3%82%8B%E3%81%95%E3%81%84#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000080",
+      "source_fact_id": "w_000080",
+      "headword": "上着",
+      "reading": "うわぎ",
+      "furigana": [
+        {
+          "ruby": "上",
+          "rt": "うわ"
+        },
+        {
+          "ruby": "着",
+          "rt": "ぎ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "外套、外衣；西装上衣、套装上装",
+      "senses": [
+        {
+          "gloss_zh": "外套、外衣",
+          "register": "日常通用",
+          "occasion_zh": "指穿在衬衫或毛衣最外层的夹克、薄大衣等，配动词「着る」「羽織る」「脱ぐ」。与「下着（内衣）」相对；注意不要把单穿的 T 恤等也一概称为「上着」。",
+          "example": {
+            "ja": "夕方から急に冷え込んできたので、厚手の上着を羽織って出かけた。",
+            "zh": "傍晚开始突然变冷，我披了件厚外套才出门。"
+          }
+        },
+        {
+          "gloss_zh": "西装上衣、套装上装",
+          "register": "日常通用",
+          "occasion_zh": "指成套服装中与裤子、裙子配套的上半身外衣（如「スーツの上着」「制服の上着」）。",
+          "example": {
+            "ja": "会議室が暑かったので、失礼しますと言ってスーツの上着を脱いだ。",
+            "zh": "会议室太热了，我说了句“失礼了”就脱掉了西装上衣。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "夕方から急に冷え込んできたので、厚手の上着を羽織って出かけた。",
+          "zh": "傍晚开始突然变冷，我披了件厚外套才出门。"
+        },
+        {
+          "ja": "会議室が暑かったので、失礼しますと言ってスーツの上着を脱いだ。",
+          "zh": "会议室太热了，我说了句“失礼了”就脱掉了西装上衣。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "上",
+          "kvg_id": "kvg:kanji_04e0a",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "着",
+          "kvg_id": "kvg:kanji_07740",
+          "stroke_count": 12
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由「上（うえ）」的复合前形「うわ」与动词「着る（きる）」连用形浊化后的「ぎ」组合而成。",
+      "anchor_ref": "kaikki:ja:上着|https://en.wiktionary.org/wiki/%E4%B8%8A%E7%9D%80#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000081",
+      "source_fact_id": "w_000081",
+      "headword": "絵",
+      "reading": "え",
+      "furigana": [
+        {
+          "ruby": "絵",
+          "rt": "え"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "kango",
+      "meaning_zh": "图画、绘画、插画；画面、景观感",
+      "senses": [
+        {
+          "gloss_zh": "图画、绘画、插画",
+          "register": "日常通用",
+          "occasion_zh": "日常泛指画作，搭配动词「絵を描く（かく）」；表示“写字”是「字を書く」，同音不同字。艺术绘画等书面语中常用「絵画（かいが）」。",
+          "example": {
+            "ja": "娘は毎日リビングのテーブルで、大好きな動物の絵を描いている。",
+            "zh": "女儿每天都在客厅桌子上画她最喜欢的动物。"
+          }
+        },
+        {
+          "gloss_zh": "画面、景观感",
+          "register": "口语常见",
+          "occasion_zh": "常用搭配「絵になる」（很有画面感、很上镜），用于称赞风景、人物站姿或影视构图漂亮。",
+          "example": {
+            "ja": "夕焼けに染まった川沿いの並木道は、どこを切り取っても絵になる。",
+            "zh": "被晚霞染红的河边林荫道，无论截取哪个角度都如画一般美。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "娘は毎日リビングのテーブルで、大好きな動物の絵を描いている。",
+          "zh": "女儿每天都在客厅桌子上画她最喜欢的动物。"
+        },
+        {
+          "ja": "夕焼けに染まった川沿いの並木道は、どこを切り取っても絵になる。",
+          "zh": "被晚霞染红的河边林荫道，无论截取哪个角度都如画一般美。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "絵",
+          "kvg_id": "kvg:kanji_07d75",
+          "stroke_count": 12
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000082",
+      "source_fact_id": "w_000082",
+      "headword": "映画",
+      "reading": "えいが",
+      "furigana": [
+        {
+          "ruby": "映",
+          "rt": "えい"
+        },
+        {
+          "ruby": "画",
+          "rt": "が"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "1,0",
+      "word_layer": "wasei_kango",
+      "meaning_zh": "电影、影片",
+      "senses": [
+        {
+          "gloss_zh": "电影、影片",
+          "register": "日常通用",
+          "occasion_zh": "指电影作品本身，常见搭配「映画を見る／観る」「映画に出る（出演）」「映画を撮る（拍摄）」。注意与放映场所「映画館」区分开。",
+          "example": {
+            "ja": "週末に話題の映画を見たら、思った以上に感動して泣いてしまった。",
+            "zh": "周末去看了热门电影，比想象中还感人，我都看哭了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "週末に話題の映画を見たら、思った以上に感動して泣いてしまった。",
+          "zh": "周末去看了热门电影，比想象中还感人，我都看哭了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "映",
+          "kvg_id": "kvg:kanji_06620",
+          "stroke_count": 9
+        },
+        {
+          "kanji": "画",
+          "kvg_id": "kvg:kanji_0753b",
+          "stroke_count": 8
+        }
+      ],
+      "etymology_tier": "compound_analysis",
+      "etymology_note": "由「映（投映、放映）」与「画（画面、影像）」复合而成，指投映在银幕上的动态影像。",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000083",
+      "source_fact_id": "w_000083",
+      "headword": "映画館",
+      "reading": "えいがかん",
+      "furigana": [
+        {
+          "ruby": "映",
+          "rt": "えい"
+        },
+        {
+          "ruby": "画",
+          "rt": "が"
+        },
+        {
+          "ruby": "館",
+          "rt": "かん"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "3",
+      "word_layer": "wasei_kango",
+      "meaning_zh": "电影院、影院",
+      "senses": [
+        {
+          "gloss_zh": "电影院、影院",
+          "register": "日常通用",
+          "occasion_zh": "指放映电影的场所，搭配「映画館に行く」「映画館で見る」。大型商业综合体内的多厅影院也常称「シネコン」或「シネマ」。",
+          "example": {
+            "ja": "家でも配信を見られるけれど、大迫力の作品はやはり映画館で楽しみたい。",
+            "zh": "虽说在家也能看流媒体，但震撼感强的作品果然还是想去电影院欣赏。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "家でも配信を見られるけれど、大迫力の作品はやはり映画館で楽しみたい。",
+          "zh": "虽说在家也能看流媒体，但震撼感强的作品果然还是想去电影院欣赏。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "映",
+          "kvg_id": "kvg:kanji_06620",
+          "stroke_count": 9
+        },
+        {
+          "kanji": "画",
+          "kvg_id": "kvg:kanji_0753b",
+          "stroke_count": 8
+        },
+        {
+          "kanji": "館",
+          "kvg_id": "kvg:kanji_09928",
+          "stroke_count": 16
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由「映画（えいが，电影）」与后缀「館（かん，场馆建筑）」复合而成。",
+      "anchor_ref": "kaikki:ja:映画館|https://en.wiktionary.org/wiki/%E6%98%A0%E7%94%BB%E9%A4%A8#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000084",
+      "source_fact_id": "w_000084",
+      "headword": "英語",
+      "reading": "えいご",
+      "furigana": [
+        {
+          "ruby": "英",
+          "rt": "えい"
+        },
+        {
+          "ruby": "語",
+          "rt": "ご"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "kango",
+      "meaning_zh": "英语、英文",
+      "senses": [
+        {
+          "gloss_zh": "英语、英文",
+          "register": "日常通用",
+          "occasion_zh": "“用英语”用工具/方式助词「で」（「英語で話す」「英語で書く」），“会/懂英语”用「が」（「英語が話せる」「英語ができる」）。",
+          "example": {
+            "ja": "海外からのお客様が来られたので、久しぶりに英語で道案内をした。",
+            "zh": "有海外客人来访，我久违地用英语指了路。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "海外からのお客様が来られたので、久しぶりに英語で道案内をした。",
+          "zh": "有海外客人来访，我久违地用英语指了路。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "英",
+          "kvg_id": "kvg:kanji_082f1",
+          "stroke_count": 8
+        },
+        {
+          "kanji": "語",
+          "kvg_id": "kvg:kanji_08a9e",
+          "stroke_count": 14
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由「英（えい，英国）」与「語（ご，语言）」构成；一般认为借自汉语「英語」，或为日本自行复合的汉字词。",
+      "anchor_ref": "kaikki:ja:英語|https://en.wiktionary.org/wiki/%E8%8B%B1%E8%AA%9E#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000085",
+      "source_fact_id": "w_000085",
+      "headword": "ええ",
+      "reading": "ええ",
+      "furigana": [],
+      "jlpt_level": "N5",
+      "pos": [
+        "int",
+        "adj-f"
+      ],
+      "pitch_accent": "1,2,0",
+      "word_layer": "wago",
+      "meaning_zh": "嗯、是的、对；诶？啊？（惊讶、反问或思索停顿）",
+      "senses": [
+        {
+          "gloss_zh": "嗯、是的、对",
+          "register": "礼貌表达",
+          "occasion_zh": "介于正式的「はい」与随意的「うん」之间，语气柔和自然，多用于日常聊天回应平辈、同事或长辈。严肃汇报、被点名答到或初次正式应答时优先用「はい」。",
+          "example": {
+            "ja": "明日の集合は九時でしたよね。ええ、駅前で待ち合わせましょう。",
+            "zh": "明天是九点集合对吧？嗯，我们在车站前碰头吧。"
+          }
+        },
+        {
+          "gloss_zh": "诶？啊？（惊讶、反问或思索停顿）",
+          "register": "口语常见",
+          "occasion_zh": "句尾上扬时表达意外或没听清（如「ええ、本当ですか」；惊讶较强时常带促音写作「ええっ」）；低平拉长时用作缓冲或思考（“呃、这个嘛”）。与表肯定的平降调区分语调。",
+          "example": {
+            "ja": "ええっ、もう電車が出ちゃったんですか？間に合うと思ったのに。",
+            "zh": "诶，电车已经开走了吗？我还以为能赶上呢。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "明日の集合は九時でしたよね。ええ、駅前で待ち合わせましょう。",
+          "zh": "明天是九点集合对吧？嗯，我们在车站前碰头吧。"
+        },
+        {
+          "ja": "ええっ、もう電車が出ちゃったんですか？間に合うと思ったのに。",
+          "zh": "诶，电车已经开走了吗？我还以为能赶上呢。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "え",
+          "kvg_id": "kvg:kanji_03048",
+          "stroke_count": 2
+        },
+        {
+          "kanji": "え",
+          "kvg_id": "kvg:kanji_03048",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "一般认为由表示“好、可以”的「良い（えい）」音变而来。",
+      "anchor_ref": "kaikki:ja:ええ|https://en.wiktionary.org/wiki/%E3%81%88%E3%81%88#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000086",
+      "source_fact_id": "w_000086",
+      "headword": "駅",
+      "reading": "えき",
+      "furigana": [
+        {
+          "ruby": "駅",
+          "rt": "えき"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "ctr"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "kango",
+      "meaning_zh": "车站（铁路、地铁、电车站）；站（计算相隔站数的量词）",
+      "senses": [
+        {
+          "gloss_zh": "车站（铁路、地铁、电车站）",
+          "register": "日常通用",
+          "occasion_zh": "通常专指轨道交通车站；公交车站叫「バス停（てい）」。常用「駅に着く」「駅で降りる」「駅から歩く」。",
+          "example": {
+            "ja": "朝の通勤ラッシュで、駅構内はかなりの人混みになっていた。",
+            "zh": "早高峰通勤期间，车站大厅里挤满了人。"
+          }
+        },
+        {
+          "gloss_zh": "站（计算相隔站数的量词）",
+          "register": "日常通用",
+          "occasion_zh": "接在数词后计数站数，前两个数字惯用训读「一駅（ひとえき）」「二駅（ふたえき）」，3 站及以上多用音读「三駅（さんえき）」。",
+          "example": {
+            "ja": "いい運動になるので、帰りは一駅手前で降りて歩くことが多い。",
+            "zh": "为了好好锻炼身体，我回家经常提前一站下车走回去。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "朝の通勤ラッシュで、駅構内はかなりの人混みになっていた。",
+          "zh": "早高峰通勤期间，车站大厅里挤满了人。"
+        },
+        {
+          "ja": "いい運動になるので、帰りは一駅手前で降りて歩くことが多い。",
+          "zh": "为了好好锻炼身体，我回家经常提前一站下车走回去。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "駅",
+          "kvg_id": "kvg:kanji_099c5",
+          "stroke_count": 14
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "现行新字体「駅」由旧字体「驛」简化而来（右侧「睪」简化为「尺」）。",
+      "anchor_ref": "kaikki:ja:駅|https://en.wiktionary.org/wiki/%E9%A7%85#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000087",
+      "source_fact_id": "w_000087",
+      "headword": "鉛筆",
+      "reading": "えんぴつ",
+      "furigana": [
+        {
+          "ruby": "鉛",
+          "rt": "えん"
+        },
+        {
+          "ruby": "筆",
+          "rt": "ぴつ"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "kango",
+      "meaning_zh": "铅笔",
+      "senses": [
+        {
+          "gloss_zh": "铅笔",
+          "register": "日常通用",
+          "occasion_zh": "量词用「本（ほん）」（「鉛筆を二本買う」），常用搭配「鉛筆で書く」「鉛筆を削る（けずる，削铅笔）」。自动铅笔叫「シャープペンシル」，简称「シャーペン」。",
+          "example": {
+            "ja": "試験のマークシートを塗るので、濃い鉛筆を三本削って準備した。",
+            "zh": "因为考试要涂答题卡，我削好了三支深色铅笔做准备。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "試験のマークシートを塗るので、濃い鉛筆を三本削って準備した。",
+          "zh": "因为考试要涂答题卡，我削好了三支深色铅笔做准备。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "鉛",
+          "kvg_id": "kvg:kanji_0925b",
+          "stroke_count": 13
+        },
+        {
+          "kanji": "筆",
+          "kvg_id": "kvg:kanji_07b46",
+          "stroke_count": 12
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "一般认为是英语“lead pencil”的仿译词，汉字读音源自中古汉语「鉛筆」。",
+      "anchor_ref": "kaikki:ja:鉛筆|https://en.wiktionary.org/wiki/%E9%89%9B%E7%AD%86#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000088",
+      "source_fact_id": "w_000088",
+      "headword": "美味しい",
+      "reading": "おいしい",
+      "furigana": [
+        {
+          "ruby": "美味",
+          "rt": "おい"
+        },
+        {
+          "ruby": "しい"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "0,3",
+      "word_layer": "wago",
+      "meaning_zh": "好吃的、美味的、好喝的；（条件、利益等）划算的、诱人的",
+      "senses": [
+        {
+          "gloss_zh": "好吃的、美味的、好喝的",
+          "register": "日常通用",
+          "occasion_zh": "既形容食物也形容饮品（如「このお茶は美味しい」）。日常书写常作假名「おいしい」。随意的口语「うまい」语气偏粗放，对长辈、上司或正式场合优先用「美味しい」。",
+          "example": {
+            "ja": "駅裏に見つけた小さなパン屋のクロワッサンは、驚くほど美味しかった。",
+            "zh": "我在车站后面发现的那家小面包店的牛角包，好吃得让人惊讶。"
+          }
+        },
+        {
+          "gloss_zh": "（条件、利益等）划算的、诱人的",
+          "register": "口语常见",
+          "occasion_zh": "引申义，常见搭配「美味しい話」（听起来很赚的好事，常暗含“未必靠谱”的警惕）、「美味しい役」（轻松又出彩的角色）。",
+          "example": {
+            "ja": "そんなに美味しい話が簡単にあるはずないので、よく確認したほうがいい。",
+            "zh": "哪有那么容易碰上的大好事，还是好好确认一下比较稳妥。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "駅裏に見つけた小さなパン屋のクロワッサンは、驚くほど美味しかった。",
+          "zh": "我在车站后面发现的那家小面包店的牛角包，好吃得让人惊讶。"
+        },
+        {
+          "ja": "そんなに美味しい話が簡単にあるはずないので、よく確認したほうがいい。",
+          "zh": "哪有那么容易碰上的大好事，还是好好确认一下比较稳妥。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "美",
+          "kvg_id": "kvg:kanji_07f8e",
+          "stroke_count": 9
+        },
+        {
+          "kanji": "味",
+          "kvg_id": "kvg:kanji_05473",
+          "stroke_count": 8
+        },
+        {
+          "kanji": "し",
+          "kvg_id": "kvg:kanji_03057",
+          "stroke_count": 1
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "源自接头词「御（お）」与古语「いしい（美好、可口）」，其“美味”义经由女房词用法演变而来。",
+      "anchor_ref": "kaikki:ja:美味しい|https://en.wiktionary.org/wiki/%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%84#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000089",
+      "source_fact_id": "w_000089",
+      "headword": "多い",
+      "reading": "おおい",
+      "furigana": [
+        {
+          "ruby": "多",
+          "rt": "おお"
+        },
+        {
+          "ruby": "い"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "1,2",
+      "word_layer": "wago",
+      "meaning_zh": "（数量）多的、大量的；频繁的、常发生的",
+      "senses": [
+        {
+          "gloss_zh": "（数量）多的、大量的",
+          "register": "日常通用",
+          "occasion_zh": "初学者高频坑：「多い」通常不能直接修饰名词（避免说「多い人」），作定语须改用「多くの人」或「たくさんの人」；作谓语直接说「人が多い」。反义词「少ない」。",
+          "example": {
+            "ja": "休日のこの商店街は、観光客が多くていつもにぎやかだ。",
+            "zh": "一到休息日，这条商业街游客很多，总是非常热闹。"
+          }
+        },
+        {
+          "gloss_zh": "频繁的、常发生的",
+          "register": "日常通用",
+          "occasion_zh": "接在天气、失误、活动等名词后表示发生频率高，如「雨が多い地域」「ミスが多い」「残業が多い」。",
+          "example": {
+            "ja": "梅雨の時期は雨が多くて、洗濯物がなかなか乾かない。",
+            "zh": "梅雨季雨水很多，洗好的衣服总是不容易干。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "休日のこの商店街は、観光客が多くていつもにぎやかだ。",
+          "zh": "一到休息日，这条商业街游客很多，总是非常热闹。"
+        },
+        {
+          "ja": "梅雨の時期は雨が多くて、洗濯物がなかなか乾かない。",
+          "zh": "梅雨季雨水很多，洗好的衣服总是不容易干。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "多",
+          "kvg_id": "kvg:kanji_0591a",
+          "stroke_count": 6
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000090",
+      "source_fact_id": "w_000090",
+      "headword": "大きい",
+      "reading": "おおきい",
+      "furigana": [
+        {
+          "ruby": "大",
+          "rt": "おお"
+        },
+        {
+          "ruby": "きい"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "3",
+      "word_layer": "wago",
+      "meaning_zh": "（体积、尺寸）大的；（声音、动静）响亮的、大的；（程度、差距、影响）显著的、重大的",
+      "senses": [
+        {
+          "gloss_zh": "（体积、尺寸）大的",
+          "register": "日常通用",
+          "occasion_zh": "既可作谓语也可直接修饰名词（「大きい箱」「部屋が大きい」）。想突出主观印象或修饰抽象名词时常改用连体词「大きな」。反义词「小さい」。",
+          "example": {
+            "ja": "思ったより荷物が大きくて、スーツケースに収まらなかった。",
+            "zh": "行李比想的要大，没能塞进行李箱里。"
+          }
+        },
+        {
+          "gloss_zh": "（声音、动静）响亮的、大的",
+          "register": "日常通用",
+          "occasion_zh": "中文常说“声音大、动静大”，日语用「声が大きい」「大きい音」。",
+          "example": {
+            "ja": "図書館では静かにしなければならないので、大きい声を出さないでください。",
+            "zh": "图书馆里必须保持安静，请不要大声说话。"
+          }
+        },
+        {
+          "gloss_zh": "（程度、差距、影响）显著的、重大的",
+          "register": "日常通用",
+          "occasion_zh": "用于描述差距、变化、问题、效果等规模或分量大（如「差が大きい」「被害が大きい」）。",
+          "example": {
+            "ja": "この運動は健康への効果が大きいと、医師から詳しく説明された。",
+            "zh": "医生详细说明了这项运动对健康很有效果。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "思ったより荷物が大きくて、スーツケースに収まらなかった。",
+          "zh": "行李比想的要大，没能塞进行李箱里。"
+        },
+        {
+          "ja": "図書館では静かにしなければならないので、大きい声を出さないでください。",
+          "zh": "图书馆里必须保持安静，请不要大声说话。"
+        },
+        {
+          "ja": "この運動は健康への効果が大きいと、医師から詳しく説明された。",
+          "zh": "医生详细说明了这项运动对健康很有效果。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "大",
+          "kvg_id": "kvg:kanji_05927",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "き",
+          "kvg_id": "kvg:kanji_0304d",
+          "stroke_count": 4
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "出现于室町时代，由古形容词「大き（おおき）」经音变发展而来（/opoki/ → /oːkiː/）。",
+      "anchor_ref": "kaikki:ja:大きい|https://en.wiktionary.org/wiki/%E5%A4%A7%E3%81%8D%E3%81%84#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000091",
+      "source_fact_id": "w_000091",
+      "headword": "大きな",
+      "reading": "おおきな",
+      "furigana": [
+        {
+          "ruby": "大",
+          "rt": "おお"
+        },
+        {
+          "ruby": "きな"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-pn"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "大大的、巨大的（仅作定语）；宏大的、重大的（修饰抽象名词）",
+      "senses": [
+        {
+          "gloss_zh": "大大的、巨大的（仅作定语）",
+          "register": "日常通用",
+          "occasion_zh": "连体词（adj-pn），只能直接放在名词前修饰，不能作谓语（不能说「この箱は大きなです」，须改用「大きい」）。修饰具体事物时常比「大きい」更带画面感或主观感。",
+          "example": {
+            "ja": "公園の真ん中にある大きな木の下で、弁当を広げて食べた。",
+            "zh": "我们在公园中央那棵大树下铺开便当吃了起来。"
+          }
+        },
+        {
+          "gloss_zh": "宏大的、重大的（修饰抽象名词）",
+          "register": "日常通用",
+          "occasion_zh": "修饰梦想、影响、变化、力量、问题等抽象名词时，日本人通常更偏好「大きな」（如「大きな夢」「大きな影響」「大きな声」）。反义词「小さな」。",
+          "example": {
+            "ja": "先生の何気ない一言が、私の進路を決める大きなきっかけになった。",
+            "zh": "老师不经意的一句话，成了决定我未来方向的重要契机。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "公園の真ん中にある大きな木の下で、弁当を広げて食べた。",
+          "zh": "我们在公园中央那棵大树下铺开便当吃了起来。"
+        },
+        {
+          "ja": "先生の何気ない一言が、私の進路を決める大きなきっかけになった。",
+          "zh": "老师不经意的一句话，成了决定我未来方向的重要契机。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "大",
+          "kvg_id": "kvg:kanji_05927",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "き",
+          "kvg_id": "kvg:kanji_0304d",
+          "stroke_count": 4
+        },
+        {
+          "kanji": "な",
+          "kvg_id": "kvg:kanji_0306a",
+          "stroke_count": 4
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "出现于室町时代，由古形容词「大き」后接「な」构成连体修饰形式（/opoki na/ → /oːki na/）。",
+      "anchor_ref": "kaikki:ja:大きな|https://en.wiktionary.org/wiki/%E5%A4%A7%E3%81%8D%E3%81%AA#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000092",
+      "source_fact_id": "w_000092",
+      "headword": "大勢",
+      "reading": "おおぜい",
+      "furigana": [
+        {
+          "ruby": "大",
+          "rt": "おお"
+        },
+        {
+          "ruby": "勢",
+          "rt": "ぜい"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "adj-no",
+        "adv"
+      ],
+      "pitch_accent": "3",
+      "word_layer": "kango",
+      "meaning_zh": "许多人、众多人群；大批地、很多人一起（副词）",
+      "senses": [
+        {
+          "gloss_zh": "许多人、众多人群",
+          "register": "日常通用",
+          "occasion_zh": "只用于形容人数多，不能用于物品或动物（物品多用「たくさん」「多い」）。作定语时加「の」（「大勢の人」）。注意同形异读词「大勢（たいせい）」意为“大局、大势”。",
+          "example": {
+            "ja": "駅前の広場には大勢の人が集まって、花火を見上げていた。",
+            "zh": "车站前的广场聚集了许多人，大家都在抬头看烟花。"
+          }
+        },
+        {
+          "gloss_zh": "大批地、很多人一起（副词）",
+          "register": "日常通用",
+          "occasion_zh": "可直接作副词修饰动词，不需加「に」（如「大勢集まる」「大勢来る」）。",
+          "example": {
+            "ja": "新しいパン屋がオープンしたせいか、朝から客が大勢並んでいる。",
+            "zh": "大概是新面包店开业了，从早上起就有好多客人在排队。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "駅前の広場には大勢の人が集まって、花火を見上げていた。",
+          "zh": "车站前的广场聚集了许多人，大家都在抬头看烟花。"
+        },
+        {
+          "ja": "新しいパン屋がオープンしたせいか、朝から客が大勢並んでいる。",
+          "zh": "大概是新面包店开业了，从早上起就有好多客人在排队。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "大",
+          "kvg_id": "kvg:kanji_05927",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "勢",
+          "kvg_id": "kvg:kanji_052e2",
+          "stroke_count": 13
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "一般认为源自汉字词「大勢（たいぜい）」的读音演变，前字改用训读「おお」构成汤桶读法（混种词）。",
+      "anchor_ref": "kaikki:ja:大勢|https://en.wiktionary.org/wiki/%E5%A4%A7%E5%8B%A2#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000093",
+      "source_fact_id": "w_000093",
+      "headword": "お母さん",
+      "reading": "おかあさん",
+      "furigana": [
+        {
+          "ruby": "お"
+        },
+        {
+          "ruby": "母",
+          "rt": "かあ"
+        },
+        {
+          "ruby": "さん"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n",
+        "pn"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "妈妈、母亲；（亲切称呼）阿姨、老板娘",
+      "senses": [
+        {
+          "gloss_zh": "妈妈、母亲",
+          "register": "礼貌表达",
+          "occasion_zh": "当面称呼自己母亲或提及对方母亲时用「お母さん」；向外人谈及自己母亲时改用谦称「母（はは）」。更正式尊敬场合称对方母亲用「お母様」。",
+          "example": {
+            "ja": "昨日、田舎のお母さんから季節の果物がたくさん届いた。",
+            "zh": "昨天老家的妈妈寄来了很多当季水果。"
+          }
+        },
+        {
+          "gloss_zh": "（亲切称呼）阿姨、老板娘",
+          "register": "口语常见",
+          "occasion_zh": "有时用来称呼街坊已婚年长女性或家常小店老板娘。注意对年轻女性或商务场合客户不要这样称呼，以免失礼。",
+          "example": {
+            "ja": "近所の定食屋のお母さんは、いつも明るく声をかけてくれる。",
+            "zh": "附近套餐店的老板娘总是特别热情地跟人打招呼。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "昨日、田舎のお母さんから季節の果物がたくさん届いた。",
+          "zh": "昨天老家的妈妈寄来了很多当季水果。"
+        },
+        {
+          "ja": "近所の定食屋のお母さんは、いつも明るく声をかけてくれる。",
+          "zh": "附近套餐店的老板娘总是特别热情地跟人打招呼。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "お",
+          "kvg_id": "kvg:kanji_0304a",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "母",
+          "kvg_id": "kvg:kanji_06bcd",
+          "stroke_count": 5
+        },
+        {
+          "kanji": "さ",
+          "kvg_id": "kvg:kanji_03055",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "ん",
+          "kvg_id": "kvg:kanji_03093",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "表层结构为美化前缀「お」＋「母（かあ）」＋敬称后缀「さん」；历史上由较早的「おかかさま」音变而来。",
+      "anchor_ref": "kaikki:ja:お母さん|https://en.wiktionary.org/wiki/%E3%81%8A%E6%AF%8D%E3%81%95%E3%82%93#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000094",
+      "source_fact_id": "w_000094",
+      "headword": "お菓子",
+      "reading": "おかし",
+      "furigana": [
+        {
+          "ruby": "お"
+        },
+        {
+          "ruby": "菓",
+          "rt": "か"
+        },
+        {
+          "ruby": "子",
+          "rt": "し"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "kango",
+      "meaning_zh": "点心、零食、糕点、糖果",
+      "senses": [
+        {
+          "gloss_zh": "点心、零食、糕点、糖果",
+          "register": "日常通用",
+          "occasion_zh": "范围较宽，包含薯片、饼干、巧克力、蛋糕以及日式点心（「和菓子」「洋菓子」）。日常对话几乎总带美化前缀「お」说「お菓子」。",
+          "example": {
+            "ja": "旅行のお土産に、地元の駅で買ったお菓子を同僚に配った。",
+            "zh": "我把在当地车站买的点心当做旅行伴手礼分给了同事。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "旅行のお土産に、地元の駅で買ったお菓子を同僚に配った。",
+          "zh": "我把在当地车站买的点心当做旅行伴手礼分给了同事。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "お",
+          "kvg_id": "kvg:kanji_0304a",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "菓",
+          "kvg_id": "kvg:kanji_083d3",
+          "stroke_count": 11
+        },
+        {
+          "kanji": "子",
+          "kvg_id": "kvg:kanji_05b50",
+          "stroke_count": 3
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由美化前缀「御（お）」加汉字词「菓子（かし，点心糕点）」构成。",
+      "anchor_ref": "kaikki:ja:お菓子|https://en.wiktionary.org/wiki/%E3%81%8A%E8%8F%93%E5%AD%90#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000095",
+      "source_fact_id": "w_000095",
+      "headword": "お金",
+      "reading": "おかね",
+      "furigana": [
+        {
+          "ruby": "お"
+        },
+        {
+          "ruby": "金",
+          "rt": "かね"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "钱、金钱、货币；费用、开销、资金",
+      "senses": [
+        {
+          "gloss_zh": "钱、金钱、货币",
+          "register": "日常通用",
+          "occasion_zh": "日常表达通常加美化前缀「お」；省略「お」单说「金」语气偏直白粗放（多见于男性随意口语或固定表达）。搭配「お金を稼ぐ」「お金が貯まる」。",
+          "example": {
+            "ja": "最近は買い物をカードで済ませるので、あまりお金を持ち歩かない。",
+            "zh": "最近买东西都用卡结账，我不太随身带钱了。"
+          }
+        },
+        {
+          "gloss_zh": "费用、开销、资金",
+          "register": "日常通用",
+          "occasion_zh": "常用于描述某件事的开销，固定搭配「～にお金がかかる」（在……上花钱）。",
+          "example": {
+            "ja": "一人暮らしを始めると、思っていた以上に光熱費にお金がかかる。",
+            "zh": "开始一个人住以后，水电燃气费比预想的还要花钱。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "最近は買い物をカードで済ませるので、あまりお金を持ち歩かない。",
+          "zh": "最近买东西都用卡结账，我不太随身带钱了。"
+        },
+        {
+          "ja": "一人暮らしを始めると、思っていた以上に光熱費にお金がかかる。",
+          "zh": "开始一个人住以后，水电燃气费比预想的还要花钱。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "お",
+          "kvg_id": "kvg:kanji_0304a",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "金",
+          "kvg_id": "kvg:kanji_091d1",
+          "stroke_count": 8
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由美化前缀「御（お）」加和语词「金（かね，金钱）」构成。",
+      "anchor_ref": "kaikki:ja:お金|https://en.wiktionary.org/wiki/%E3%81%8A%E9%87%91#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000096",
+      "source_fact_id": "w_000096",
+      "headword": "起きる",
+      "reading": "おきる",
+      "furigana": [
+        {
+          "ruby": "起",
+          "rt": "お"
+        },
+        {
+          "ruby": "きる"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v1",
+        "vi"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "起床、醒来；站起、坐起、直起身；发生、产生（事件、故障等）",
+      "senses": [
+        {
+          "gloss_zh": "起床、醒来",
+          "register": "日常通用",
+          "occasion_zh": "一段自动词，注意否定形是「起きない」（切勿误变作「起きらない」）。对应他动词是「起こす（おこす，叫醒）」。",
+          "example": {
+            "ja": "目覚まし時計が鳴らなくて、今朝はいつもより一時間遅く起きた。",
+            "zh": "闹钟没响，今早我比平时晚起了一个小时。"
+          }
+        },
+        {
+          "gloss_zh": "站起、坐起、直起身",
+          "register": "日常通用",
+          "occasion_zh": "指从躺着或摔倒的姿势起身（如「ベッドから起きる」「転んですぐ起きる」）。",
+          "example": {
+            "ja": "猫が膝の上でぐっすり寝ていて、しばらくベッドから起きられなかった。",
+            "zh": "猫在我腿上睡得特别香，害我好一会儿都没法从床上起身。"
+          }
+        },
+        {
+          "gloss_zh": "发生、产生（事件、故障等）",
+          "register": "日常通用",
+          "occasion_zh": "用于事故、灾害、问题等出现（如「事故が起きる」「トラブルが起きる」）。书面中同义的「起こる（おこる）」也常见，两者都是自动词。",
+          "example": {
+            "ja": "システムに不具合が起きたため、今朝の予約手続きは一時停止している。",
+            "zh": "因为系统出了故障，今天早上的预约手续暂时停止了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "目覚まし時計が鳴らなくて、今朝はいつもより一時間遅く起きた。",
+          "zh": "闹钟没响，今早我比平时晚起了一个小时。"
+        },
+        {
+          "ja": "猫が膝の上でぐっすり寝ていて、しばらくベッドから起きられなかった。",
+          "zh": "猫在我腿上睡得特别香，害我好一会儿都没法从床上起身。"
+        },
+        {
+          "ja": "システムに不具合が起きたため、今朝の予約手続きは一時停止している。",
+          "zh": "因为系统出了故障，今天早上的预约手续暂时停止了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "起",
+          "kvg_id": "kvg:kanji_08d77",
+          "stroke_count": 10
+        },
+        {
+          "kanji": "き",
+          "kvg_id": "kvg:kanji_0304d",
+          "stroke_count": 4
+        },
+        {
+          "kanji": "る",
+          "kvg_id": "kvg:kanji_0308b",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由上代日语上二段活用动词「起く（おく）」自然演变而来，可追溯至原始日语 *əku。",
+      "anchor_ref": "kaikki:ja:起きる|https://en.wiktionary.org/wiki/%E8%B5%B7%E3%81%8D%E3%82%8B#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000097",
+      "source_fact_id": "w_000097",
+      "headword": "置く",
+      "reading": "おく",
+      "furigana": [
+        {
+          "ruby": "置",
+          "rt": "お"
+        },
+        {
+          "ruby": "く"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v5k",
+        "vt",
+        "aux-v"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "放、放置、摆放；（～ておく）事先做好、保持原状；留出（间隔）、设立（机构）",
+      "senses": [
+        {
+          "gloss_zh": "放、放置、摆放",
+          "register": "日常通用",
+          "occasion_zh": "五段他动词，物品用「を」，位置用「に」（「机の上に本を置く」）。与“放进去”的「入れる」区分开。",
+          "example": {
+            "ja": "濡れた傘は玄関の外に置いて、乾いてから中にしまってください。",
+            "zh": "湿的雨伞请放在玄关外面，等干了再收到里面。"
+          }
+        },
+        {
+          "gloss_zh": "（～ておく）事先做好、保持原状",
+          "register": "日常通用",
+          "occasion_zh": "补助动词用法，接动词「て」形后常写作假名「～ておく」（口语常约音为「～とく」），表示提前准备（「予約しておく」）或让某状态暂且保持（「開けておく」）。",
+          "example": {
+            "ja": "明日の朝すぐに出かけられるように、今夜のうちに荷物をまとめておきます。",
+            "zh": "为了明天一早能立刻出门，我今晚先把行李收拾好。"
+          }
+        },
+        {
+          "gloss_zh": "留出（间隔）、设立（机构）",
+          "register": "书面正式",
+          "occasion_zh": "用于表示隔开时间/距离或设置据点、职务（如「間を置く」「本社を置く」「信頼を置く」）。",
+          "example": {
+            "ja": "その会社は大阪に本社を置きつつ、各地に小さな支店を展開している。",
+            "zh": "那家公司总部设在大阪，同时在各地开设了小型分店。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "濡れた傘は玄関の外に置いて、乾いてから中にしまってください。",
+          "zh": "湿的雨伞请放在玄关外面，等干了再收到里面。"
+        },
+        {
+          "ja": "明日の朝すぐに出かけられるように、今夜のうちに荷物をまとめておきます。",
+          "zh": "为了明天一早能立刻出门，我今晚先把行李收拾好。"
+        },
+        {
+          "ja": "その会社は大阪に本社を置きつつ、各地に小さな支店を展開している。",
+          "zh": "那家公司总部设在大阪，同时在各地开设了小型分店。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "置",
+          "kvg_id": "kvg:kanji_07f6e",
+          "stroke_count": 13
+        },
+        {
+          "kanji": "く",
+          "kvg_id": "kvg:kanji_0304f",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000098",
+      "source_fact_id": "w_000098",
+      "headword": "奥さん",
+      "reading": "おくさん",
+      "furigana": [
+        {
+          "ruby": "奥",
+          "rt": "おく"
+        },
+        {
+          "ruby": "さん"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "1",
+      "word_layer": "wago",
+      "meaning_zh": "夫人、太太（称呼他人的妻子）；（当面招呼）太太、夫人、大姐",
+      "senses": [
+        {
+          "gloss_zh": "夫人、太太（称呼他人的妻子）",
+          "register": "礼貌表达",
+          "occasion_zh": "仅用于称呼别人的妻子（如「田中さんの奥さん」），绝不能用来向外人称呼自己的妻子（自称自己妻子用「妻（つま）」）。更郑重的场合用「奥様」。",
+          "example": {
+            "ja": "高橋さんの奥さんはとても料理が上手で、よく手作りパンをくれる。",
+            "zh": "高桥先生的太太非常擅长做饭，经常送我们手工面包。"
+          }
+        },
+        {
+          "gloss_zh": "（当面招呼）太太、夫人、大姐",
+          "register": "口语常见",
+          "occasion_zh": "街坊店员直接招呼主妇或已婚女性时也会使用。但在现代职场或不确定对方是否已婚时，应尽量避免随意使用。",
+          "example": {
+            "ja": "八百屋のおじさんが「奥さん、今日は大根が安いですよ」と声をかけた。",
+            "zh": "蔬菜店的大叔招呼道：“太太，今天的白萝卜很便宜哦。”"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "高橋さんの奥さんはとても料理が上手で、よく手作りパンをくれる。",
+          "zh": "高桥先生的太太非常擅长做饭，经常送我们手工面包。"
+        },
+        {
+          "ja": "八百屋のおじさんが「奥さん、今日は大根が安いですよ」と声をかけた。",
+          "zh": "蔬菜店的大叔招呼道：“太太，今天的白萝卜很便宜哦。”"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "奥",
+          "kvg_id": "kvg:kanji_05965",
+          "stroke_count": 12
+        },
+        {
+          "kanji": "さ",
+          "kvg_id": "kvg:kanji_03055",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "ん",
+          "kvg_id": "kvg:kanji_03093",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "由敬称「奥様（おくさま）」变化而来，相当于「奥（おく）」加敬称后缀「さん」。",
+      "anchor_ref": "kaikki:ja:奥さん|https://en.wiktionary.org/wiki/%E5%A5%A5%E3%81%95%E3%82%93#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000099",
+      "source_fact_id": "w_000099",
+      "headword": "教える",
+      "reading": "おしえる",
+      "furigana": [
+        {
+          "ruby": "教",
+          "rt": "おし"
+        },
+        {
+          "ruby": "える"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v1",
+        "vt"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "教、讲授、指导；告诉、告知（路线、号码、信息等）",
+      "senses": [
+        {
+          "gloss_zh": "教、讲授、指导",
+          "register": "日常通用",
+          "occasion_zh": "一段他动词，学习对象（人）用「に」，内容用「を」（「子どもに算数を教える」）。从学生角度说“跟……学”用「教わる（おそわる）」或「習う（ならう）」。",
+          "example": {
+            "ja": "学生時代にアルバイトで、中学生に数学と英語を教えていた。",
+            "zh": "学生时代打工时，我教过初中生数学和英语。"
+          }
+        },
+        {
+          "gloss_zh": "告诉、告知（路线、号码、信息等）",
+          "register": "日常通用",
+          "occasion_zh": "中国学习者容易只记“教”而忽略这个超高频用法。问路、要联系方式、请人告知详情时，直接用「教えてください」。",
+          "example": {
+            "ja": "すみません、近くの郵便局までの道を教えていただけますか。",
+            "zh": "不好意思，请问能告诉我怎么去附近的邮局吗？"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "学生時代にアルバイトで、中学生に数学と英語を教えていた。",
+          "zh": "学生时代打工时，我教过初中生数学和英语。"
+        },
+        {
+          "ja": "すみません、近くの郵便局までの道を教えていただけますか。",
+          "zh": "不好意思，请问能告诉我怎么去附近的邮局吗？"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "教",
+          "kvg_id": "kvg:kanji_06559",
+          "stroke_count": 11
+        },
+        {
+          "kanji": "え",
+          "kvg_id": "kvg:kanji_03048",
+          "stroke_count": 2
+        },
+        {
+          "kanji": "る",
+          "kvg_id": "kvg:kanji_0308b",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000100",
+      "source_fact_id": "w_000100",
+      "headword": "お祖父さん",
+      "reading": "おじいさん",
+      "furigana": [
+        {
+          "ruby": "お"
+        },
+        {
+          "ruby": "祖父",
+          "rt": "じい"
+        },
+        {
+          "ruby": "さん"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "n"
+      ],
+      "pitch_accent": "2",
+      "word_layer": "wago",
+      "meaning_zh": "爷爷、外公（祖父/外祖父）；老爷爷、老先生",
+      "senses": [
+        {
+          "gloss_zh": "爷爷、外公（祖父/外祖父）",
+          "register": "礼貌表达",
+          "occasion_zh": "日语不区分父系与母系，统称「おじいさん」。日常常写作假名「おじいさん」；向外人介绍自己的祖父/外祖父时改用谦称「祖父（そふ）」。",
+          "example": {
+            "ja": "夏休みに田舎へ帰って、おじいさんと一緒に裏の川で釣りをした。",
+            "zh": "暑假回了老家，和爷爷一起在后山的河里钓了鱼。"
+          }
+        },
+        {
+          "gloss_zh": "老爷爷、老先生",
+          "register": "口语常见",
+          "occasion_zh": "指代一般年长男性时通常写作「お爺さん」或假名「おじいさん」。若对方年纪不算太老，当面这样称呼可能会让人不快，需留心分寸。",
+          "kanji_note": "お爺さん",
+          "example": {
+            "ja": "毎朝公園を散歩しているお爺さんが、すれ違うたびに挨拶してくれる。",
+            "zh": "每天早上在公园散步的那位老爷爷，每次擦肩而过都会跟我打招呼。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "夏休みに田舎へ帰って、おじいさんと一緒に裏の川で釣りをした。",
+          "zh": "暑假回了老家，和爷爷一起在后山的河里钓了鱼。"
+        },
+        {
+          "ja": "毎朝公園を散歩しているお爺さんが、すれ違うたびに挨拶してくれる。",
+          "zh": "每天早上在公园散步的那位老爷爷，每次擦肩而过都会跟我打招呼。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "お",
+          "kvg_id": "kvg:kanji_0304a",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "祖",
+          "kvg_id": "kvg:kanji_07956",
+          "stroke_count": 9
+        },
+        {
+          "kanji": "父",
+          "kvg_id": "kvg:kanji_07236",
+          "stroke_count": 4
+        },
+        {
+          "kanji": "さ",
+          "kvg_id": "kvg:kanji_03055",
+          "stroke_count": 3
+        },
+        {
+          "kanji": "ん",
+          "kvg_id": "kvg:kanji_03093",
+          "stroke_count": 1
+        }
+      ],
+      "etymology_tier": "compound_analysis",
+      "etymology_note": "由美化前缀「お」、指代祖父或年长男性的「じい」及敬称后缀「さん」组合而成。",
+      "anchor_ref": "",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000101",
+      "source_fact_id": "w_000101",
+      "headword": "押す",
+      "reading": "おす",
+      "furigana": [
+        {
+          "ruby": "押",
+          "rt": "お"
+        },
+        {
+          "ruby": "す"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "v5s",
+        "vt",
+        "vi"
+      ],
+      "pitch_accent": "0",
+      "word_layer": "wago",
+      "meaning_zh": "推、按、压；盖（章）、捺（印）；（日程）推迟、拖延；（局势）压制或处于下风",
+      "senses": [
+        {
+          "gloss_zh": "推、按、压",
+          "register": "日常通用",
+          "occasion_zh": "五段他动词，搭配「ボタンを押す」「ドアを押す」「背中を押す（推一把/鼓励）」。反义词「引く（ひく，拉）」。表示压紧偶见「圧す」。",
+          "example": {
+            "ja": "エレベーターが来たら、乗る前にまず開くボタンを押してあげよう。",
+            "zh": "电梯到了以后，上电梯前先帮大家按住开门键吧。"
+          }
+        },
+        {
+          "gloss_zh": "盖（章）、捺（印）",
+          "register": "固定搭配",
+          "occasion_zh": "常用搭配「はんこを押す」「印鑑を押す」「スタンプを押す」。正式公文中偶见异形「捺す」，现代通用写法以「押す」为主。",
+          "example": {
+            "ja": "書類の内容を確認したら、右下の枠にはんこを押してください。",
+            "zh": "确认好文件内容后，请在右下角的方框里盖章。"
+          }
+        },
+        {
+          "gloss_zh": "（日程）推迟、拖延；（局势）压制或处于下风",
+          "register": "口语常见",
+          "occasion_zh": "会议/录制超时常用「予定が押している」，竞争中被压制用被动「押されている」。注意“推荐、推举”规范写作另一字形「推す」。",
+          "example": {
+            "ja": "前の打ち合わせが三十分も押していて、次の予定に遅れそうだ。",
+            "zh": "上一场讨论拖了整整三十分钟，下一个安排眼看要迟到了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "エレベーターが来たら、乗る前にまず開くボタンを押してあげよう。",
+          "zh": "电梯到了以后，上电梯前先帮大家按住开门键吧。"
+        },
+        {
+          "ja": "書類の内容を確認したら、右下の枠にはんこを押してください。",
+          "zh": "确认好文件内容后，请在右下角的方框里盖章。"
+        },
+        {
+          "ja": "前の打ち合わせが三十分も押していて、次の予定に遅れそうだ。",
+          "zh": "上一场讨论拖了整整三十分钟，下一个安排眼看要迟到了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "押",
+          "kvg_id": "kvg:kanji_062bc",
+          "stroke_count": 8
+        },
+        {
+          "kanji": "す",
+          "kvg_id": "kvg:kanji_03059",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "consensus",
+      "etymology_note": "与表示“推举、推断”的「推す（おす）」为同源异形写法（同音双形词）。",
+      "anchor_ref": "kaikki:ja:押す|https://en.wiktionary.org/wiki/%E6%8A%BC%E3%81%99#Japanese",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "w_000102",
+      "source_fact_id": "w_000102",
+      "headword": "遅い",
+      "reading": "おそい",
+      "furigana": [
+        {
+          "ruby": "遅",
+          "rt": "おそ"
+        },
+        {
+          "ruby": "い"
+        }
+      ],
+      "jlpt_level": "N5",
+      "pos": [
+        "adj-i"
+      ],
+      "pitch_accent": "0,2",
+      "word_layer": "wago",
+      "meaning_zh": "（时间）晚的、迟的；（速度、进展）慢的、缓慢的；为时已晚、来不及",
+      "senses": [
+        {
+          "gloss_zh": "（时间）晚的、迟的",
+          "register": "日常通用",
+          "occasion_zh": "指时刻偏晚或比预定时间迟，如「帰りが遅い」「遅くなる」。反义词「早い（はやい，早）」。",
+          "example": {
+            "ja": "残業が続いて、今週は毎晩帰りが遅いので少し疲れがたまっている。",
+            "zh": "连续加班，这周每天晚上都很晚回来，有点积劳了。"
+          }
+        },
+        {
+          "gloss_zh": "（速度、进展）慢的、缓慢的",
+          "register": "日常通用",
+          "occasion_zh": "中文区分“晚”和“慢”，日语统一用「遅い」（如「歩くのが遅い」「ネットが遅い」「理解が遅い」）。反义词「速い（はやい，快）」。",
+          "example": {
+            "ja": "動画の読み込みが遅いと思ったら、スマホの通信制限がかかっていた。",
+            "zh": "我还在想怎么视频加载这么慢，原来是手机被限速了。"
+          }
+        },
+        {
+          "gloss_zh": "为时已晚、来不及",
+          "register": "日常通用",
+          "occasion_zh": "常用「もう遅い」「今さら言っても遅い」，表达错过时机、已经来不及补救。",
+          "example": {
+            "ja": "傘を忘れたことに駅で気づいたけれど、今から戻ってももう遅い。",
+            "zh": "到了车站才发现忘带雨伞，但现在回去已经来不及了。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "ja": "残業が続いて、今週は毎晩帰りが遅いので少し疲れがたまっている。",
+          "zh": "连续加班，这周每天晚上都很晚回来，有点积劳了。"
+        },
+        {
+          "ja": "動画の読み込みが遅いと思ったら、スマホの通信制限がかかっていた。",
+          "zh": "我还在想怎么视频加载这么慢，原来是手机被限速了。"
+        },
+        {
+          "ja": "傘を忘れたことに駅で気づいたけれど、今から戻ってももう遅い。",
+          "zh": "到了车站才发现忘带雨伞，但现在回去已经来不及了。"
+        }
+      ],
+      "kanjivg_meta": [
+        {
+          "kanji": "遅",
+          "kvg_id": "kvg:kanji_09045",
+          "stroke_count": 12
+        },
+        {
+          "kanji": "い",
+          "kvg_id": "kvg:kanji_03044",
+          "stroke_count": 2
+        }
+      ],
+      "etymology_tier": "unknown",
+      "etymology_note": "",
       "anchor_ref": "",
       "pipeline_status": "rewritten",
       "qa_status": "verified",

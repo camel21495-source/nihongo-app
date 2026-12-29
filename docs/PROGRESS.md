@@ -1,7 +1,7 @@
 # nihongo-app 全局状态机与交接单（PROGRESS.md）
 
 > **最后更新**：2026-12-29
-> **当前状态**：`READY_FOR_BETA_TEST`（Windows CRLF SHA256 问题已根治，CI Run `52498609481` 全绿产出新版三包；**Windows 便携版实测 `./data/nihongo_app.sqlite` 6 大分包 36 条零报错入库**，**MuMu 模拟器 Android 15 实测 6 大分包 36 条入库 + 返回键拦截正常**！待主人体验确认后即可打正式 Tag `v0.1.0-beta.1` 发布 GitHub Release）
+> **当前状态**：`READY_FOR_BETA_TEST`（`v1.1.0` 四项真机体验反馈全部落地并双端实测通过！CI Run `52505571845` 全绿产出含 **126 条真·双音色离线 VOICEVOX MP3** 的三安装包；Windows 便携版 `pack_meta` 全部 6 分包升至 `1.1.0`；MuMu 15.0 Android 同证书覆盖升级一次成功，4 页视觉复核全绿）
 > **正式工作区**：`e:\nihonggo apuri`（原测试目录 `E:\日语学习app demo` 与外部 `open-ebook-kb/scripts/fetch_books.py` 均保持只读零改动）
 
 ---
@@ -38,7 +38,7 @@
 | 阶段 5 | Step 12 | 捐赠入口（读 `config/links.json`）与低摩擦众包勘误 | **已完成** | 读取 `config/links.json`（未填自动隐藏，无假链接），角落咖啡入口不锁任何核心功能；卡片纠错按钮自动预填 `item_id` 与 `dict_version` |
 | 阶段 6 | Step 13 | 发布前全量扫雷 `scripts/ip_audit.py` 与脱敏凭证 | **已完成（`blocked=false`）** | 全量扫描 **36/36** 条记录：`lineage_complete=True`、`local_ref_clean=True`（`files_scanned=0, hit_count=0`）、`structure_clean=True`、`license_and_fonts_ok=True`（零专有字体文件）；脱敏凭证已更新至 `data/audit_receipt.json` |
 | 阶段 6 | Step 14 | GitHub Actions 云端卡口与三包自动构建 | **工作流已加固（待推送触发 CI）** | `scripts/ci_gate_check.py`（本地模拟扫 195 个文件通过）+ `.github/workflows/build-release.yml`：Windows 显式优先 `nihongo-app.exe`；Android 升级 `compileSdk 36` / `build-tools 35.0.0` / `NDK 27.2.12479018`、双重 `tauri icon`、显式 `zipalign` + `apksigner` 签名与验签（**注：Rust 代码与三包产物待 GitHub Actions 实际编译验收**） |
-| 阶段 6 | Step 15 | 固定 Keystore、Windows / Nothing Phone / MuMu 验收与朋友内测 | **双端本地/模拟器实测通过** | 公开仓 https://github.com/camel21495-source/nihongo-app （CRLF SHA256 修复提交 `191459f0d079`：`.gitattributes` 锁 LF + `sync_www.py` SHA256 硬卡口 + Windows 构建前 `core.autocrlf false`）；CI Run https://github.com/camel21495-source/nihongo-app/actions/runs/52498609481 全绿（Win 2m02s / Android 4m00s）：便携版实测 `./data/webview2` 与 `./data/nihongo_app.sqlite` 自动落盘且 **6 分包 / 36 条全入库**；MuMu 15.0 Android 实测 **SQLite 物理分离 6 分包 / 36 条 + 返回键退回上一页**全过（注：Android 15 浅色主题下顶部状态栏时间文字偏淡，可作后续小优化） |
+| 阶段 6 | Step 15 | 固定 Keystore、Windows / Nothing Phone / MuMu 验收与朋友内测 | **`v1.1.0` 双端复验全绿** | 提交 `236694f2d895`、CI Run https://github.com/camel21495-source/nihongo-app/actions/runs/52505571845 全绿（Win `2m59s` / Android `5m51s`）：① **126 个双音色离线 VOICEVOX MP3**（`四国めたん 1.0x` + `九州そら 0.75x`，`4.16 MB`，含 `開く=あく` 6 次误读守护修正）；② **6 条语法 `pattern_zh`/`connection_zh` 与 UI 标签全中文化**；③ **18 词扩写 39 个分义 `senses[]`（独立释义 + 语体 + 适用场合 + 专属例句 + `此义常写作` 区分徽章）**，经纯日语盲审修正 4 处后 0 报错；④ **完整可交互「我的错题本」**（筛选/专项重练/标已掌握/跳详情/导出错题 Anki）；38/38 核心单测全绿、Windows 便携版 6 分包升至 `1.1.0`、MuMu 15.0 同证书 `adb install -r` 覆盖升级成功并显示 `离线配音条数 126` |
 
 ---
 
@@ -50,6 +50,6 @@
 - `E:\日语学习app demo` 保持只读零改动。
 
 ### 3.2 下一步行动清单（推送三包 CI & 持续扩量内容）
-1. **双端复验与正式发布（Step 15 收尾）**：修复版 Windows 安装版与便携版已下载至本地 `dist/beta_test/windows_fixed/`（便携版已验证 6 分包 / 36 条写入 `./data/nihongo_app.sqlite`），Android APK 已在 MuMu 15.0 安装并运行通过（保留在桌面方便主人体验）。待主人上 Nothing Phone 真机再过一遍（并确认是否顺手优化 Android 15 浅色主题状态栏图标颜色）后，即可打 Tag `v0.1.0-beta.1` 自动发布正式 GitHub Release（含 `SHA256SUMS.txt`）。请务必离线备份本地 `local_ref/signing/`！
+1. **双端体验 `v1.1.0` 与收尾**：新版安装包位于 `dist/beta_test/v1_1/`（Windows 安装版 `7.3 MB`、便携版 `8.4 MB`、Android APK `19.3 MB`），MuMu 15.0 已原地覆盖升级并停在桌面方便试听试玩。确认满意后即可打 Tag `v0.1.0-beta.1` 发布 GitHub Release（或开启路线二扩量全库）；别忘了离线备份本地 `local_ref/signing/`！
 2. **上线前可填项**：如需开启爱发电 / Ko-fi / GitHub Issue 纠错跳转，只需在 `config/links.json` 填入真实 URL 并重跑 `sync_www.py`。
 3. **内容持续扩量（可随时并行）**：当前为全链路 36 条精选已校对种子（含语源四柱全样本）；随时可按已验证的黄金双轨（Qwen 跑 N5–N4 基础词 + 盲回译；子代理精写 595 语法卡、N3–N1 词汇、Top 150–200 汉字地层卡、Top 50 动词意象卡与 B 检纯日语校对）分批扩量全库。

@@ -31,7 +31,7 @@ PROCESSED_DIR = ROOT_DIR / "data" / "processed"
 INDEX_DB_PATH = ROOT_DIR / "data" / "raw" / "large_cache" / "open_bases_index.sqlite"
 
 SCHEMA_VERSION = 1
-DEFAULT_PACK_VERSION = "1.1.0"
+DEFAULT_PACK_VERSION = "1.2.0"
 LEVEL_RANK = {"N5": 0, "N4": 1, "N3": 2, "N2": 3, "N1": 4}
 
 

@@ -1,8 +1,8 @@
 {
   "pack_name": "kanji_strata",
-  "pack_version": "1.1.0",
+  "pack_version": "1.2.0",
   "schema_version": 1,
-  "updated_at": "2026-12-29T10:51:28.767540+00:00",
+  "updated_at": "2026-12-29T11:24:55.204567+00:00",
   "license_notice": "原创讲解/例句/题库 CC BY-NC-SA 4.0；第三方开源底库保留原协议（见 docs/SOURCES.md）；绝不包含商业版权词典。",
   "items": [
     {
@@ -268,6 +268,583 @@
       "summary_zh": "“分”在 KANJIDIC2 锁定音读中含ブン、フン、ブ三项，无常用唐音。吴音ブン浊音特征明显，多表示整体中的份额、状态与类别（如部分、自分、気分、分野）；汉音フン清化读フン，主要用于时间分钟等（如五分、分秒、分単位），在“一分（いっぷん）”“三分（さんぷん）”等数词后还会发生促音/半浊音变；此外，ブ在主要汉和辞典中属“惯用音”（由吴音ブン脱落拨音韵尾演变而来，见于一分いちぶ、五分五分ごぶごぶ、分厚いぶあつい），不硬塞入吴音栏。注意“分別”等词有同形异读现象（ふんべつ/ぶんべつ）。",
       "etymology_tier": "consensus",
       "anchor_ref": "kanjidic2:分|CC-BY-SA-4.0",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0007",
+      "source_fact_id": "ks_0007",
+      "kanji": "下",
+      "grade": 1,
+      "stroke_count": 3,
+      "locked_on_readings": [
+        "カ",
+        "ゲ"
+      ],
+      "goon": [
+        {
+          "reading": "ゲ",
+          "examples": [
+            "下段（げだん）",
+            "下車（げしゃ）",
+            "下宿（げしゅく）",
+            "下水（げすい）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "カ",
+          "examples": [
+            "以下（いか）",
+            "低下（ていか）",
+            "地下（ちか）",
+            "部下（ぶか）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“下”在中古属匣母马/禡韵，呈现“吴音 ゲ ↔ 汉音 カ”的清晰分工：吴音 ゲ 多见于日常生活、交通居住与贬义评价词（如 下段、下車、下宿、下水）；汉音 カ 与普通话 xià 的主元音相近，是现代位置、制度与抽象复合词的主力（如 以下、低下、地下、部下）。记词诀窍：指“下层格位/底层生活/下车”常读 ゲ，指“下方/降低/隶属”等现代书面词常读 カ。注：辞书另载唐音 ア，但不属本卡锁定音读。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:下",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0008",
+      "source_fact_id": "ks_0008",
+      "kanji": "上",
+      "grade": 1,
+      "stroke_count": 3,
+      "locked_on_readings": [
+        "ジョウ",
+        "ショウ",
+        "シャン"
+      ],
+      "goon": [
+        {
+          "reading": "ジョウ",
+          "examples": [
+            "以上（いじょう）",
+            "上昇（じょうしょう）",
+            "上京（じょうきょう）",
+            "上級（じょうきゅう）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "ショウ",
+          "examples": [
+            "上人（しょうにん）"
+          ]
+        }
+      ],
+      "toon": [
+        {
+          "reading": "シャン",
+          "examples": [
+            "上海（シャンハイ・現地音）"
+          ]
+        }
+      ],
+      "summary_zh": "“上”属中古禅母字，底库锁定音读分三层呈现：吴音保留中古浊音读 ジョウ，几乎包揽所有日常高频熟语（如 以上、上昇、上京、上級）；汉音清化为 ショウ（接近普通话 shàng 的声母），现代仅存留于 上人（しょうにん，属佛教语中少见的汉音用例，上为汉音、人为吴音）等极少数传统词，另有 身上 读 しんしょう（指家业财产，须与 しんじょう“身世”区分）；シャン 暂列本卡唐音槽位（部分网络辞书如 ja.wiktionary 归入唐宋音），但学术上严格源于幕末至明治以后引入的近现代中国语地名音（現地音），保留了近似鼻音韵尾 -ng 的听感，现代主要用于地名 上海（シャンハイ，传统吴音曾读 じょうかい），不宜与宋元明清传入的典型唐宋音混同。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:上",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0009",
+      "source_fact_id": "ks_0009",
+      "kanji": "大",
+      "grade": 1,
+      "stroke_count": 3,
+      "locked_on_readings": [
+        "ダイ",
+        "タイ"
+      ],
+      "goon": [
+        {
+          "reading": "ダイ",
+          "examples": [
+            "大学（だいがく）",
+            "大事（だいじ）",
+            "最大（さいだい）",
+            "拡大（かくだい）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "タイ",
+          "examples": [
+            "太陽（たいよう）",
+            "大会（たいかい）",
+            "大変（たいへん）",
+            "大切（たいせつ）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“大”属中古定母（浊音）泰韵，遵循日语汉字音极典型的规律：吴音留浊读 ダイ，汉音清化读 タイ（对照普通话 dà 的塞音声母）。现代高频词两层并存：学术与规模程度词多读 ダイ（如 大学、大事、最大、拡大），而 太陽、大会、大変、大切 等固定词读 タイ。避坑小窍门：先把 太陽・大会・大変・大切・大陸 这一组高频 タイ 词打包记住，其余现代复合词大多可优先试读 ダイ。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:大",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0010",
+      "source_fact_id": "ks_0010",
+      "kanji": "人",
+      "grade": 1,
+      "stroke_count": 2,
+      "locked_on_readings": [
+        "ジン",
+        "ニン"
+      ],
+      "goon": [
+        {
+          "reading": "ニン",
+          "examples": [
+            "人間（にんげん）",
+            "人数（にんずう）",
+            "人形（にんぎょう）",
+            "本人（ほんにん）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "ジン",
+          "examples": [
+            "人口（じんこう）",
+            "人生（じんせい）",
+            "友人（ゆうじん）",
+            "個人（こじん）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“人”属中古日母真韵，正好示范中国学习者最实用的黄金规律：凡普通话 r- 声母的中古日母字（如 人・日・二・肉・熱），日语普遍呈现“吴音 ナ 行 ↔ 汉音 ザ 行”对应！吴音 ニン 偏重具体的人数、角色与传统日常词（如 人間、人数、人形、本人）；汉音 ジン 偏重国籍、人物属性与书面抽象词（如 人口、人生、友人、個人）。掌握这条声母规律就能一次串联一整批常用字。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:人",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0011",
+      "source_fact_id": "ks_0011",
+      "kanji": "日",
+      "grade": 1,
+      "stroke_count": 4,
+      "locked_on_readings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "goon": [
+        {
+          "reading": "ニチ",
+          "examples": [
+            "日常（にちじょう）",
+            "毎日（まいにち）",
+            "日曜日（にちようび）",
+            "来日（らいにち）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "ジツ",
+          "examples": [
+            "休日（きゅうじつ）",
+            "祝日（しゅくじつ）",
+            "平日（へいじつ）",
+            "翌日（よくじつ）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“日”同样是中古日母字（普通话 rì），严守“吴音 ナ 行 ↔ 汉音 ザ 行”规律，且中古入声 -t 尾在日语中化为 チ/ツ：吴音 ニチ 多用于词头、日常周期及来往词（如 日常、毎日、日曜日、来日；在清音前有时促音化，如 日記（にっき））；汉音 ジツ 大量出现在“～日”结尾的书面时间词中（如 休日、祝日、平日、翌日）。另注意 今日（きょう）属熟字训，一日 存在 いちにち/ついたち 两种读法。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:日",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0012",
+      "source_fact_id": "ks_0012",
+      "kanji": "月",
+      "grade": 1,
+      "stroke_count": 4,
+      "locked_on_readings": [
+        "ゲツ",
+        "ガツ"
+      ],
+      "goon": [
+        {
+          "reading": "ガツ",
+          "examples": [
+            "正月（しょうがつ）",
+            "三月（さんがつ）",
+            "九月（くがつ）",
+            "何月（なんがつ）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "ゲツ",
+          "examples": [
+            "今月（こんげつ）",
+            "来月（らいげつ）",
+            "月曜日（げつようび）",
+            "月末（げつまつ）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "很多中文母语者容易把“月”的两层音读记反：中古音里“月”属疑母月韵合口入声（-t 韵尾依规则对应吴音 -チ）。依『漢字源』『新漢語林』『大漢和辞典』等汉和辞典，正统吴音为 ガチ（历史假名遣 グヮチ，如 月輪 がちりん；因不属本卡 kanjidic2 锁定音读表，故仅在此注明）；本卡 goon 槽位所列的现代常用读音 ガツ 严格上属于「慣用音」（吴音系惯用音，由 ガチ 演变定着），保留了偏开的 a 元音。汉音为 ゲツ（元音高化为 e）。现代用法分工极整齐：凡表示具体月份名称和农历岁时一律读 ガツ（如 正月、三月、九月、何月）；凡表示月份周期、星期与书面复合词一律读 ゲツ（如 今月、来月、月曜日、月末）。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:月",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0013",
+      "source_fact_id": "ks_0013",
+      "kanji": "金",
+      "grade": 1,
+      "stroke_count": 8,
+      "locked_on_readings": [
+        "キン",
+        "コン",
+        "ゴン"
+      ],
+      "goon": [
+        {
+          "reading": "コン",
+          "examples": [
+            "金剛（こんごう）",
+            "金堂（こんどう）",
+            "金輪際（こんりんざい）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "キン",
+          "examples": [
+            "金額（きんがく）",
+            "現金（げんきん）",
+            "貯金（ちょきん）",
+            "金曜日（きんようび）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "中古侵韵字在吴音中多呈圆唇元音 o（如 今コン、音オン、金コン），汉音则转为 i（如 金キン）。因此“金”的吴音 コン 主要留存在佛教、传统建筑与古语词中（如 金剛、金堂、金輪際）；汉音 キン 是现代主力，统管金属、货币与星期（如 金額、現金、貯金、金曜日）。注：锁定音读表中的 ゴン 属吴音 コン 的连浊/惯用化形式（如 黄金（おうごん）），故本卡不单列为独立历史音层。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:金",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0014",
+      "source_fact_id": "ks_0014",
+      "kanji": "外",
+      "grade": 2,
+      "stroke_count": 5,
+      "locked_on_readings": [
+        "ガイ",
+        "ゲ"
+      ],
+      "goon": [
+        {
+          "reading": "ゲ",
+          "examples": [
+            "外科（げか）",
+            "外道（げどう）",
+            "外題（げだい）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "ガイ",
+          "examples": [
+            "外国（がいこく）",
+            "外出（がいしゅつ）",
+            "以外（いがい）",
+            "郊外（こうがい）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“外”属中古疑母泰韵，呈现“吴音单元音 ゲ ↔ 汉音双元音 ガイ”的对应（普通话读 wài，更容易联想汉音 ガイ）。吴音 ゲ 仅残留在医学、佛教与传统艺能等少数词中（如 外科、外道、外題）；汉音 ガイ 则全面覆盖现代常用复合词（如 外国、外出、以外、郊外）。记忆时只需牢记 外科 等极少数 ゲ 词，遇到其余“外”字复合词几乎都可直接读 ガイ。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:外",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0015",
+      "source_fact_id": "ks_0015",
+      "kanji": "内",
+      "grade": 2,
+      "stroke_count": 4,
+      "locked_on_readings": [
+        "ナイ",
+        "ダイ"
+      ],
+      "goon": [
+        {
+          "reading": "ナイ",
+          "examples": [
+            "内容（ないよう）",
+            "案内（あんない）",
+            "国内（こくない）",
+            "室内（しつない）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "ダイ",
+          "examples": [
+            "境内（けいだい）",
+            "内裏（だいり）",
+            "参内（さんだい）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“内”属中古泥母字（普通话 n- 声母），遵循非常规整的“吴音 ナ 行 ↔ 汉音 ダ 行”规律（可与 男ナン/ダン、怒ヌ/ド 联动记忆）。恰与多数汉字相反，“内”的现代高频词主要用吴音 ナイ（如 内容、案内、国内、室内）；而汉音 ダイ 反而只保留在寺社与平安宫廷传统用语中（如 境内、内裏、参内）。切忌凭“汉音一定更常见”的直觉误读。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:内",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0016",
+      "source_fact_id": "ks_0016",
+      "kanji": "文",
+      "grade": 1,
+      "stroke_count": 4,
+      "locked_on_readings": [
+        "ブン",
+        "モン"
+      ],
+      "goon": [
+        {
+          "reading": "モン",
+          "examples": [
+            "注文（ちゅうもん）",
+            "文句（もんく）",
+            "呪文（じゅもん）",
+            "天文（てんもん）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "ブン",
+          "examples": [
+            "文化（ぶんか）",
+            "文学（ぶんがく）",
+            "文章（ぶんしょう）",
+            "文法（ぶんぽう）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“文”属中古微母字（普通话多读 w-），对应日语“吴音 マ 行 ↔ 汉音 バ 行”的整齐规律（可与 無ム/ブ、万マン/バン、武ム/ブ 成组记忆）。吴音 モン 多见于话语订单、咒语、天象及传统词（如 注文、文句、呪文、天文；另 文字 读 もじ 为鼻音脱落后的惯用形）；汉音 ブン 则主导现代学术、文学与制度词汇（如 文化、文学、文章、文法）。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:文",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0017",
+      "source_fact_id": "ks_0017",
+      "kanji": "合",
+      "grade": 2,
+      "stroke_count": 6,
+      "locked_on_readings": [
+        "ゴウ",
+        "ガッ",
+        "カッ"
+      ],
+      "goon": [
+        {
+          "reading": "ゴウ",
+          "examples": [
+            "合計（ごうけい）",
+            "合格（ごうかく）",
+            "集合（しゅうごう）",
+            "都合（つごう）"
+          ]
+        },
+        {
+          "reading": "ガッ",
+          "examples": [
+            "合体（がったい）",
+            "合併（がっぺい）",
+            "合致（がっち）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "カッ",
+          "examples": [
+            "合戦（かっせん）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“合”在中古属匣母入声 -p 韵尾字（普通话读 hé）。正统吴音古形 ガフ 在现代长音化为 ゴウ（如 合計、合格、集合、都合），在清音前促音化为 ガッ（如 合体、合併、合致）。正统汉音古形 カフ 对应的现代本音为 コウ（表外读法，不属本卡 kanjidic2 锁定音读表，故仅在此注明）；现代锁定表中仅收录促音化形 カッ，留存于 合戦（かっせん）等词（注意：在复合词中常发生连浊读 がっせん，如 雪合戦 ゆきがっせん）。按『大漢和辞典』『漢字源』『新漢語林』等汉和辞典分类，本卡 goon/kanon 槽位中的促音形 ガッ、カッ 严格上均归为「慣用音」（分别源自吴音 ガフ 与汉音 カフ 的促音化），学习时应加以区分。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:合",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0018",
+      "source_fact_id": "ks_0018",
+      "kanji": "定",
+      "grade": 3,
+      "stroke_count": 8,
+      "locked_on_readings": [
+        "テイ",
+        "ジョウ"
+      ],
+      "goon": [
+        {
+          "reading": "ジョウ",
+          "examples": [
+            "定規（じょうぎ）",
+            "勘定（かんじょう）",
+            "定石（じょうせき）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "テイ",
+          "examples": [
+            "予定（よてい）",
+            "決定（けってい）",
+            "一定（いってい）",
+            "定期（ていき）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“定”属中古定母（浊音）青/径韵：吴音保留浊音并呈长音 ジョウ（历史假名 ヂャゥ），仅保留在传统工具、账目与棋类定型词中（如 定規、勘定、定石）；汉音清化并演变为 テイ（更接近普通话 dìng），全面主导现代汉语词汇（如 予定、決定、一定、定期）。学习时把那几个高频 ジョウ 词单独打包记牢，其余现代熟语基本都读 テイ。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:定",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0019",
+      "source_fact_id": "ks_0019",
+      "kanji": "頭",
+      "grade": 2,
+      "stroke_count": 16,
+      "locked_on_readings": [
+        "トウ",
+        "ズ",
+        "ト"
+      ],
+      "goon": [
+        {
+          "reading": "ズ",
+          "examples": [
+            "頭痛（ずつう）",
+            "頭脳（ずのう）",
+            "頭上（ずじょう）",
+            "頭巾（ずきん）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "トウ",
+          "examples": [
+            "先頭（せんとう）",
+            "店頭（てんとう）",
+            "口頭（こうとう）",
+            "冒頭（ぼうとう）"
+          ]
+        }
+      ],
+      "toon": [],
+      "summary_zh": "“頭”属中古定母（浊音）侯韵，呈“吴音 ズ ↔ 汉音 トウ”对应（可与 豆ズ/トウ 串联）。吴音 ズ 多直指具体的“脑袋、头部”（如 頭痛、頭脳、頭上、頭巾）；汉音 トウ（接近普通话 tóu）则大量引申指“开头、前端、首位”（如 先頭、店頭、口頭、冒頭）。注：锁定音读表中的 ト 多见于 音頭（おんど）等词，辞书常归为惯用音/连浊形，故不强归三层；饅頭（まんじゅう）的 ジュウ 才是唐音（不在本卡锁定表中）。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:頭",
+      "pipeline_status": "rewritten",
+      "qa_status": "verified",
+      "deprecated": false
+    },
+    {
+      "id": "ks_0020",
+      "source_fact_id": "ks_0020",
+      "kanji": "経",
+      "grade": 5,
+      "stroke_count": 11,
+      "locked_on_readings": [
+        "ケイ",
+        "キョウ",
+        "キン"
+      ],
+      "goon": [
+        {
+          "reading": "キョウ",
+          "examples": [
+            "お経（おきょう）",
+            "写経（しゃきょう）",
+            "経典（きょうてん）",
+            "経文（きょうもん）"
+          ]
+        }
+      ],
+      "kanon": [
+        {
+          "reading": "ケイ",
+          "examples": [
+            "経験（けいけん）",
+            "経済（けいざい）",
+            "経営（けいえい）",
+            "経過（けいか）"
+          ]
+        }
+      ],
+      "toon": [
+        {
+          "reading": "キン",
+          "examples": [
+            "看経（かんきん）"
+          ]
+        }
+      ],
+      "summary_zh": "“経”是经典的吴・汉・唐三层并存字，也示范了中古青韵“吴音 ョウ ↔ 汉音 エイ”规律（可与 京キョウ/ケイ、形ギョウ/ケイ 同记）。吴音 キョウ 专指佛经（如 お経、写経、経典、経文）；汉音 ケイ（接近普通话 jīng）统管现代经济、经历与运营词（如 経験、経済、経営、経過）；唐音 キン（部分辞典亦标作惯用音）仅残存于禅宗用语 看経（かんきん，默诵佛经）等极少数古词中。",
+      "etymology_tier": "consensus",
+      "anchor_ref": "kanjidic2:経",
       "pipeline_status": "rewritten",
       "qa_status": "verified",
       "deprecated": false

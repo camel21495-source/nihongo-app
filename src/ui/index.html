@@ -79,13 +79,32 @@
           <button class="chip-btn" data-q="間柄" type="button">間柄</button>
         </div>
 
+        <div id="lookupLevelFilter" class="row chip-bar">
+          <span class="muted">等级：</span>
+          <button class="chip-btn active" data-llvl="ALL" type="button">全部</button>
+          <button class="chip-btn" data-llvl="N5" type="button">N5</button>
+          <button class="chip-btn" data-llvl="N4" type="button">N4</button>
+          <button class="chip-btn" data-llvl="N3" type="button">N3</button>
+          <button class="chip-btn" data-llvl="N2" type="button">N2</button>
+          <button class="chip-btn" data-llvl="N1" type="button">N1</button>
+        </div>
+
         <div id="deinflectBanner" class="deinflect-banner hidden"></div>
 
         <!-- 内置开源词典视图 -->
         <div id="builtinDictView">
           <div id="lookupResults" class="stack"></div>
+          <div id="lookupMoreBar" class="row center-row section-gap hidden">
+            <button id="btnLoadMoreLookup" class="btn ghost" type="button">显示更多词条</button>
+          </div>
           <div id="strataSection" class="stack section-gap"></div>
+          <div id="strataMoreBar" class="row center-row section-gap hidden">
+            <button id="btnToggleAllStrata" class="btn ghost" type="button">展开全部汉字地层卡</button>
+          </div>
           <div id="verbSchemaSection" class="stack section-gap"></div>
+          <div id="verbMoreBar" class="row center-row section-gap hidden">
+            <button id="btnToggleAllVerbs" class="btn ghost" type="button">展开全部动词意象卡</button>
+          </div>
         </div>
 
         <!-- 外部 Yomitan 词典插槽视图 -->

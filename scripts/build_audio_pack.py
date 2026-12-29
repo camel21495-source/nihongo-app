@@ -12,6 +12,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import json
 import subprocess
 import sys
@@ -31,6 +32,7 @@ if hasattr(sys.stderr, "reconfigure"):
 ROOT_DIR = Path(__file__).resolve().parent.parent
 PROCESSED_DIR = ROOT_DIR / "data" / "processed"
 AUDIO_DIR = PROCESSED_DIR / "audio"
+CACHE_PATH = ROOT_DIR / "data" / "raw" / "large_cache" / "audio_build_cache.json"
 APPROVED_VOICE_PATH = ROOT_DIR / "docs" / "review" / "voice_samples" / "approved_voice.json"
 VOICEVOX_BASE = "http://127.0.0.1:50021"
 
@@ -158,9 +160,13 @@ def main() -> int:
 
     ffmpeg_exe = imageio_ffmpeg.get_ffmpeg_exe()
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
-    # 清理旧 MP3 避免残留失效音频
-    for old_mp3 in AUDIO_DIR.glob("*.mp3"):
-        old_mp3.unlink()
+    CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    cache: dict[str, str] = {}
+    if CACHE_PATH.exists():
+        try:
+            cache = json.loads(CACHE_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            cache = {}
 
     jobs: list[dict[str, Any]] = []
     for pack_name in ("n5_n3", "n2", "n1"):
@@ -184,7 +190,7 @@ def main() -> int:
                             "key_base": f"{iid}:sense:{idx}",
                             "file_base": f"{iid}_s{idx}",
                             "text": ex_ja,
-                            "guard_aku": (iid == "w_000008" or "開" in ex_ja and it["reading"] == "あく"),
+                            "guard_aku": (iid == "w_000008" or ("開" in ex_ja and it["reading"] == "あく")),
                             "label": f"{iid} sense[{idx}]",
                         })
             else:
@@ -213,37 +219,62 @@ def main() -> int:
                     "label": f"{iid} grammar[{idx}]",
                 })
 
-    print(f"[build_audio_pack] 计划合成 {len(jobs)} 句 × 2 音色 = {len(jobs) * 2} 个 MP3")
+    print(f"[build_audio_pack] 计划核对/合成 {len(jobs)} 句 × 2 音色 = {len(jobs) * 2} 个 MP3")
     clips: dict[str, str] = {}
+    new_cache: dict[str, str] = {}
+    expected_files: set[str] = set()
     override_logs: list[str] = []
     total_bytes = 0
     done = 0
+    reused = 0
+    synthesized = 0
     total_tasks = len(jobs) * 2
 
     for job in jobs:
         for rate_key, rate_tag, spk_id, speed_scale, _vid in voices:
             fname = f"{job['file_base']}_{rate_tag}.mp3"
+            expected_files.add(fname)
             out_fp = AUDIO_DIR / fname
-            res = synthesize_mp3(
-                job["text"],
-                spk_id,
-                speed_scale,
-                out_fp,
-                ffmpeg_exe,
-                guard_aku=job["guard_aku"],
-            )
-            clips[f"{job['key_base']}:{rate_key}"] = fname
-            total_bytes += res["bytes"]
-            if res["overridden"]:
-                override_logs.append(
-                    f"{job['label']} @{rate_key}x: {res['kana_before']} -> {res['kana_after']}"
+            sig = hashlib.sha256(
+                f"{spk_id}|{speed_scale}|{job['text']}|guard={job['guard_aku']}".encode("utf-8")
+            ).hexdigest()
+
+            if out_fp.exists() and out_fp.stat().st_size >= 1024 and cache.get(fname) == sig:
+                total_bytes += out_fp.stat().st_size
+                reused += 1
+            else:
+                res = synthesize_mp3(
+                    job["text"],
+                    spk_id,
+                    speed_scale,
+                    out_fp,
+                    ffmpeg_exe,
+                    guard_aku=job["guard_aku"],
                 )
+                total_bytes += res["bytes"]
+                synthesized += 1
+                if res["overridden"]:
+                    override_logs.append(
+                        f"{job['label']} @{rate_key}x: {res['kana_before']} -> {res['kana_after']}"
+                    )
+
+            clips[f"{job['key_base']}:{rate_key}"] = fname
+            new_cache[fname] = sig
             done += 1
-            if done % 20 == 0 or done == total_tasks:
-                print(f"  [synth] {done}/{total_tasks} ({total_bytes / 1048576:.2f} MB)")
+            if done % 40 == 0 or done == total_tasks:
+                print(f"  [synth] {done}/{total_tasks} (新增 {synthesized}, 复用 {reused}, 合计 {total_bytes / 1048576:.2f} MB)")
+
+    # 仅清理不在当前清单中的过期 MP3
+    stale_removed = 0
+    for old_mp3 in AUDIO_DIR.glob("*.mp3"):
+        if old_mp3.name not in expected_files:
+            old_mp3.unlink()
+            stale_removed += 1
+
+    CACHE_PATH.write_text(json.dumps(new_cache, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
     manifest_data = json.loads((PROCESSED_DIR / "manifest.json").read_text(encoding="utf-8"))
-    pack_ver = (manifest_data.get("packs") or [{}])[0].get("version", "1.1.0")
+    pack_ver = (manifest_data.get("packs") or [{}])[0].get("version", "1.2.0")
 
     audio_manifest = {
         "schema_version": 1,
@@ -263,7 +294,10 @@ def main() -> int:
         newline="\n",
     )
 
-    print(f"[build_audio_pack] 完成！共 {len(clips)} 个 MP3，总大小 {total_bytes / 1048576:.2f} MB")
+    print(
+        f"[build_audio_pack] 完成！共 {len(clips)} 个 MP3（新增 {synthesized} / 复用 {reused} / 清理 {stale_removed}），"
+        f"总大小 {total_bytes / 1048576:.2f} MB"
+    )
     if override_logs:
         print(f"[build_audio_pack] 同形异读守护修正 {len(override_logs)} 次：")
         for line in override_logs:

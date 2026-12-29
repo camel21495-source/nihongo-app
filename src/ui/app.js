@@ -41,6 +41,10 @@ const appState = {
   grammar: [],
   kanjiStrata: [],
   verbSchemas: [],
+  lookupLvl: "ALL",
+  lookupLimit: 20,
+  showAllStrata: false,
+  showAllVerbs: false,
   studyTier: "0_n3",
   studyDir: "word_to_meaning",
   studyIndex: 0,
@@ -357,7 +361,9 @@ function renderLookup() {
 
   let matched = [];
   if (!q) {
-    matched = appState.vocabAll;
+    matched = appState.lookupLvl === "ALL"
+      ? appState.vocabAll
+      : appState.vocabAll.filter((w) => w.jlpt_level === appState.lookupLvl);
     hint.classList.add("hidden");
   } else {
     const deHits = lookupWithDeinflect(q, appState.vocabAll);
@@ -381,6 +387,9 @@ function renderLookup() {
         matched.push(w);
       }
     }
+    if (appState.lookupLvl !== "ALL") {
+      matched = matched.filter((w) => w.jlpt_level === appState.lookupLvl);
+    }
     if (shownHint) {
       hint.textContent = shownHint;
       hint.classList.remove("hidden");
@@ -391,10 +400,21 @@ function renderLookup() {
 
   $("lookupStatsChip").textContent = `内置词库 ${appState.vocabAll.length} 词 · 语法 ${appState.grammar.length} 条`;
 
-  if (!matched.length) {
-    container.innerHTML = `<div class="card muted">未找到与「${esc(q)}」匹配的内置词条（可切换「外部 Yomitan」Tab 查询本地导入词典）。</div>`;
+  const displayCap = q ? 50 : appState.lookupLimit;
+  const shownList = matched.slice(0, displayCap);
+  const moreBar = $("lookupMoreBar");
+  const moreBtn = $("btnLoadMoreLookup");
+  if (!q && matched.length > displayCap) {
+    moreBar.classList.remove("hidden");
+    moreBtn.textContent = `显示更多词条（已显示 ${shownList.length} / ${matched.length}）`;
   } else {
-    container.innerHTML = matched
+    moreBar.classList.add("hidden");
+  }
+
+  if (!shownList.length) {
+    container.innerHTML = `<div class="card muted">未找到与「${esc(q)}」匹配的内置词条（可切换等级筛选或「外部 Yomitan」Tab 查询）。</div>`;
+  } else {
+    container.innerHTML = shownList
       .map((w) => {
         const kvgCount = w.kanjivg_meta?.length || 0;
         return `<article class="card">
@@ -427,7 +447,16 @@ function renderLookup() {
 
 function renderStrataAndSchemas(q) {
   const sBox = $("strataSection");
-  const strata = q ? appState.kanjiStrata.filter((k) => q.includes(k.kanji)) : appState.kanjiStrata.slice(0, 2);
+  const allStrata = q ? appState.kanjiStrata.filter((k) => q.includes(k.kanji)) : appState.kanjiStrata;
+  const strata = (!q && !appState.showAllStrata) ? allStrata.slice(0, 3) : allStrata;
+  const sMore = $("strataMoreBar");
+  const sBtn = $("btnToggleAllStrata");
+  if (!q && allStrata.length > 3) {
+    sMore.classList.remove("hidden");
+    sBtn.textContent = appState.showAllStrata ? "收起汉字音读地层卡" : `展开全部汉字地层卡（${allStrata.length} 张）`;
+  } else {
+    sMore.classList.add("hidden");
+  }
   sBox.innerHTML = strata
     .map(
       (k) => `<div class="card">
@@ -446,7 +475,16 @@ function renderStrataAndSchemas(q) {
     .join("");
 
   const vBox = $("verbSchemaSection");
-  const verbs = q ? appState.verbSchemas.filter((v) => v.headword.includes(q) || v.reading.includes(q)) : appState.verbSchemas.slice(0, 1);
+  const allVerbs = q ? appState.verbSchemas.filter((v) => v.headword.includes(q) || v.reading.includes(q)) : appState.verbSchemas;
+  const verbs = (!q && !appState.showAllVerbs) ? allVerbs.slice(0, 3) : allVerbs;
+  const vMore = $("verbMoreBar");
+  const vBtn = $("btnToggleAllVerbs");
+  if (!q && allVerbs.length > 3) {
+    vMore.classList.remove("hidden");
+    vBtn.textContent = appState.showAllVerbs ? "收起动词核心意象卡" : `展开全部动词意象卡（${allVerbs.length} 张）`;
+  } else {
+    vMore.classList.add("hidden");
+  }
   vBox.innerHTML = verbs
     .map(
       (v) => `<div class="card">
@@ -950,6 +988,26 @@ function bindEvents() {
       $("searchInput").value = b.dataset.q;
       renderLookup();
     }
+  });
+  $("lookupLevelFilter").addEventListener("click", (e) => {
+    const b = e.target.closest(".chip-btn[data-llvl]");
+    if (!b) return;
+    appState.lookupLvl = b.dataset.llvl;
+    appState.lookupLimit = 20;
+    $("lookupLevelFilter").querySelectorAll("button").forEach((x) => x.classList.toggle("active", x === b));
+    renderLookup();
+  });
+  $("btnLoadMoreLookup").addEventListener("click", () => {
+    appState.lookupLimit += 20;
+    renderLookup();
+  });
+  $("btnToggleAllStrata").addEventListener("click", () => {
+    appState.showAllStrata = !appState.showAllStrata;
+    renderStrataAndSchemas(($("searchInput").value || "").trim());
+  });
+  $("btnToggleAllVerbs").addEventListener("click", () => {
+    appState.showAllVerbs = !appState.showAllVerbs;
+    renderStrataAndSchemas(($("searchInput").value || "").trim());
   });
   $("dictTabBuiltin").addEventListener("click", () => {
     appState.dictTab = "builtin";
